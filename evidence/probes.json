@@ -1,0 +1,303 @@
+{
+ "fiveAnswers": "VALIDATED",
+ "P1": [
+  [
+   10,
+   90,
+   10
+  ],
+  [
+   80,
+   20,
+   80
+  ]
+ ],
+ "weighted": {
+  "capital": "human",
+  "score": 70,
+  "coverage": 3,
+  "validIndicators": 1,
+  "requiredIndicators": 1,
+  "weights": {
+   "H1": 3
+  },
+  "missing": [],
+  "status": "OK"
+ },
+ "empty": [
+  1,
+  0,
+  true,
+  [
+   "A03",
+   "A03",
+   "D01",
+   "S04",
+   "S06",
+   "I01",
+   "I04",
+   "I09",
+   "A06",
+   "A07"
+  ]
+ ],
+ "vanak": [
+  860,
+  40,
+  11,
+  [
+   "P4",
+   "P5",
+   "N1",
+   "N2",
+   "C1",
+   "R1",
+   "R3"
+  ],
+  "CALIBRATED",
+  {
+   "C": 56.03099468533488,
+   "A": 31.265984654731458,
+   "U": null,
+   "E": null,
+   "O": 74.096,
+   "gaps": {
+    "CA": 24.765010030603424,
+    "AU": null,
+    "UE": null,
+    "EO": null
+   },
+   "positiveGaps": {
+    "CA": 24.765010030603424,
+    "AU": 0,
+    "UE": 0,
+    "EO": 0
+   },
+   "primaryBottleneck": "C→A",
+   "lowBase": false
+  },
+  [
+   [
+    "human",
+    24.765010030603424
+   ],
+   [
+    "economic",
+    24.765010030603424
+   ],
+   [
+    "physical",
+    24.765010030603424
+   ],
+   [
+    "natural",
+    24.765010030603424
+   ],
+   [
+    "cultural",
+    24.765010030603424
+   ],
+   [
+    "connectivity",
+    24.765010030603424
+   ]
+  ],
+  6,
+  4,
+  true
+ ],
+ "after": "VALIDATED",
+ "evals": [
+  "SCALE",
+  "SCALE",
+  "SCALE",
+  "SCALE"
+ ],
+ "schema": [
+  [
+   "cities",
+   [
+    "id",
+    "name",
+    "province",
+    "county",
+    "geography"
+   ]
+  ],
+  [
+   "districts",
+   [
+    "id",
+    "city",
+    "name",
+    "geography"
+   ]
+  ],
+  [
+   "nexus_sources",
+   [
+    "id",
+    "name",
+    "organization",
+    "url",
+    "datasetId",
+    "retrievalDate",
+    "productionDate",
+    "timeCoverage",
+    "geoCoverage",
+    "spatialUnit",
+    "method",
+    "license",
+    "accessLevel",
+    "limitations",
+    "biasRisk",
+    "dependency",
+    "fitness",
+    "version",
+    "independenceGroup"
+   ]
+  ],
+  [
+   "nexus_observations",
+   [
+    "id",
+    "indicatorId",
+    "capitalId",
+    "chainStage",
+    "observationType",
+    "rawValue",
+    "unit",
+    "numerator",
+    "denominator",
+    "normalizedValue",
+    "geographyId",
+    "populationGroup",
+    "timePeriod",
+    "collectionMethod",
+    "sampleSize",
+    "sourceId",
+    "sourceVersion",
+    "sourceUrl",
+    "retrievalDate",
+    "qualityFlags",
+    "missingness",
+    "uncertainty",
+    "confidenceInterval",
+    "evidenceLevel",
+    "transformationHistory",
+    "calculationVersion",
+    "validationStatus"
+   ]
+  ],
+  [
+   "nexus_bottlenecks",
+   [
+    "id",
+    "capital_id",
+    "from_stage",
+    "to_stage",
+    "drop",
+    "destination_score",
+    "address",
+    "affected_population",
+    "data_quality",
+    "independent_sources",
+    "uncertainty",
+    "supporting_evidence",
+    "opposing_evidence",
+    "confidence",
+    "next_data_need",
+    "geography_id",
+    "time_period"
+   ]
+  ],
+  [
+   "nexus_interventions",
+   [
+    "id",
+    "title",
+    "problem",
+    "bottleneckId",
+    "capitalId",
+    "location",
+    "targetGroup",
+    "affectedPopulation",
+    "causalHypothesis",
+    "theoryOfChange",
+    "mechanism",
+    "responsible",
+    "partners",
+    "authority",
+    "financialSource",
+    "humanResources",
+    "legalNeeds",
+    "capitalCost",
+    "maintenanceCost",
+    "durationMonths",
+    "dependencies",
+    "baseline",
+    "outputIndicator",
+    "outcomeIndicator",
+    "impactIndicator",
+    "targetDate",
+    "risks",
+    "sideEffects",
+    "stopRule",
+    "successCriteria",
+    "scaleRule",
+    "adjustRule",
+    "endRule",
+    "lesson",
+    "status",
+    "effects"
+   ]
+  ],
+  [
+   "nexus_learning_memory",
+   [
+    "id",
+    "missionId",
+    "problem",
+    "hypothesis",
+    "decision",
+    "intervention",
+    "context",
+    "baseline",
+    "outcome",
+    "sideEffect",
+    "cause",
+    "lesson",
+    "rule",
+    "reuseCondition",
+    "reviewDate",
+    "credibility",
+    "humanApproval"
+   ]
+  ],
+  [
+   "nexus_runs",
+   [
+    "id",
+    "mission_id",
+    "geography_id",
+    "time_period",
+    "started_at",
+    "completed_at",
+    "status",
+    "axes",
+    "coverage",
+    "calibration"
+   ]
+  ],
+  [
+   "nexus_surveys",
+   [
+    "id",
+    "geography_id",
+    "answers",
+    "scores",
+    "created_at"
+   ]
+  ]
+ ]
+}

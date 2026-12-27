@@ -1,0 +1,79 @@
+﻿مسیر,سطر,دستورهای شناسایی‌شده,Git blob,اجرای تازه
+netlify/database/migrations/20261218170532_create_districts/migration.sql,8,"CREATE INDEX ""district_city""، CREATE TABLE ""districts""",5727b7cb389a002f06a36823dd5a274d3b34dd8a,اجرا در خوشه موقت
+netlify/database/migrations/20261218171000_import_atlas.sql,8353,INSERT INTO districts,e083e403f70bcb13a3c3a092cb35fc15001d00a6,اجرا در خوشه موقت
+netlify/database/migrations/20261218205107_add_city_catalog/migration.sql,7,"CREATE TABLE ""cities""",a3abe297af26b694075eec7a26d3435936ba3a9b,اجرا در خوشه موقت
+netlify/database/migrations/20261218205300_catalog.sql,912,INSERT INTO cities,17be2d11f27af0b232d211e5084a58739a9a3448,اجرا در خوشه موقت
+netlify/database/migrations/20261218205301_catalog.sql,661,INSERT INTO cities,9e08f93123bbdef0d34f49881c4c238174af2c88,اجرا در خوشه موقت
+netlify/database/migrations/20261218205302_areas.sql,912,INSERT INTO districts,02652e79e8ea5fd20d23f529638bb203cae1282f,اجرا در خوشه موقت
+netlify/database/migrations/20261218205303_areas.sql,912,INSERT INTO districts,f2fbfd367060351a74c503a07b91437a2938ae54,اجرا در خوشه موقت
+netlify/database/migrations/20261218205304_areas.sql,912,INSERT INTO districts,caa78ca0c9b15a8e5f4cdf993e2b318c5fff2489,اجرا در خوشه موقت
+netlify/database/migrations/20261218205305_areas.sql,912,INSERT INTO districts,48013e32d9793dd28d346862fc41e3c247610322,اجرا در خوشه موقت
+netlify/database/migrations/20261218205306_areas.sql,912,INSERT INTO districts,b9c44f1899c6620043e8ac4c355de3c0f6ffba87,اجرا در خوشه موقت
+netlify/database/migrations/20261218205307_areas.sql,912,INSERT INTO districts,a49dec8cdf410d89cc94eeb4da69b4064eaf7f4c,اجرا در خوشه موقت
+netlify/database/migrations/20261218205308_areas.sql,912,INSERT INTO districts,360bed46404588c6ad228bf03d98c0c1b820a57c,اجرا در خوشه موقت
+netlify/database/migrations/20261218205309_areas.sql,912,INSERT INTO districts,5872204a2217f8a3cb3010d3d3389df797b1970a,اجرا در خوشه موقت
+netlify/database/migrations/20261218205310_areas.sql,912,INSERT INTO districts,7149a70552d3215284ea51a6e9255fcd3863dd89,اجرا در خوشه موقت
+netlify/database/migrations/20261218205311_areas.sql,912,INSERT INTO districts,f2e8855e68016eac70e597a35406455a224204f2,اجرا در خوشه موقت
+netlify/database/migrations/20261218205312_areas.sql,912,INSERT INTO districts,23aa338c8807239cd0ac87061cb1f5f2597bc959,اجرا در خوشه موقت
+netlify/database/migrations/20261218205313_areas.sql,912,INSERT INTO districts,62688f87f9239c0b9a12a1d03692118420279978,اجرا در خوشه موقت
+netlify/database/migrations/20261218205314_areas.sql,912,INSERT INTO districts,7c1cc6ac59b6913e6432d33799920b2510d80ad6,اجرا در خوشه موقت
+netlify/database/migrations/20261218205315_areas.sql,373,INSERT INTO districts,529184c3e2d25e2f3680ddf8a6124c4037a6214e,اجرا در خوشه موقت
+netlify/database/migrations/20261218213500_enrich.sql,409,UPDATE cities,dc7b0319c28b274014f592291dc897209205b569,اجرا در خوشه موقت
+netlify/database/migrations/20261218213501_enrich.sql,751,UPDATE districts,5d443c1c7410fb3f7635e8735cc434c9a67b18da,اجرا در خوشه موقت
+netlify/database/migrations/20261218213502_enrich.sql,751,UPDATE districts,c030f3faf84b9e1dfaf72321b842f620e0e5b970,اجرا در خوشه موقت
+netlify/database/migrations/20261218213503_enrich.sql,751,UPDATE districts,a2c106dd4072267899df9ffda152b1d6b303ff4a,اجرا در خوشه موقت
+netlify/database/migrations/20261218213504_enrich.sql,751,UPDATE districts,eb8f885a77799719ddec564e7a84f6b7dcc61afc,اجرا در خوشه موقت
+netlify/database/migrations/20261218213505_enrich.sql,751,UPDATE districts,56161e438dc3bbe7e192319f0dcfeb946dd6155d,اجرا در خوشه موقت
+netlify/database/migrations/20261218213506_enrich.sql,751,UPDATE districts,961c580422e5d04980ffb6c41cdd042d908fdf6f,اجرا در خوشه موقت
+netlify/database/migrations/20261218213507_enrich.sql,751,UPDATE districts,7aacd8b3c96ff5eb634f7a71762687ed7e249b92,اجرا در خوشه موقت
+netlify/database/migrations/20261218213508_enrich.sql,751,UPDATE districts,e9308a78947ea48a1241d7819defa4363cb4c69e,اجرا در خوشه موقت
+netlify/database/migrations/20261218213509_enrich.sql,751,UPDATE districts,8785c8c8f0460f0b629c8c24e42b2d5fe0a1e759,اجرا در خوشه موقت
+netlify/database/migrations/20261218213510_enrich.sql,751,UPDATE districts,5a42f3101dfe0eff3853c49091e5a40684b43296,اجرا در خوشه موقت
+netlify/database/migrations/20261218213511_enrich.sql,751,UPDATE districts,a536ba4d56d00c8aae80cb21ed7c564e022f293f,اجرا در خوشه موقت
+netlify/database/migrations/20261218213512_enrich.sql,751,UPDATE districts,494dac9d104d93d6269297efc382af7432976e9f,اجرا در خوشه موقت
+netlify/database/migrations/20261218213513_enrich.sql,751,UPDATE districts,7e7d4fce19e312cbae65409beb360ba1d324e01f,اجرا در خوشه موقت
+netlify/database/migrations/20261218213514_enrich.sql,751,UPDATE districts,93763f7debac6a6cd24e929d11f45050ce1f7758,اجرا در خوشه موقت
+netlify/database/migrations/20261218213515_enrich.sql,751,UPDATE districts,cd6a8278cca309bb16b6be7753c8acb92467efdc,اجرا در خوشه موقت
+netlify/database/migrations/20261218213516_enrich.sql,751,UPDATE districts,3a6f05f95443a4d656e14414a6597cefcbec724f,اجرا در خوشه موقت
+netlify/database/migrations/20261218213517_enrich.sql,69,UPDATE districts,ea493e0a4a0dd5d26b7146e426005b2432761073,اجرا در خوشه موقت
+netlify/database/migrations/20261218213520_enrich.sql,261,CREATE INDEX district_city_identifier، INSERT INTO districts,5007316fc9f77a691e89256098779e9ae0944c30,اجرا در خوشه موقت
+netlify/database/migrations/20261218220000_spatial.sql,101,UPDATE cities,4025e829105e504a711bf0fa21da6d9cead5a687,اجرا در خوشه موقت
+netlify/database/migrations/20261218220001_spatial.sql,101,UPDATE cities,dc493adb44918ccdeebe27ffc44bce8c646f1e75,اجرا در خوشه موقت
+netlify/database/migrations/20261218220002_spatial.sql,101,UPDATE cities,d967f27302a2fb7c2a0b71a28026c415273aa13d,اجرا در خوشه موقت
+netlify/database/migrations/20261218220003_spatial.sql,101,UPDATE cities,164646b60f5753a72c64ffc28e48bef0b8b67f66,اجرا در خوشه موقت
+netlify/database/migrations/20261218220004_spatial.sql,101,UPDATE cities,9c7bd45546e31bf74941e904cf275587db44049b,اجرا در خوشه موقت
+netlify/database/migrations/20261218220005_spatial.sql,101,UPDATE cities,1b0c9b43328c886b1078cce97efefae5b48330a4,اجرا در خوشه موقت
+netlify/database/migrations/20261218220006_spatial.sql,100,UPDATE cities,6f8524b82f7390161f27fe1148b93542e0a26cc9,اجرا در خوشه موقت
+netlify/database/migrations/20261218220010_spatial.sql,16,DELETE FROM cities، UPDATE districts,28ff3dce091edb7e5e381cc500e5d9555705944b,اجرا در خوشه موقت
+netlify/database/migrations/20261218220011_spatial.sql,641,UPDATE districts,be01ff68f51fc23d3e599c1b06fc5fb3051f70d4,اجرا در خوشه موقت
+netlify/database/migrations/20261218220012_spatial.sql,641,UPDATE districts,25fc069cc8c2a6a1acd0388e0855895960ee21a1,اجرا در خوشه موقت
+netlify/database/migrations/20261218220013_spatial.sql,641,UPDATE districts,166622b5e3606cf3ff3d9f06ec1f35c23e001089,اجرا در خوشه موقت
+netlify/database/migrations/20261218220014_spatial.sql,641,UPDATE districts,8f277f680f51738112eb8197e20472014fcb5d38,اجرا در خوشه موقت
+netlify/database/migrations/20261218220015_spatial.sql,641,UPDATE districts,6135c7ca35ac5bd56f75134b5184e4dc4ef9b0a1,اجرا در خوشه موقت
+netlify/database/migrations/20261218220016_spatial.sql,641,UPDATE districts,1bffef28d4c586351c15ece2040f8cb08a14742b,اجرا در خوشه موقت
+netlify/database/migrations/20261218220017_spatial.sql,641,UPDATE districts,edd228424e63c47361f0adce5c5ab04dee5bedfb,اجرا در خوشه موقت
+netlify/database/migrations/20261218220018_spatial.sql,641,UPDATE districts,ac9b5d89c30c04541c603841eddb32acf592e375,اجرا در خوشه موقت
+netlify/database/migrations/20261218220019_spatial.sql,641,UPDATE districts,a288a7003f0282979f9ccad76e1ffc59e6826309,اجرا در خوشه موقت
+netlify/database/migrations/20261218220020_spatial.sql,641,UPDATE districts,057201418b2802da680efbca09301a51f8101be4,اجرا در خوشه موقت
+netlify/database/migrations/20261218220021_spatial.sql,641,UPDATE districts,9dd853042e8699e006bddb8fe52b5f0a4de32b6f,اجرا در خوشه موقت
+netlify/database/migrations/20261218220022_spatial.sql,641,UPDATE districts,09047165d3135e588a79aa438d66e68c9af60a43,اجرا در خوشه موقت
+netlify/database/migrations/20261218220023_spatial.sql,641,UPDATE districts,9084ca992d9928f708e44cd3c3ab2a23d59cab4e,اجرا در خوشه موقت
+netlify/database/migrations/20261218220024_spatial.sql,641,UPDATE districts,25b51e8ffdd2a7e3c807aa9c8da20831b3513ca9,اجرا در خوشه موقت
+netlify/database/migrations/20261218220025_spatial.sql,641,UPDATE districts,ed4533fa7183baa5f2b00827e80bb4d258c6ec79,اجرا در خوشه موقت
+netlify/database/migrations/20261218220026_spatial.sql,641,UPDATE districts,6c3da2ce4ec5a1d09407d860b033a8079c33031b,اجرا در خوشه موقت
+netlify/database/migrations/20261218220027_spatial.sql,641,UPDATE districts,8f73c2cde8bbc08a89a65711efc0ffa92b75a7d1,اجرا در خوشه موقت
+netlify/database/migrations/20261218220028_spatial.sql,588,UPDATE districts,7ca0624b9e17f8c9400fa01c6c4dfb1f3bfebaa1,اجرا در خوشه موقت
+netlify/database/migrations/20261218220040_spatial.sql,151,INSERT INTO districts,8f00339cddcd41d67956619951fbd747ffb70f7d,اجرا در خوشه موقت
+netlify/database/migrations/20261218220041_spatial.sql,151,INSERT INTO districts,a040895cd4e1c71ba75548084c58bac9d01d7ce2,اجرا در خوشه موقت
+netlify/database/migrations/20261218220042_spatial.sql,151,INSERT INTO districts,c4188f8bb62e35e6897ec9a55cb2d40353d149ce,اجرا در خوشه موقت
+netlify/database/migrations/20261218220043_spatial.sql,151,INSERT INTO districts,509c9b59dc42206527100395a21405d6a7b86e10,اجرا در خوشه موقت
+netlify/database/migrations/20261218220044_spatial.sql,151,INSERT INTO districts,3f34c50e23dd9023458b5d7b0d3944fdaeabc367,اجرا در خوشه موقت
+netlify/database/migrations/20261218220045_spatial.sql,151,INSERT INTO districts,1fb3a92446081211bfc1a9d2dffc9618081875c5,اجرا در خوشه موقت
+netlify/database/migrations/20261218220046_spatial.sql,151,INSERT INTO districts,051994d3e851de7e70d37899558b9fa5e94f85fb,اجرا در خوشه موقت
+netlify/database/migrations/20261218220047_spatial.sql,151,INSERT INTO districts,935133fcd993a0803755866b6cb3b0118d424112,اجرا در خوشه موقت
+netlify/database/migrations/20261218220048_spatial.sql,151,INSERT INTO districts,246499a32b243d422c016513a4aa06d722daa1b6,اجرا در خوشه موقت
+netlify/database/migrations/20261218220049_spatial.sql,90,INSERT INTO districts,70d189a36acf7973959e00bbe1dadbbe5a42b650,اجرا در خوشه موقت
+netlify/database/migrations/202612210100_complete_00_cities.sql,50,UPDATE cities,0f3f4a8e48810fde5000202d1529570db63b27b3,اجرا در خوشه موقت
+netlify/database/migrations/202612210200_complete_00_areas.sql,7,INSERT INTO districts,3cb14b30c4b51a80cb1775f67b2a1377c8bf09f2,اجرا در خوشه موقت
+netlify/database/migrations/202612210300_nexus_schema.sql,146,CREATE INDEX IF NOT EXISTS nexus_obs_geo، CREATE INDEX IF NOT EXISTS nexus_obs_indicator، CREATE TABLE IF NOT EXISTS nexus_bottlenecks، CREATE TABLE IF NOT EXISTS nexus_interventions، CREATE TABLE IF NOT EXISTS nexus_learning_memory، CREATE TABLE IF NOT EXISTS nexus_observations، CREATE TABLE IF NOT EXISTS nexus_runs، CREATE TABLE IF NOT EXISTS nexus_sources,3e0197e03566520e68d85c06551fe8e2437d3822,اجرا در خوشه موقت
+netlify/database/migrations/202612210400_nexus_surveys.sql,9,CREATE INDEX IF NOT EXISTS nexus_surveys_geo، CREATE TABLE IF NOT EXISTS nexus_surveys,0407e2d0463779c7ff1b6d96a54e48c4870895b3,اجرا در خوشه موقت

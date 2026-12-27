@@ -1,0 +1,46 @@
+
+ RUN  v5.0.5 ./test
+
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > normalizes positive indicator 6ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > normalizes negative indicator 0ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > returns null when L equals U 0ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > normalizeIndicator respects direction 0ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > reverse likert 0ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > chain profile scenario 01 1ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > equity gap scenario 02 0ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > equity insufficient evidence 0ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > survey reverse scoring 2ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > priority score 1ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > safeguard status needs data without baseline 1ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > data gap report 0ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > learning gate 0ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > learning status imbalance 1ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > detect bottlenecks 1ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > capital score coverage 1ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > axis scores 1ms
+ ✓ src/lib/nexus/nexus.test.ts > Nexus scientific engine > status band 0ms
+ ✓ src/lib/ara.test.ts > ARA data pack > indexes 391 Tehran neighborhoods and the core-40 registry 5ms
+ ✓ src/lib/ara.test.ts > ARA data pack > matches Vanak district to its ARA neighborhood 1ms
+ ✓ src/lib/ara.test.ts > ARA data pack > feeds H1, H3 and E4 from official Tehran layers 2ms
+ ✓ src/lib/ara.test.ts > ARA data pack > returns a percentile against the Tehran reference distribution 1ms
+ ✓ src/lib/ara.test.ts > ARA data pack > returns null for areas outside Tehran 0ms
+ ✓ src/lib/ara.test.ts > ARA data pack > calibrates Tehran indicator scores with the ARA reference percentile 48ms
+ ✓ src/lib/ara.test.ts > ARA data pack > keeps PROVISIONAL outside Tehran or without reference coverage 4ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus causal inference > builds hypotheses and a causal graph for bottlenecked chains 54ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus causal inference > marks a hypothesis rejected when there is no drop 4ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus intervention design and evaluation > designs interventions with baseline, criteria and priority 2ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus intervention design and evaluation > evaluates change against a prior run 1ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus intervention design and evaluation > portfolio prioritizes higher severity and lower feasibility 1ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus learning memory > embeds text and ranks similar lessons 2ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus learning memory > retrieves memory matches in the engine 2ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus calibration and survey > calibrates with a city reference distribution 3ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus calibration and survey > scores the 15-item survey with reverse items and uses it for the chain 3ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus calibration and survey > detects reverse-item triggers 1ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus multi-agent cycle > runs all agent steps in order and produces a narrative 4ms
+ ✓ src/lib/nexus/pipeline.test.ts > Nexus multi-agent cycle > designs interventions inside a cycle 2ms
+
+ Test Files  3 passed (3)
+      Tests  37 passed (37)
+   Start at  03:22:29
+   Duration  3.46s (environment 49%, transform 38%, import 10%, tests 2%, worker 1%)
+

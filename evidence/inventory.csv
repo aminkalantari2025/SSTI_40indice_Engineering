@@ -1,0 +1,235 @@
+﻿فایل,بایت,Git blob,مؤلفه,ریشه,وابستگی محلی,مصرف کننده شامل نوع,مسیر بالقوه تست
+.gitignore,67,bc6310f2c3c5ee96849cfec29323c9fd11e7446f,مستند یا تنظیم پروژه,خارج گراف دو صفحه,,,بدون مسیر آزمون
+AGENTS.md,851,b6ce08ae978e8a5d57416766b864a54d7da248ea,مستند یا تنظیم پروژه,خارج گراف دو صفحه,,,بدون مسیر آزمون
+PROJECT_STATUS.md,7782,1e3bef7a6389e4cfc5cfba7f4594f049eb3ffce7,مستند یا تنظیم پروژه,خارج گراف دو صفحه,,,بدون مسیر آزمون
+README.md,1817,82c91bf0ecc7f1f2b159e7e1d5aeca61a8fc7341,مستند یا تنظیم پروژه,خارج گراف دو صفحه,,,بدون مسیر آزمون
+data/narmak_checklist.xlsx,15479,ca0b9372d2db2ff8b89141712446ad6769340453,چک‌لیست ورودی,خارج گراف دو صفحه,,,بدون مسیر آزمون
+db/index.ts,307,cb4cde39a169dccb19eef769e34d46da5e8c9754,db,خانه هوش,db/schema.ts,src/lib/atlas.functions.ts، src/lib/nexus.functions.ts,بدون مسیر آزمون
+db/schema.ts,6110,73ad25598131d98a93868df36af3eb112edb554c,cities / districts / nexusSources / nexusObservations / nexusBottlenecks / nexusInterventions / nexusLearningMemory,خانه هوش,src/lib/indicators.ts، src/lib/nexus/types.ts,db/index.ts، src/lib/atlas.functions.ts، src/lib/nexus.functions.ts,بدون مسیر آزمون
+drizzle.config.ts,170,2e051fc746f40b99b77999b2a6e651d59b7aff2e,واسط یا پیکربندی,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify.toml,288,93c0a7c412f4c8b59b3be7e45afba24a86dd2ebf,مستند یا تنظیم پروژه,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218170532_create_districts/migration.sql,209,5727b7cb389a002f06a36823dd5a274d3b34dd8a,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218170532_create_districts/snapshot.json,2116,cc90f6634b485434b920d2f061ac1536dba2a3ad,تصویر ساختار تاریخی,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218171000_import_atlas.sql,3809521,e083e403f70bcb13a3c3a092cb35fc15001d00a6,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205107_add_city_catalog/migration.sql,145,a3abe297af26b694075eec7a26d3435936ba3a9b,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205107_add_city_catalog/snapshot.json,3847,417da431bb0d24b5f3487ac0ae4efe98302ff629,تصویر ساختار تاریخی,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205300_catalog.sql,560427,17be2d11f27af0b232d211e5084a58739a9a3448,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205301_catalog.sql,316443,9e08f93123bbdef0d34f49881c4c238174af2c88,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205302_areas.sql,2957676,02652e79e8ea5fd20d23f529638bb203cae1282f,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205303_areas.sql,1182742,f2fbfd367060351a74c503a07b91437a2938ae54,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205304_areas.sql,1039034,caa78ca0c9b15a8e5f4cdf993e2b318c5fff2489,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205305_areas.sql,994232,48013e32d9793dd28d346862fc41e3c247610322,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205306_areas.sql,801634,b9c44f1899c6620043e8ac4c355de3c0f6ffba87,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205307_areas.sql,1013848,a49dec8cdf410d89cc94eeb4da69b4064eaf7f4c,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205308_areas.sql,1180045,360bed46404588c6ad228bf03d98c0c1b820a57c,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205309_areas.sql,1524360,5872204a2217f8a3cb3010d3d3389df797b1970a,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205310_areas.sql,868471,7149a70552d3215284ea51a6e9255fcd3863dd89,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205311_areas.sql,818970,f2e8855e68016eac70e597a35406455a224204f2,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205312_areas.sql,785811,23aa338c8807239cd0ac87061cb1f5f2597bc959,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205313_areas.sql,737054,62688f87f9239c0b9a12a1d03692118420279978,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205314_areas.sql,612300,7c1cc6ac59b6913e6432d33799920b2510d80ad6,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218205315_areas.sql,292884,529184c3e2d25e2f3680ddf8a6124c4037a6214e,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213500_enrich.sql,55485,dc7b0319c28b274014f592291dc897209205b569,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213501_enrich.sql,2103650,5d443c1c7410fb3f7635e8735cc434c9a67b18da,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213502_enrich.sql,876526,c030f3faf84b9e1dfaf72321b842f620e0e5b970,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213503_enrich.sql,557585,a2c106dd4072267899df9ffda152b1d6b303ff4a,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213504_enrich.sql,368421,eb8f885a77799719ddec564e7a84f6b7dcc61afc,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213505_enrich.sql,538853,56161e438dc3bbe7e192319f0dcfeb946dd6155d,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213506_enrich.sql,293521,961c580422e5d04980ffb6c41cdd042d908fdf6f,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213507_enrich.sql,464239,7aacd8b3c96ff5eb634f7a71762687ed7e249b92,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213508_enrich.sql,636571,e9308a78947ea48a1241d7819defa4363cb4c69e,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213509_enrich.sql,434430,8785c8c8f0460f0b629c8c24e42b2d5fe0a1e759,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213510_enrich.sql,593503,5a42f3101dfe0eff3853c49091e5a40684b43296,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213511_enrich.sql,485987,a536ba4d56d00c8aae80cb21ed7c564e022f293f,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213512_enrich.sql,331914,494dac9d104d93d6269297efc382af7432976e9f,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213513_enrich.sql,596832,7e7d4fce19e312cbae65409beb360ba1d324e01f,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213514_enrich.sql,469447,93763f7debac6a6cd24e929d11f45050ce1f7758,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213515_enrich.sql,591905,cd6a8278cca309bb16b6be7753c8acb92467efdc,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213516_enrich.sql,468182,3a6f05f95443a4d656e14414a6597cefcbec724f,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213517_enrich.sql,47391,ea493e0a4a0dd5d26b7146e426005b2432761073,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218213520_enrich.sql,218101,5007316fc9f77a691e89256098779e9ae0944c30,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220000_spatial.sql,555047,4025e829105e504a711bf0fa21da6d9cead5a687,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220001_spatial.sql,178934,dc493adb44918ccdeebe27ffc44bce8c646f1e75,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220002_spatial.sql,215383,d967f27302a2fb7c2a0b71a28026c415273aa13d,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220003_spatial.sql,35219,164646b60f5753a72c64ffc28e48bef0b8b67f66,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220004_spatial.sql,13697,9c7bd45546e31bf74941e904cf275587db44049b,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220005_spatial.sql,13214,1b0c9b43328c886b1078cce97efefae5b48330a4,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220006_spatial.sql,11809,6f8524b82f7390161f27fe1148b93542e0a26cc9,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220010_spatial.sql,870,28ff3dce091edb7e5e381cc500e5d9555705944b,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220011_spatial.sql,382524,be01ff68f51fc23d3e599c1b06fc5fb3051f70d4,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220012_spatial.sql,575138,25fc069cc8c2a6a1acd0388e0855895960ee21a1,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220013_spatial.sql,204061,166622b5e3606cf3ff3d9f06ec1f35c23e001089,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220014_spatial.sql,131427,8f277f680f51738112eb8197e20472014fcb5d38,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220015_spatial.sql,147625,6135c7ca35ac5bd56f75134b5184e4dc4ef9b0a1,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220016_spatial.sql,125182,1bffef28d4c586351c15ece2040f8cb08a14742b,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220017_spatial.sql,147849,edd228424e63c47361f0adce5c5ab04dee5bedfb,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220018_spatial.sql,188011,ac9b5d89c30c04541c603841eddb32acf592e375,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220019_spatial.sql,320008,a288a7003f0282979f9ccad76e1ffc59e6826309,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220020_spatial.sql,210523,057201418b2802da680efbca09301a51f8101be4,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220021_spatial.sql,269939,9dd853042e8699e006bddb8fe52b5f0a4de32b6f,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220022_spatial.sql,215444,09047165d3135e588a79aa438d66e68c9af60a43,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220023_spatial.sql,144838,9084ca992d9928f708e44cd3c3ab2a23d59cab4e,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220024_spatial.sql,201017,25b51e8ffdd2a7e3c807aa9c8da20831b3513ca9,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220025_spatial.sql,157092,ed4533fa7183baa5f2b00827e80bb4d258c6ec79,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220026_spatial.sql,285712,6c3da2ce4ec5a1d09407d860b033a8079c33031b,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220027_spatial.sql,173313,8f73c2cde8bbc08a89a65711efc0ffa92b75a7d1,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220028_spatial.sql,115658,7ca0624b9e17f8c9400fa01c6c4dfb1f3bfebaa1,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220040_spatial.sql,92780,8f00339cddcd41d67956619951fbd747ffb70f7d,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220041_spatial.sql,92194,a040895cd4e1c71ba75548084c58bac9d01d7ce2,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220042_spatial.sql,92947,c4188f8bb62e35e6897ec9a55cb2d40353d149ce,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220043_spatial.sql,97684,509c9b59dc42206527100395a21405d6a7b86e10,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220044_spatial.sql,91540,3f34c50e23dd9023458b5d7b0d3944fdaeabc367,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220045_spatial.sql,93710,1fb3a92446081211bfc1a9d2dffc9618081875c5,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220046_spatial.sql,91705,051994d3e851de7e70d37899558b9fa5e94f85fb,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220047_spatial.sql,89152,935133fcd993a0803755866b6cb3b0118d424112,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220048_spatial.sql,87666,246499a32b243d422c016513a4aa06d722daa1b6,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/20261218220049_spatial.sql,54373,70d189a36acf7973959e00bbe1dadbbe5a42b650,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/202612210100_complete_00_cities.sql,73628,0f3f4a8e48810fde5000202d1529570db63b27b3,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/202612210200_complete_00_areas.sql,3193,3cb14b30c4b51a80cb1775f67b2a1377c8bf09f2,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/202612210300_nexus_schema.sql,4006,3e0197e03566520e68d85c06551fe8e2437d3822,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+netlify/database/migrations/202612210400_nexus_surveys.sql,310,0407e2d0463779c7ff1b6d96a54e48c4870895b3,مهاجرت مرتب‌شده,خارج گراف دو صفحه,,,بدون مسیر آزمون
+package.json,1551,c76bfbd0c9e7d9a177b4e2f0892f4cfec29323f6,مستند یا تنظیم پروژه,خارج گراف دو صفحه,,,بدون مسیر آزمون
+playwright.config.ts,447,b50126224c164135dc7e112558b958d8fa7c1115,واسط یا پیکربندی,خارج گراف دو صفحه,,,بدون مسیر آزمون
+pnpm-lock.yaml,272272,6eb25841af1d57c8e3c46d8d5b71c61714d2e347,مستند یا تنظیم پروژه,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/README.md,4916,073a806e8d6783c22ff817819d1d32a7b7ad3663,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/catalogs/data_gov_direct_priority_indicator_map.json,8639389,279a9649f84c2ba13c28ee7a8775467f7bfd1afb,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/catalogs/data_gov_geo_coverage_gap_fa.txt,8469,cc4731c5e1bf8e79cdadf495af1351befdf958ba,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/catalogs/data_gov_row_level_geo.json,12651737,128786f45a8469cf2c0f7acdc98fd6deb3b61f87,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/catalogs/data_gov_usable_files_fa.txt,1756783,0e31d46a33529ae400d4c831c73f78177ca2ebe9,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/cities/khomein-admin.json,550,8c682734940c3a0bbc94ea47284227e3e6d296b5,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/cities/khomein.json,550,8c682734940c3a0bbc94ea47284227e3e6d296b5,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/cities/محلات شهر خمین.geojson,25928,516b29f42fbb13f090a8450d5da2ce172c83ef73,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/cities/محلات شهر کرج.geojson,358434,d6e9fa28fa018a13ec0d04efebd181354e00b045,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/iran-map.svg,109168,d1ea3042dcfa7120383ad70013a753d2beeb9e35,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/spatial/health-facilities.json,73232,cf5fc348f6c29ab8bfa8443a336e0fbb9fb4b2d8,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/spatial/hospital-access.json,9583,1fbfa2f1bdb5aac96305e0031d6741463311bc85,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/spatial/infographic-province.json,131751,0966bd37e65377ec0320fc1e9fb121aad8a8b2a8,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/spatial/province-geo-stats.json,21350,2ffb8127991f65a1de34872591150cb4d70ce5a0,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/spatial/transport-points.json,150426,16111a60b43977d750ce3d2a28b09a79ba9d116c,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/geography/tehran/محلات رسمی شهرداری تهران (۳۹۱ محله).geojson,1450492,ce2db070652617310c34547245f80544f6230a44,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/cities/README.md,607,31e6efa17151a844503053722ec7e5eaa8f2887f,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/cbi_houseprice_tehran.csv,32617,c7f83de9bc2e23f4501fcfe162c583761f5575bc,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/cpi_tehran_province_urban.csv,4762,770cd23d12cecc583a18e4d2182a14e02f91cc03,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/layers/tehran_education_sae_v2.xlsx,113238,387148fa5ba2f30ba2f8645d598622ef38ad3823,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/layers/tehran_housing_affordability_1405-07.xlsx,228837,23d1143528a1c243ff03d1f75118d6344668c806,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/layers/tehran_street_lighting_v3.csv,141080,fe09b244cdc356ab73fd455311f6a9b17eb8badb,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/layers/tehran_street_lighting_v3_dark_streets.csv,514051,04ee42546f3ec99ce18877ccd82df6cd17b386ab,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/layers/tehran_street_lighting_v3_validation.csv,2368,f23c20350764ba1d44c699a6d174c3b6bc3eab9f,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/layers/tehran_sustainable_employment_sae.xlsx,129185,286b2263b2918d947311d35ce63bca6ab58c27d6,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/publications_extract.json,7228,f57bde6ebd15e91f0c512f0953df1f8bc65b7800,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/tehran-district-population.xls,46592,ea0cb365a962660e15d859f6f6cf25ef20dbd9c3,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/raw/tehran-mahalat-population.xlsx,28919,db680ea9330b4ebc8018fed95c89ae432b1717a0,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/reference/README.md,391,7339838af9178b635fa24f129b35486e0d48c08f,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/reference/reference_distribution_tehran.json,20907,19999972072357f4160dd75cc11398d9c608dcc4,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/tehran/district_reference.json,202339,185a9de8f0ef91028d65c7e64484be863a474928,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/tehran/layers_match_report.csv,54257,1b14d181f922dd5da0d7ebbf8152dc2a06fa4620,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/tehran/match_report.csv,21708,5cbfd3ff5998a35daf51f22bab6decf19c176c40,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/tehran/neighborhood_layers_v1.json,1680928,06f435fb8adb971e92c8b7261221a961b4147622,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/official/tehran/pop_neighborhood_1395.csv,50040,b0af97aa1602b943aa5deda7be3109bd108f0e5d,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/agriculture/livestock-surveys.json,1693900,136c52de50ebc50a09fea775805f1b0e40e53343,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/HS2017-_CPC2-_2.1.json,4466,f06119cfabce037185f146c59e953d21085cd7d0,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ICATUS1398.json,2368,a57ff669d01e7cdd853850f104e6578704750d7e,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCED4_83_95_1997_2011.json,1178,10b7111e78d126dc3ce2ed4a2e83dfaa957aaa65,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCED4_95_2011.json,771,00f55c67c45439bf89f79736d9fd3b210e77d28e,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCED4_95_83.json,858,97717a60b78ea2c1e6f87bea3255ea9c83587460,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCED83_95.json,841,8088d1f2c2e1e4bc4164f6c2e99bce9ce48a4622,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCO.json,754,a0167c0f38e3b172481cbcad44928f98a175b371,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCO5.json,1497,20ab94fc3cf8c6b9b10b59bf4fcbc18469abf9a6,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCO6.json,768,ad0e16b7a853b7f473091043365c5902ca41c135,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCO7.json,1072,6cadc793c19cdab58dadb4dbbe4de1ff20141aec,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISCO__1_.json,758,7db99938cdea03e7e8ecc4f2752a6ece5ce2da52,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISIC-j_1.json,835,11c8925692391f2164630687d3ef3802ca7af39f,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/classifications/ISIC-j_2.json,1197,f3186f8545f4a22b181a0854c49250cbc12b225d,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/development/icpd-indicators.json,45833,711a8141061623904c1a91a337d4a135749572f3,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/development/mdg-2014.json,3615773,0b60e077b42817cea4d3556948b606892d804d38,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/development/plan6-indicators.json,476358,08f4a646fd8f402dc3988b80e21482a2c9152a43,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/divisions/divisions-summary.json,3729,0f86515d4965c2742218a02437326204de2732c6,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/divisions/gazetteer.json,650523,89da0bd6c6652201b81756aecd29624ccf41bb62,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/geo/blocks-per-province.json,2060,fe0e0a45de691f1f4acd545a507ebdb66955f700,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/macro/blocks-per-subdistrict.json,823848,439a609822245627d01a316c321cac434219ad96,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/macro/census-blocks95.json,1689,97a1cff5c259733416aa98393f6cb751bf1b6a9c,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/population/estimates-1375-1395.json,2,0637a088a01e8ddab3bf3fa98dbe804cbde1a0dc,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/population/estimates-1385-1395.json,6916,b19a652e3a622536127fa33fb43aeaf4d3bf8fa4,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/population/estimates-1390-1395.json,3209,f2a781849980b774015652816d8e7008d70de5cf,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/population/households-1385-1395.json,6374,bb170a6772e92e43cb8c8681907b8caec814ea07,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/population/national-1375-1395.json,2796,e35dbea62104c53c3cd35211e216a2392618cc6a,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/population/projections-1396-1415.json,144075,902fd5aa8ca3637a36e523b9a8bc234b8ad857a1,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/statistical/amarrasmi-registry.json,585631,ffedeb31069e7b517aa8b8dbb4a484a05c2dfbf2,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/portals/statistical/product-calendar.json,364657,482aa09a713350f3d2dff99e33247786d570609e,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/ara-data/registries/core_40.json,40683,de79ad18077eb6e7781eb838b30762cd6c41b946,بسته مرجع استاتیک آرا,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/boundaries-license.txt,1077,9add8fe2e7fbb0abb155b47ed6a07fde279cd41a,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/cities-license.txt,35167,131511c6e2504f2c1cc72713f146d2f59bd1ded5,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/favicon.ico,7622,6eb71d508b58413ece05bf8afa5b61fd01a4f577,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/favicon.svg,408,d1214f84a129ef3721929fce3e08010c33f0a600,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/img/narmak.webp,259060,7e3661fa85b21aa32aec185c117d4ef52257b00a,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/img/skyline.svg,1948,5c0712621558d1ff46bb7144ab57345e9d370e54,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/img/skyline.webp,163926,6d87fcf690eec05bdd2fe16e8fd613745ae4b447,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/img/tehran.webp,258708,e9c2c4449cec1c314fa5c86cc89c7ec86ecf7308,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/img/vanak.webp,1758434,cd5c9ebd1c0fb62890323eeababa7a8daaa905ab,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+public/tanstack-circle-logo.png,265387,9db3e67bade15d9ced50bdfc2393359c5f6f5712,دارایی وب,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/ara_build.mjs,8692,f30430020c50aa34987e0f5336f0c5141f59b045,base / outDir / read / write / normalize / layers / geojson,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/atlas.py,10190,887dddcc1e54c03d45263bf266197b8c56448e5e,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/cartography.py,3506,5d443a11bbb6443fd761f0a167a58d8eaf2e4344,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/catalog.py,7670,68eb5f4803c528c636c86efcd848ac1ab1f5eeea,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/checklist.py,840,89e61d64b6cb447d73ae912ec4ea5d5e6f89b09f,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/complete.py,26884,4d277d2520176b113689ad8cb1b854db9b628122,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/coverage.py,10411,86412cb21e703abe20c749846321178df7a7efe2,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/dev-local.mjs,5315,fe33533c09ca482c9065a350c3c5c856062c87fa,root / local / pgDir / dataDir / runDir / pgLog / port,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/enrich.py,10177,af41206969d8591d6ee2cad0123b8b095d8a23ae,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/expand.py,14847,0fc6f664fff7e8962c70b3be4abc018133daa1e6,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/extract.py,4163,36fffe5269ccb0e02474c55470f955e220f9fa63,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/snapshot.py,3021,84290bf0df36fc1a1775643a23c388b899691f76,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/streets.py,3229,c9f89286dd7951aca0d4965e3603c1348e50aec1,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/urban.py,3505,f7f8ebcf22e2f9405b8c8afbdac33f6d55dede1e,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+scripts/urban_features.py,3560,e560440cc74ee6746efeb1f21b42803b9e979804,گردآوری یا تبدیل آفلاین,خارج گراف دو صفحه,,,بدون مسیر آزمون
+src/components/AraPanel.tsx,15093,75ea94f63c417361f859cfeb6f9d8cd351589e8c,Cell / show / LayerBlock / NeighborhoodDetails / AraPanel,خانه هوش,src/lib/ara.ts، src/lib/indicators.ts,src/components/Dashboard.tsx، src/components/NexusPage.tsx,بدون مسیر آزمون
+src/components/AtlasMap.tsx,9877,29be4584f72cc49a9d621024d9b5389b50cb3c4c,palette / latLng / text / AtlasMap / escape,خانه,src/lib/atlas.functions.ts، src/lib/indicators.ts، src/lib/initial.ts,src/components/Dashboard.tsx,بدون مسیر آزمون
+src/components/CausalInterventionPanel.tsx,10241,35999a69a4265c97dbb86a7b9f0f0edf868f2ba8,HYPOTHESIS_LABEL / STATUS_LABEL / VERDICT_LABEL / verdictClass / CausalInterventionPanel,هوش,src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/causal.ts، src/lib/nexus/types.ts,src/components/NexusPage.tsx,بدون مسیر آزمون
+src/components/Dashboard.tsx,16655,9776ee94c3b57dd1c1e3f4a096b235c7e8a77dcb,tabs / scrollToSection / Guide / Population / GeographyDetails / Dashboard / showIndicators,خانه,src/components/AraPanel.tsx، src/components/AtlasMap.tsx، src/components/NexusCard.tsx، src/components/Overview.tsx، src/components/SearchPanel.tsx، src/lib/indicators.ts، src/lib/initial.ts، src/lib/nexus/useNexusSave.ts، src/lib/research.functions.ts,src/routes/index.tsx,بدون مسیر آزمون
+src/components/MemoryPanel.tsx,4912,2f3360307f71c47e0e3872b3946918830ec2b3dd,MemoryPanel,هوش,src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/memory.ts، src/lib/nexus/useNexusData.ts,src/components/NexusPage.tsx,بدون مسیر آزمون
+src/components/NetworkPanel.tsx,3614,704c7175de82610ca2bcc9c18e2617b2ec7ab454,Cell / NetworkPanel,هوش,src/lib/indicators.ts، src/lib/nexus/network.ts,src/components/NexusPage.tsx,بدون مسیر آزمون
+src/components/NexusCard.tsx,10076,edd4cd24fae67384df79090ce566f0bffa2e2ea5,bandClass / qualityFa / calibrationFa / NexusCard,خانه هوش,src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/config.ts، src/lib/nexus/scientific.ts,src/components/Dashboard.tsx، src/components/NexusPage.tsx,بدون مسیر آزمون
+src/components/NexusPage.tsx,8135,df6af131794c978c98e1ee0ea4d6a41ce784d12c,tabs / NexusPage,هوش,src/components/AraPanel.tsx، src/components/CausalInterventionPanel.tsx، src/components/MemoryPanel.tsx، src/components/NetworkPanel.tsx، src/components/NexusCard.tsx، src/components/ProcessTimeline.tsx، src/components/SearchPanel.tsx، src/components/SurveyPanel.tsx، src/lib/atlas.functions.ts، src/lib/indicators.ts، src/lib/initial.ts، src/lib/nexus/agents.ts، src/lib/nexus/bridge.ts، src/lib/nexus/config.ts، src/lib/nexus/network.ts، src/lib/nexus/useNexusData.ts، src/lib/nexus/useNexusSave.ts,src/routes/nexus.tsx,بدون مسیر آزمون
+src/components/Overview.tsx,3064,bf35f885999c89eaeccf1e4ee4b495eebcab4903,Overview,خانه,src/lib/indicators.ts,src/components/Dashboard.tsx,بدون مسیر آزمون
+src/components/ProcessTimeline.tsx,6211,763be6c258f2cf17c028fd8ff3a977dc7c8f7a77,Step / STEP_ICON / stateLabel / ProcessTimeline / generateNarrative,هوش,src/lib/indicators.ts، src/lib/nexus.functions.ts، src/lib/nexus/agents.ts,src/components/NexusPage.tsx,بدون مسیر آزمون
+src/components/SearchPanel.tsx,7773,ea2e8029224497d47723c2d3fae9479b8211f35d,Option / Picker / choose / keys / capital / defaultEntry / byName,خانه هوش,src/lib/atlas.functions.ts، src/lib/indicators.ts، src/lib/initial.ts,src/components/Dashboard.tsx، src/components/NexusPage.tsx,بدون مسیر آزمون
+src/components/SurveyPanel.tsx,4350,10f0332461221c7d88791eadcc2ef04f22bddbf0,LAYERS / SCALE / SurveyPanel,هوش,src/lib/indicators.ts، src/lib/nexus/config.ts، src/lib/nexus/types.ts,src/components/NexusPage.tsx,بدون مسیر آزمون
+src/data/ara-cities.json,82862,09eda412a81666b96fbf6c1345cc849e8d3fc8e1,داده همراه یا سبک,خانه هوش,,src/lib/ara.ts,ara.test nexus.test pipeline.test
+src/data/ara-core40.json,35326,df5e3f5903c42ead3280e2fc6c4792cc21c5d267,داده همراه یا سبک,خانه هوش,,src/lib/ara.ts,ara.test nexus.test pipeline.test
+src/data/ara-tehran.json,423063,7f29b2f74ed39be424d2e0c2495f318514d8ba82,داده همراه یا سبک,خانه هوش,,src/lib/ara.ts,ara.test nexus.test pipeline.test
+src/lib/ara.test.ts,2699,36bac589da1423c0fb15e1349bdfd130697c8c86,vanak / arabicAlias,خارج گراف دو صفحه,src/lib/ara.ts، src/lib/indicators.ts، src/lib/initial.ts، src/lib/nexus/bridge.ts,,ara.test
+src/lib/ara.ts,8806,d04507b43d855be10aa872a5c17990d7081f259c,AraLayerMeta / AraNeighborhood / AraReference / AraData / AraCoreRecord / AraCityNeighborhood / AraCityBlock,خانه هوش,src/data/ara-cities.json، src/data/ara-core40.json، src/data/ara-tehran.json، src/lib/indicators.ts,src/components/AraPanel.tsx، src/lib/ara.test.ts، src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/config.ts,ara.test nexus.test pipeline.test
+src/lib/atlas.functions.ts,2200,1b917eb4657b6d62de27282b3d2329f183280883,cityKey / parent / listCities / listDistricts / getCity / getDistrict,خانه هوش,db/index.ts، db/schema.ts، src/lib/indicators.ts,src/components/AtlasMap.tsx، src/components/NexusPage.tsx، src/components/SearchPanel.tsx,بدون مسیر آزمون
+src/lib/checklist.ts,19772,4385ad742cc7a58a5a91f9f312bc31cfa821730c,checklist,خانه هوش,,src/lib/indicators.ts، src/lib/nexus/config.ts، src/lib/research.functions.ts,ara.test nexus.test pipeline.test
+src/lib/indicators.ts,12835,f2d494a7628b33c7380c669b271e21c345da77d6,Point / categories / Category / Place / Neighbor / City / Entry,خانه هوش,src/lib/ara.ts، src/lib/checklist.ts,db/schema.ts، src/components/AraPanel.tsx، src/components/AtlasMap.tsx، src/components/CausalInterventionPanel.tsx، src/components/Dashboard.tsx، src/components/MemoryPanel.tsx، src/components/NetworkPanel.tsx، src/components/NexusCard.tsx، src/components/NexusPage.tsx، src/components/Overview.tsx، src/components/ProcessTimeline.tsx، src/components/SearchPanel.tsx، src/components/SurveyPanel.tsx، src/lib/ara.test.ts، src/lib/ara.ts، src/lib/atlas.functions.ts، src/lib/initial.ts، src/lib/nexus/agents.ts، src/lib/nexus/bridge.ts، src/lib/nexus/calibration.ts، src/lib/nexus/causal.ts، src/lib/nexus/intervention.ts، src/lib/nexus/network.ts، src/lib/nexus/pipeline.test.ts، src/lib/nexus/useNexusSave.ts، src/lib/research.functions.ts,ara.test nexus.test pipeline.test
+src/lib/initial.ts,139856,299b3ae357b5a92c567bc313922530714f0ef3b5,initial / surroundings / totals,خانه هوش,src/lib/indicators.ts,src/components/AtlasMap.tsx، src/components/Dashboard.tsx، src/components/NexusPage.tsx، src/components/SearchPanel.tsx، src/lib/ara.test.ts، src/lib/nexus/pipeline.test.ts,ara.test pipeline.test
+src/lib/nexus.functions.ts,16528,d87bdad47666de0c8d031e54564f51f290b1e8b3,BottleneckInput / LessonInput / SaveInput / GEO_RE / CITY_RE / str / numOrNull,خانه هوش,db/index.ts، db/schema.ts، src/lib/nexus/calibration.ts، src/lib/nexus/llmGateway.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,src/components/ProcessTimeline.tsx، src/lib/nexus/useNexusData.ts، src/lib/nexus/useNexusSave.ts,بدون مسیر آزمون
+src/lib/nexus/agents.ts,11258,7373e1a042dbd4a342e523aafa7480534d4adbb1,CycleStepStatus / CycleStep / CycleResult / nowMs / runNexusCycle,هوش,src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/metacognition.ts، src/lib/nexus/orchestrator.ts، src/lib/nexus/types.ts,src/components/NexusPage.tsx، src/components/ProcessTimeline.tsx، src/lib/nexus/index.ts، src/lib/nexus/pipeline.test.ts,pipeline.test
+src/lib/nexus/bridge.ts,13004,f56f1fc89e3a38002adf57afba238ccd2b853cb1,MIN_REFERENCE_INDICATORS / NexusOptions / NexusResult / STAGE_BY_ROLE_PREFIX / stageOf / completeSurvey / computeNexus,خانه هوش,src/lib/ara.ts، src/lib/indicators.ts، src/lib/nexus/calibration.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/intervention.ts، src/lib/nexus/memory.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,src/components/CausalInterventionPanel.tsx، src/components/MemoryPanel.tsx، src/components/NexusCard.tsx، src/components/NexusPage.tsx، src/lib/ara.test.ts، src/lib/nexus/agents.ts، src/lib/nexus/pipeline.test.ts، src/lib/nexus/useNexusSave.ts,ara.test pipeline.test
+src/lib/nexus/calibration.ts,3148,113a73be7a1b15a1c563259e85fb012653fb9254,ReferenceDistribution / ReferenceMap / MIN_CITY_REFERENCE_SAMPLES / percentileFromValues / medianOf / quantileOf / CityMetricSample,خانه هوش,src/lib/indicators.ts، src/lib/nexus/config.ts,src/lib/nexus.functions.ts، src/lib/nexus/bridge.ts، src/lib/nexus/index.ts، src/lib/nexus/pipeline.test.ts، src/lib/nexus/useNexusData.ts,ara.test pipeline.test
+src/lib/nexus/causal.ts,10429,d34918e7b8028850460e2786010a738379dd4cd7,STAGE_LABEL_FA / CausalNode / CausalEdge / CausalGraph / stageLabel / capitalLabelFa / rowsForStage,خانه هوش,src/lib/indicators.ts، src/lib/nexus/config.ts، src/lib/nexus/memory.ts، src/lib/nexus/types.ts,src/components/CausalInterventionPanel.tsx، src/lib/nexus/bridge.ts، src/lib/nexus/index.ts، src/lib/nexus/intervention.ts، src/lib/nexus/pipeline.test.ts,ara.test pipeline.test
+src/lib/nexus/config.ts,7243,9bcb762ec08d36fc231d300f3738b4b4c7741e40,CAPITALS / CAPITAL_BY_CODE / STATUS_BANDS / NEGATIVE_INDICATORS / AXIS_BY_ROLE / axisFromRole / buildIndicatorDef,خانه هوش,src/lib/ara.ts، src/lib/checklist.ts، src/lib/nexus/types.ts,src/components/NexusCard.tsx، src/components/NexusPage.tsx، src/components/SurveyPanel.tsx، src/lib/nexus/bridge.ts، src/lib/nexus/calibration.ts، src/lib/nexus/causal.ts، src/lib/nexus/index.ts، src/lib/nexus/intervention.ts، src/lib/nexus/nexus.test.ts، src/lib/nexus/pipeline.test.ts، src/lib/nexus/scientific.ts,ara.test nexus.test pipeline.test
+src/lib/nexus/index.ts,356,109341d10d161874bec97f2da65796d20bc1fff0,واسط یا پیکربندی,خارج گراف دو صفحه,src/lib/nexus/agents.ts، src/lib/nexus/calibration.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/intervention.ts، src/lib/nexus/llmGateway.ts، src/lib/nexus/memory.ts، src/lib/nexus/metacognition.ts، src/lib/nexus/network.ts، src/lib/nexus/orchestrator.ts، src/lib/nexus/scientific.ts، src/lib/nexus/tools.ts، src/lib/nexus/types.ts,,بدون مسیر آزمون
+src/lib/nexus/intervention.ts,24398,309d44f67762edb4adb975f204a4d9152b5b3b69,InterventionEvaluation / Template / NEUTRAL_EFFECTS / TEMPLATES / STAGE_NUM / DesignInput / indicatorCodesForStage,خانه هوش,src/lib/indicators.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,src/lib/nexus/bridge.ts، src/lib/nexus/index.ts، src/lib/nexus/pipeline.test.ts، src/lib/nexus/useNexusData.ts,ara.test pipeline.test
+src/lib/nexus/llmGateway.ts,1751,dbfa1d8abcfc086bfbfd38c0eb57b68e68b2ae6e,loadLLMConfig / hasLLM / callLLM,خانه هوش,src/lib/nexus/types.ts,src/lib/nexus.functions.ts، src/lib/nexus/index.ts,بدون مسیر آزمون
+src/lib/nexus/memory.ts,7355,f1585e0434bbcb60594a4cd350d9a129e3e91e6a,LearningRecord / LessonInput / MemoryMatch / VECTOR_SIZE / tokens / hash / embedText,خانه هوش,,src/components/MemoryPanel.tsx، src/lib/nexus/bridge.ts، src/lib/nexus/causal.ts، src/lib/nexus/index.ts، src/lib/nexus/pipeline.test.ts، src/lib/nexus/useNexusData.ts,ara.test pipeline.test
+src/lib/nexus/metacognition.ts,3492,7208ff36d7b2cac974acc766779b88155421e01d,createState / understandMission / plan / monitor / evaluate / critique / logError,هوش,src/lib/nexus/types.ts,src/lib/nexus/agents.ts، src/lib/nexus/index.ts,pipeline.test
+src/lib/nexus/network.ts,7356,a4184505d599e78e2f7f9d8ada48423cc9466250,EARTH_RADIUS_M / NeighborPoint / NetworkAnalysis / toRad / haversineM / ringAreaM2 / ringPerimeterM,هوش,src/lib/indicators.ts,src/components/NetworkPanel.tsx، src/components/NexusPage.tsx، src/lib/nexus/index.ts,بدون مسیر آزمون
+src/lib/nexus/nexus.test.ts,4705,f77f06bb44ca577bd3cbadc00d42776eb8168a02,واسط یا پیکربندی,خارج گراف دو صفحه,src/lib/nexus/config.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,,nexus.test
+src/lib/nexus/orchestrator.ts,5914,7d8ffc1b43cf3c900c64e51cdc2f0f96f36af194,AGENTS / agentByCode / agentsByDomain / activateAgents,هوش,src/lib/nexus/types.ts,src/lib/nexus/agents.ts، src/lib/nexus/index.ts,pipeline.test
+src/lib/nexus/pipeline.test.ts,9175,4bcae4984625ad2b2303b32c9b12ae9f09ea400d,vanak,خارج گراف دو صفحه,src/lib/indicators.ts، src/lib/initial.ts، src/lib/nexus/agents.ts، src/lib/nexus/bridge.ts، src/lib/nexus/calibration.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/intervention.ts، src/lib/nexus/memory.ts، src/lib/nexus/scientific.ts,,pipeline.test
+src/lib/nexus/scientific.ts,15703,547a554d26e3ac98524294c866372c9cc30aad0a,clip / normalizePositive / normalizeNegative / normalizeIndicator / reverseLikert / likertTo100 / statusBand,خانه هوش,src/lib/nexus/config.ts، src/lib/nexus/types.ts,src/components/NexusCard.tsx، src/lib/nexus.functions.ts، src/lib/nexus/bridge.ts، src/lib/nexus/index.ts، src/lib/nexus/intervention.ts، src/lib/nexus/nexus.test.ts، src/lib/nexus/pipeline.test.ts، src/lib/nexus/useNexusData.ts,ara.test nexus.test pipeline.test
+src/lib/nexus/tools.ts,1464,fc9ed3aed757aa5c665945901231008cdf027997,TOOLS / toolById / availableTools,خارج گراف دو صفحه,src/lib/nexus/types.ts,src/lib/nexus/index.ts,بدون مسیر آزمون
+src/lib/nexus/types.ts,10557,9b0828d618c3dc71e2c22805831a2056c463b507,CapitalId / AxisId / Stage / EvidenceStream / DataStatus / CalibrationStatus / EvidenceLevel,خانه هوش,,db/schema.ts، src/components/CausalInterventionPanel.tsx، src/components/SurveyPanel.tsx، src/lib/nexus.functions.ts، src/lib/nexus/agents.ts، src/lib/nexus/bridge.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/index.ts، src/lib/nexus/intervention.ts، src/lib/nexus/llmGateway.ts، src/lib/nexus/metacognition.ts، src/lib/nexus/nexus.test.ts، src/lib/nexus/orchestrator.ts، src/lib/nexus/scientific.ts، src/lib/nexus/tools.ts، src/lib/nexus/useNexusData.ts,ara.test nexus.test pipeline.test
+src/lib/nexus/useNexusData.ts,4111,eff794133474aa2e2449e2c37b1d81f328ed134d,MemoryRun / useCityReference / useNexusMemory / useNexusSurvey,هوش,src/lib/nexus.functions.ts، src/lib/nexus/calibration.ts، src/lib/nexus/intervention.ts، src/lib/nexus/memory.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,src/components/MemoryPanel.tsx، src/components/NexusPage.tsx,بدون مسیر آزمون
+src/lib/nexus/useNexusSave.ts,2016,050192ec3c276b98676d64a7fa1348283eb77eaf,useNexusSave,خانه هوش,src/lib/indicators.ts، src/lib/nexus.functions.ts، src/lib/nexus/bridge.ts,src/components/Dashboard.tsx، src/components/NexusPage.tsx,بدون مسیر آزمون
+src/lib/research.functions.ts,9779,0b798780823a94ccaa4e7c520286939b0db1da54,Query / Candidate / SourceResult / Extracted / trustedHost / yearPattern / publicUrl,خانه,src/lib/checklist.ts، src/lib/indicators.ts,src/components/Dashboard.tsx,بدون مسیر آزمون
+src/routeTree.gen.ts,2286,628e1c45495386e607f93872b791fe8f5eec88e7,IndexRoute / NexusRoute / FileRoutesByFullPath / FileRoutesByTo / FileRoutesById / FileRouteTypes / RootRouteChildren,خارج گراف دو صفحه,src/router.tsx، src/routes/__root.tsx، src/routes/index.tsx، src/routes/nexus.tsx,src/router.tsx,بدون مسیر آزمون
+src/router.tsx,332,efee944f9268ba22e40e38df2f6cb3a4487271e2,getRouter,خارج گراف دو صفحه,src/routeTree.gen.ts,src/routeTree.gen.ts,بدون مسیر آزمون
+src/routes/__root.tsx,1580,0dbd7588cf6adeb491ee2db8452fde665e482e42,siteName / siteDescription / Route / RootDocument,خارج گراف دو صفحه,src/styles.css,src/routeTree.gen.ts,بدون مسیر آزمون
+src/routes/index.tsx,178,1a6d0b4439e782c052147bea3433d18a59774ff3,Route,خانه,src/components/Dashboard.tsx,src/routeTree.gen.ts,بدون مسیر آزمون
+src/routes/nexus.tsx,183,782d12681bad357a1b946cf2a68c3d4bf9a4012c,Route,هوش,src/components/NexusPage.tsx,src/routeTree.gen.ts,بدون مسیر آزمون
+src/styles.css,34663,778f6446aad64b2de8c56d6b3f99d9e601147b62,داده همراه یا سبک,خارج گراف دو صفحه,,src/routes/__root.tsx,بدون مسیر آزمون
+tsconfig.json,663,bf0bcb9a6183240807fd30dd60168cc55aafe2f5,مستند یا تنظیم پروژه,خارج گراف دو صفحه,,,بدون مسیر آزمون
+vite.config.ts,411,8d5e2a57bd25d86c227c33464564dd608cb93246,config,خارج گراف دو صفحه,,,بدون مسیر آزمون
+vitest.config.ts,213,93c4a8bceb9583b9d5191357ec0d5c2addf9fffc,واسط یا پیکربندی,خارج گراف دو صفحه,,,بدون مسیر آزمون

@@ -1,0 +1,368 @@
+20261218170532_create_districts [ [ 'CREATE', null ], [ 'CREATE', null ] ]
+20261218171000_import_atlas.sql [
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 200 ],
+  [ 'INSERT', 200 ], [ 'INSERT', 200 ], [ 'INSERT', 111 ]
+]
+20261218205107_add_city_catalog [ [ 'CREATE', null ] ]
+20261218205300_catalog.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205301_catalog.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 12 ]
+]
+20261218205302_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205303_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205304_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205305_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205306_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205307_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205308_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205309_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205310_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205311_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205312_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205313_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205314_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 20 ]
+]
+20261218205315_areas.sql [
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 80 ],
+  [ 'INSERT', 48 ]
+]
+20261218213500_enrich.sql [ [ 'UPDATE', 408 ] ]
+20261218213501_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213502_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213503_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213504_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213505_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213506_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213507_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213508_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213509_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213510_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213511_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213512_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213513_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213514_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213515_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213516_enrich.sql [ [ 'UPDATE', 750 ] ]
+20261218213517_enrich.sql [ [ 'UPDATE', 68 ] ]
+20261218213520_enrich.sql [ [ 'INSERT', 259 ], [ 'CREATE', null ] ]
+20261218220000_spatial.sql [ [ 'UPDATE', 100 ] ]
+20261218220001_spatial.sql [ [ 'UPDATE', 100 ] ]
+20261218220002_spatial.sql [ [ 'UPDATE', 100 ] ]
+20261218220003_spatial.sql [ [ 'UPDATE', 100 ] ]
+20261218220004_spatial.sql [ [ 'UPDATE', 100 ] ]
+20261218220005_spatial.sql [ [ 'UPDATE', 100 ] ]
+20261218220006_spatial.sql [ [ 'UPDATE', 99 ] ]
+20261218220010_spatial.sql [ [ 'UPDATE', 26 ], [ 'DELETE', 14 ] ]
+20261218220011_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220012_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220013_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220014_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220015_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220016_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220017_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220018_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220019_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220020_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220021_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220022_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220023_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220024_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220025_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220026_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220027_spatial.sql [ [ 'UPDATE', 640 ] ]
+20261218220028_spatial.sql [ [ 'UPDATE', 587 ] ]
+20261218220040_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220041_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220042_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220043_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220044_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220045_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220046_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220047_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220048_spatial.sql [ [ 'INSERT', 150 ] ]
+20261218220049_spatial.sql [ [ 'INSERT', 89 ] ]
+202612210100_complete_00_cities.sql [ [ 'UPDATE', 49 ] ]
+202612210200_complete_00_areas.sql [ [ 'INSERT', 6 ] ]
+202612210300_nexus_schema.sql [
+  [ 'CREATE', null ],
+  [ 'CREATE', null ],
+  [ 'CREATE', null ],
+  [ 'CREATE', null ],
+  [ 'CREATE', null ],
+  [ 'CREATE', null ],
+  [ 'CREATE', null ],
+  [ 'CREATE', null ]
+]
+202612210400_nexus_surveys.sql [ [ 'CREATE', null ], [ 'CREATE', null ] ]
+{
+  counts: [
+    { relname: 'districts', count: '13772' },
+    { relname: 'cities', count: '1538' },
+    { relname: 'nexus_sources', count: '0' },
+    { relname: 'nexus_observations', count: '0' },
+    { relname: 'nexus_bottlenecks', count: '0' },
+    { relname: 'nexus_interventions', count: '0' },
+    { relname: 'nexus_learning_memory', count: '0' },
+    { relname: 'nexus_runs', count: '0' },
+    { relname: 'nexus_surveys', count: '0' }
+  ],
+  districts: [
+    {
+      count: '13772',
+      groups: '667',
+      unassigned: '0',
+      orphan: '0',
+      polygon: '10550',
+      metrics: '12032',
+      pop: '13651'
+    }
+  ],
+  cities: [
+    {
+      count: '1538',
+      names: '1485',
+      provinces: '32',
+      polygon: '691',
+      metrics: '0',
+      pop: '692'
+    }
+  ],
+  sources: [ { src: 'OSM', count: '8945' }, { src: 'IGD', count: '4827' } ],
+  pilot: [
+    {
+      id: '1000004001105',
+      name: 'خمین',
+      province: 'مرکزی',
+      n: '53',
+      candidates: '1'
+    },
+    {
+      id: '1060003001272',
+      name: 'اهواز',
+      province: 'خوزستان',
+      n: '180',
+      candidates: '2'
+    },
+    {
+      id: '1230001001576',
+      name: 'تهران',
+      province: 'تهران',
+      n: '1313',
+      candidates: '6'
+    }
+  ],
+  metrics: [
+    { k: 'C1', count: '2026' },
+    { k: 'N1', count: '10916' },
+    { k: 'N2', count: '9165' },
+    { k: 'P2', count: '11926' },
+    { k: 'P4', count: '10647' },
+    { k: 'P5', count: '8099' },
+    { k: 'R1', count: '10666' },
+    { k: 'R3', count: '10716' }
+  ]
+}

@@ -1,0 +1,833 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "oneOf": [
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "case.opened"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "caseRef",
+      "revision"
+     ],
+     "properties": {
+      "caseRef": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "revision": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "evidence.changed"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "evidenceId",
+      "revision"
+     ],
+     "properties": {
+      "evidenceId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "revision": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "task.requested"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "taskId",
+      "roleId",
+      "budget"
+     ],
+     "properties": {
+      "taskId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "roleId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "budget": {
+       "type": "number"
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "research.requested"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "query",
+      "sourceIds",
+      "window"
+     ],
+     "properties": {
+      "query": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "sourceIds": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "window": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "scenario.requested"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "snapshotId",
+      "seed",
+      "scenarioId"
+     ],
+     "properties": {
+      "snapshotId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "seed": {
+       "type": "integer"
+      },
+      "scenarioId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "decision.signed"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "decisionId",
+      "revision"
+     ],
+     "properties": {
+      "decisionId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "revision": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "commitment.changed"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "commitmentId",
+      "revision"
+     ],
+     "properties": {
+      "commitmentId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "revision": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "action.recorded"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "actionId",
+      "occurredAt"
+     ],
+     "properties": {
+      "actionId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "occurredAt": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096,
+       "format": "date-time"
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "outcome.recorded"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "outcomeId",
+      "kind",
+      "state"
+     ],
+     "properties": {
+      "outcomeId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "kind": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "state": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "consent.revoked"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "consentId",
+      "revision"
+     ],
+     "properties": {
+      "consentId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "revision": {
+       "type": "integer"
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "case.reopened"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "caseRef",
+      "reason"
+     ],
+     "properties": {
+      "caseRef": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "reason": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      }
+     }
+    }
+   }
+  },
+  {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "eventId",
+    "type",
+    "caseRef",
+    "scopeId",
+    "operationId",
+    "version",
+    "occurredAt",
+    "payload"
+   ],
+   "properties": {
+    "eventId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "type": {
+     "const": "lesson.reviewed"
+    },
+    "caseRef": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "scopeId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "operationId": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096
+    },
+    "version": {
+     "const": 1
+    },
+    "occurredAt": {
+     "type": "string",
+     "minLength": 1,
+     "maxLength": 4096,
+     "format": "date-time"
+    },
+    "payload": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "reviewId",
+      "artifactId"
+     ],
+     "properties": {
+      "reviewId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      },
+      "artifactId": {
+       "type": "string",
+       "minLength": 1,
+       "maxLength": 4096
+      }
+     }
+    }
+   }
+  }
+ ]
+}

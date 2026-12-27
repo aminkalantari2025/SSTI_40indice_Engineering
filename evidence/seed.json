@@ -1,0 +1,1028 @@
+{
+ "tables": [
+  {
+   "table_name": "cities",
+   "column_name": "id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "cities",
+   "column_name": "name",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "cities",
+   "column_name": "province",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "cities",
+   "column_name": "county",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "cities",
+   "column_name": "geography",
+   "data_type": "jsonb",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "districts",
+   "column_name": "id",
+   "data_type": "integer",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "districts",
+   "column_name": "city",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "districts",
+   "column_name": "name",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "districts",
+   "column_name": "geography",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "capital_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "from_stage",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "to_stage",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "drop",
+   "data_type": "real",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "destination_score",
+   "data_type": "real",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "address",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "affected_population",
+   "data_type": "integer",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "data_quality",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "independent_sources",
+   "data_type": "integer",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "uncertainty",
+   "data_type": "real",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "supporting_evidence",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "opposing_evidence",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "confidence",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "next_data_need",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "geography_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_bottlenecks",
+   "column_name": "time_period",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "title",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "problem",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "bottleneck_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "capital_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "location",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "target_group",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "affected_population",
+   "data_type": "integer",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "causal_hypothesis",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "theory_of_change",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "mechanism",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "responsible",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "partners",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "authority",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "financial_source",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "human_resources",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "legal_needs",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "capital_cost",
+   "data_type": "real",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "maintenance_cost",
+   "data_type": "real",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "duration_months",
+   "data_type": "integer",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "dependencies",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "baseline",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "output_indicator",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "outcome_indicator",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "impact_indicator",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "target_date",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "risks",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "side_effects",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "stop_rule",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "success_criteria",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "scale_rule",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "adjust_rule",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "end_rule",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "lesson",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "status",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_interventions",
+   "column_name": "effects",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "mission_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "problem",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "hypothesis",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "decision",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "intervention",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "context",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "baseline",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "outcome",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "side_effect",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "cause",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "lesson",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "rule",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "reuse_condition",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "review_date",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "credibility",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_learning_memory",
+   "column_name": "human_approval",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "indicator_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "capital_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "chain_stage",
+   "data_type": "text",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "observation_type",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "raw_value",
+   "data_type": "real",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "unit",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "numerator",
+   "data_type": "real",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "denominator",
+   "data_type": "real",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "normalized_value",
+   "data_type": "real",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "geography_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "population_group",
+   "data_type": "text",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "time_period",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "collection_method",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "sample_size",
+   "data_type": "integer",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "source_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "source_version",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "source_url",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "retrieval_date",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "quality_flags",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "missingness",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "uncertainty",
+   "data_type": "real",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "confidence_interval",
+   "data_type": "jsonb",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "evidence_level",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "transformation_history",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "calculation_version",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_observations",
+   "column_name": "validation_status",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "mission_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "geography_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "time_period",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "started_at",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "completed_at",
+   "data_type": "text",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "status",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "axes",
+   "data_type": "jsonb",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "coverage",
+   "data_type": "real",
+   "is_nullable": "YES"
+  },
+  {
+   "table_name": "nexus_runs",
+   "column_name": "calibration",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "name",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "organization",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "url",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "dataset_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "retrieval_date",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "production_date",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "time_coverage",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "geo_coverage",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "spatial_unit",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "method",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "license",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "access_level",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "limitations",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "bias_risk",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "dependency",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "fitness",
+   "data_type": "real",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "version",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_sources",
+   "column_name": "independence_group",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_surveys",
+   "column_name": "id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_surveys",
+   "column_name": "geography_id",
+   "data_type": "text",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_surveys",
+   "column_name": "answers",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_surveys",
+   "column_name": "scores",
+   "data_type": "jsonb",
+   "is_nullable": "NO"
+  },
+  {
+   "table_name": "nexus_surveys",
+   "column_name": "created_at",
+   "data_type": "text",
+   "is_nullable": "NO"
+  }
+ ],
+ "indexes": [
+  {
+   "tablename": "districts",
+   "indexdef": "CREATE UNIQUE INDEX districts_pkey ON public.districts USING btree (id)"
+  },
+  {
+   "tablename": "districts",
+   "indexdef": "CREATE INDEX district_city ON public.districts USING btree (city)"
+  },
+  {
+   "tablename": "cities",
+   "indexdef": "CREATE UNIQUE INDEX cities_pkey ON public.cities USING btree (id)"
+  },
+  {
+   "tablename": "districts",
+   "indexdef": "CREATE INDEX district_city_identifier ON public.districts USING btree (((geography ->> 'cityId'::text)))"
+  },
+  {
+   "tablename": "nexus_sources",
+   "indexdef": "CREATE UNIQUE INDEX nexus_sources_pkey ON public.nexus_sources USING btree (id)"
+  },
+  {
+   "tablename": "nexus_observations",
+   "indexdef": "CREATE UNIQUE INDEX nexus_observations_pkey ON public.nexus_observations USING btree (id)"
+  },
+  {
+   "tablename": "nexus_observations",
+   "indexdef": "CREATE INDEX nexus_obs_geo ON public.nexus_observations USING btree (geography_id)"
+  },
+  {
+   "tablename": "nexus_observations",
+   "indexdef": "CREATE INDEX nexus_obs_indicator ON public.nexus_observations USING btree (indicator_id)"
+  },
+  {
+   "tablename": "nexus_bottlenecks",
+   "indexdef": "CREATE UNIQUE INDEX nexus_bottlenecks_pkey ON public.nexus_bottlenecks USING btree (id)"
+  },
+  {
+   "tablename": "nexus_interventions",
+   "indexdef": "CREATE UNIQUE INDEX nexus_interventions_pkey ON public.nexus_interventions USING btree (id)"
+  },
+  {
+   "tablename": "nexus_learning_memory",
+   "indexdef": "CREATE UNIQUE INDEX nexus_learning_memory_pkey ON public.nexus_learning_memory USING btree (id)"
+  },
+  {
+   "tablename": "nexus_runs",
+   "indexdef": "CREATE UNIQUE INDEX nexus_runs_pkey ON public.nexus_runs USING btree (id)"
+  },
+  {
+   "tablename": "nexus_surveys",
+   "indexdef": "CREATE UNIQUE INDEX nexus_surveys_pkey ON public.nexus_surveys USING btree (id)"
+  },
+  {
+   "tablename": "nexus_surveys",
+   "indexdef": "CREATE INDEX nexus_surveys_geo ON public.nexus_surveys USING btree (geography_id)"
+  }
+ ],
+ "counts": [
+  {
+   "relname": "districts",
+   "count": "13772"
+  },
+  {
+   "relname": "cities",
+   "count": "1538"
+  },
+  {
+   "relname": "nexus_sources",
+   "count": "0"
+  },
+  {
+   "relname": "nexus_observations",
+   "count": "0"
+  },
+  {
+   "relname": "nexus_bottlenecks",
+   "count": "0"
+  },
+  {
+   "relname": "nexus_interventions",
+   "count": "0"
+  },
+  {
+   "relname": "nexus_learning_memory",
+   "count": "0"
+  },
+  {
+   "relname": "nexus_runs",
+   "count": "0"
+  },
+  {
+   "relname": "nexus_surveys",
+   "count": "0"
+  }
+ ],
+ "districts": [
+  {
+   "count": "13772",
+   "groups": "667",
+   "unassigned": "0",
+   "orphan": "0",
+   "polygon": "10550",
+   "metrics": "12032",
+   "pop": "13651"
+  }
+ ],
+ "cities": [
+  {
+   "count": "1538",
+   "names": "1485",
+   "provinces": "32",
+   "polygon": "691",
+   "metrics": "0",
+   "pop": "692"
+  }
+ ],
+ "sources": [
+  {
+   "src": "OSM",
+   "count": "8945"
+  },
+  {
+   "src": "IGD",
+   "count": "4827"
+  }
+ ],
+ "pilot": [
+  {
+   "id": "1000004001105",
+   "name": "خمین",
+   "province": "مرکزی",
+   "n": "53",
+   "candidates": "1"
+  },
+  {
+   "id": "1060003001272",
+   "name": "اهواز",
+   "province": "خوزستان",
+   "n": "180",
+   "candidates": "2"
+  },
+  {
+   "id": "1230001001576",
+   "name": "تهران",
+   "province": "تهران",
+   "n": "1313",
+   "candidates": "6"
+  }
+ ],
+ "metrics": [
+  {
+   "k": "C1",
+   "count": "2026"
+  },
+  {
+   "k": "N1",
+   "count": "10916"
+  },
+  {
+   "k": "N2",
+   "count": "9165"
+  },
+  {
+   "k": "P2",
+   "count": "11926"
+  },
+  {
+   "k": "P4",
+   "count": "10647"
+  },
+  {
+   "k": "P5",
+   "count": "8099"
+  },
+  {
+   "k": "R1",
+   "count": "10666"
+  },
+  {
+   "k": "R3",
+   "count": "10716"
+  }
+ ]
+}

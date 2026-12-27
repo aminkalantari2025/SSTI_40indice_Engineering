@@ -1,0 +1,4 @@
+import {Client} from 'pg'
+const c=new Client({host:'127.0.0.1',port:54469,user:'postgres',database:'postgres'});await c.connect()
+for(let q of ["select d.id,city,name,geography->>'source' src,jsonb_array_length(geography->'outline') rings, (select string_agg(k,',') from jsonb_object_keys(geography->'metrics') k) metrics from districts d where city in ('خمین','اهواز') and (name like '%عباس%آباد%' or name like '%صافی%' or name like '%چهارصد%') or d.id=860","select province,count(*) from cities group by 1 order by 2 limit 4","select count(*),count(*) filter(where status='completed') completed from nexus_runs","select count(*) b from nexus_bottlenecks","select count(*) m from nexus_learning_memory","select count(*) i from nexus_interventions","select count(*) s from nexus_surveys"])console.log((await c.query(q)).rows)
+await c.end()

@@ -1,0 +1,16 @@
+﻿فایل,کتابخانه,روال‌ها,نام‌های فایل در متن
+scripts/ara_build.mjs,fs، path,,ara-cities.json، ara-core40.json، ara-tehran.json، core_40.json، data_gov_direct_priority_indicator_map.json، data_gov_row_level_geo.json، estimates-1390-1395.json، hospital-access.json، match_report.csv، neighborhood_layers_v1.json، pop_neighborhood_1395.csv، reference_distribution_tehran.json، خمین.geojson، کرج.geojson
+scripts/atlas.py,collections، json، numpy، pickle، rasterio، re، scipy.sparse، scipy.sparse.csgraph، scipy.spatial، shapely، shapely.affinity، shapely.geometry,compact، key، population، process، register، units,far.sql، iran25.tif
+scripts/cartography.py,PIL، collections، math، pickle، shapely,label، xy,
+scripts/catalog.py,collections، math، numpy، pathlib، rasterio، rasterio.windows، shapely,as_json، city_geo، export، geo_sql، key، literal، normalize، records,initial.ts، iran25.tif
+scripts/checklist.py,json، pathlib، xml.etree.ElementTree، zipfile,,checklist.ts، narmak_checklist.xlsx
+scripts/complete.py,collections، json، math، numpy، pathlib، pickle، rasterio، rasterio.windows، re، scipy.spatial، shapely، shapely.affinity,area_km2، assign_city، circle، city_contains، city_shape، cleaned، encode، inside_facilities، key، label_of، name_variants، nearest_city_boundary، outline_of، population_of، quote,_areas.sql، _cities.sql، _population.sql، cities.json، districts.json، new_districts.json، osm.pbf، patch.json، pop2025.tif
+scripts/coverage.py,collections، json، math، numpy، pickle، re، scipy.spatial، shapely، snapshot,normalized,20261218220010_spatial.sql، _spatial.sql
+scripts/dev-local.mjs,fs، path,run,migration.sql، package.json
+scripts/enrich.py,collections، csv، json، math، numpy، pathlib، pickle، rasterio، re، scipy.spatial، shapely، shapely.affinity,data_for، dump، geometry، key، migration، patch، quote، raster_path، values,_CN_100m_R2025A_v1.tif، _enrich.sql، initial.ts
+scripts/expand.py,collections، csv، json، math، numpy، pathlib، rasterio، re، scipy.spatial، shapely، snapshot,attach_geometry، batches، dataset، info_for، new_info، register، write,_spatial.sql، capitals.csv، initial.ts، official.csv، zones.csv
+scripts/extract.py,array، numpy، osmium، pickle، shapely,,iran.pbf
+scripts/snapshot.py,collections، csv، json، math، pathlib، pickle، re، shapely، shapely.affinity,encode، key، quote، read، rows، shape_for,20261218213500_enrich.sql، 20261218213520_enrich.sql، _areas.sql، _catalog.sql، _enrich.sql
+scripts/streets.py,osmium، pathlib، pickle، shapely,,iran.pbf
+scripts/urban.py,osmium، pickle، re، shapely,,iran.pbf
+scripts/urban_features.py,osmium، pathlib، pickle، shapely,,iran.pbf

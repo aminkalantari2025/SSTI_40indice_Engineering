@@ -1,0 +1,62 @@
+fetch 200 local function
+fetch 200 local function
+fetch 200 local function
+/ 200 محله‌نما
+اطلس محله‌ها
+عامل فراشناختی
+تحلیل شاخص‌ها
+راهنما و منابع
+دریافت خروجی
+استان
+تهران
+شهر
+تهران
+محله
+ونک
+نمایش روی نقشه
+آرارات
+اراضی عباس آباد
+جردن - پارک ملت
+جلفا
+د 32 1
+fetch 200 local function
+fetch 200 local function
+fetch 200 local function
+fetch 200 local function
+fetch 200 local function
+fetch 200 local function
+fetch 200 local function
+/nexus 200 محله‌نما
+اطلس محله‌ها
+عامل فراشناختی
+URBAN NEXUS Ω
+عامل فراشناختی
+
+تحلیل کیفیت محله، استنتاج علّی، طراحی و ارزیابی مداخله، پیمایش و یادگیری برای هر محدوده.
+
+استان
+تهران
+ش 12 0
+[
+  'استان\nتهران',
+  'شهر\nتهران',
+  'محله\nونک',
+  'نمایش روی نقشه',
+  'کارت تصمیم',
+  'چرخهٔ اجرا',
+  'علّی و مداخله',
+  'حافظه و یادگیری',
+  'پیمایش',
+  'گلوگاه‌ها و داده',
+  'شبکه و GIS',
+  'دادهٔ آرا'
+]
+fetch 200 local function
+fetch 200 local function
+survey [ 'پاسخ‌های پیمایش ذخیره شد و در تحلیل اعمال شد.' ]
+
+  column nexus_learning_memory.missionId does not exist at character 50
+  column "missionId" does not exist at character 14
+  column nexus_learning_memory.missionId does not exist at character 50
+  column nexus_learning_memory.missionId does not exist at character 50
+  column nexus_learning_memory.missionId does not exist at character 50

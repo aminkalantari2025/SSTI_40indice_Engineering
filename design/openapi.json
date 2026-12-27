@@ -1,0 +1,2463 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "40indice • proposed pilot boundary",
+  "version": "1.0.0-draft"
+ },
+ "paths": {
+  "/v1/scopes": {
+   "get": {
+    "operationId": "get_scopes",
+    "tags": [
+     "I01"
+    ],
+    "summary": "M01 / عضو مجاز",
+    "parameters": [
+     {
+      "name": "scopeId",
+      "required": true,
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "scopeId",
+          "boundaryRevision"
+         ],
+         "properties": {
+          "scopeId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "boundaryRevision": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/cases": {
+   "post": {
+    "operationId": "post_cases",
+    "tags": [
+     "I01"
+    ],
+    "summary": "M01 / عضو مجاز",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "caseRef",
+          "revision"
+         ],
+         "properties": {
+          "caseRef": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "revision": {
+           "type": "integer"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "scopeId",
+         "goal",
+         "purpose"
+        ],
+        "properties": {
+         "scopeId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "goal": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "purpose": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/claims": {
+   "post": {
+    "operationId": "post_claims",
+    "tags": [
+     "I02"
+    ],
+    "summary": "M11 / تسهیلگر",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "claimId",
+          "revision"
+         ],
+         "properties": {
+          "claimId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "revision": {
+           "type": "integer"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "rootId",
+         "narrative",
+         "observedAt"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "rootId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "narrative": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "observedAt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "format": "date-time"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/evidence": {
+   "post": {
+    "operationId": "post_evidence",
+    "tags": [
+     "I02"
+    ],
+    "summary": "M11 / تسهیلگر",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "202": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "evidenceId",
+          "verdict"
+         ],
+         "properties": {
+          "evidenceId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "verdict": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "claimId",
+         "sourceId",
+         "locator",
+         "scale",
+         "observedAt"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "claimId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "sourceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "locator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "scale": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "observedAt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "format": "date-time"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/runs": {
+   "post": {
+    "operationId": "post_runs",
+    "tags": [
+     "I04"
+    ],
+    "summary": "M08 / تحلیلگر",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "202": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "scenarioId",
+          "state"
+         ],
+         "properties": {
+          "scenarioId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "state": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "snapshotId",
+         "optionId",
+         "assumptions",
+         "seed"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "snapshotId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "optionId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "assumptions": {
+          "type": "object"
+         },
+         "seed": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/offers": {
+   "post": {
+    "operationId": "post_offers",
+    "tags": [
+     "I05"
+    ],
+    "summary": "M07 / طرفین",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "intentId",
+          "receipt"
+         ],
+         "properties": {
+          "intentId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "receipt": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "kind",
+         "slot",
+         "consentId"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "kind": {
+          "enum": [
+           "need",
+           "offer",
+           "idea",
+           "join"
+          ]
+         },
+         "slot": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "consentId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/commitments": {
+   "post": {
+    "operationId": "post_commitments",
+    "tags": [
+     "I05"
+    ],
+    "summary": "M07 / طرفین",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "commitmentId"
+         ],
+         "properties": {
+          "commitmentId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "intentId",
+         "slot",
+         "decisionId",
+         "approvals",
+         "dueAt"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "intentId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "slot": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "decisionId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "approvals": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "dueAt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "format": "date-time"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/decisions": {
+   "post": {
+    "operationId": "post_decisions",
+    "tags": [
+     "I06"
+    ],
+    "summary": "M09 / صاحب اختیار",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "decisionId",
+          "state"
+         ],
+         "properties": {
+          "decisionId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "state": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "optionId",
+         "authority",
+         "reason",
+         "dissent",
+         "reviewId"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "optionId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "authority": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "dissent": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         },
+         "reviewId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/actions": {
+   "post": {
+    "operationId": "post_actions",
+    "tags": [
+     "I07"
+    ],
+    "summary": "M13 / متولی نتیجه",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "actionId"
+         ],
+         "properties": {
+          "actionId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "commitmentId",
+         "occurredAt",
+         "status"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "commitmentId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "occurredAt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "format": "date-time"
+         },
+         "status": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/outcomes": {
+   "post": {
+    "operationId": "post_outcomes",
+    "tags": [
+     "I07"
+    ],
+    "summary": "M13 / متولی نتیجه",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "outcomeId",
+          "totals"
+         ],
+         "properties": {
+          "outcomeId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "totals": {
+           "type": "object"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "actionId",
+         "memberRef",
+         "kind",
+         "state",
+         "proofId"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "actionId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "memberRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "kind": {
+          "enum": [
+           "assistance",
+           "receipt"
+          ]
+         },
+         "state": {
+          "enum": [
+           "yes",
+           "no",
+           "unknown"
+          ]
+         },
+         "proofId": {
+          "type": [
+           "string",
+           "null"
+          ]
+         }
+        },
+        "if": {
+         "properties": {
+          "state": {
+           "enum": [
+            "yes",
+            "no"
+           ]
+          }
+         }
+        },
+        "then": {
+         "properties": {
+          "proofId": {
+           "type": "string",
+           "minLength": 1
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/reviews": {
+   "get": {
+    "operationId": "get_reviews",
+    "tags": [
+     "I07"
+    ],
+    "summary": "M13 / متولی نتیجه",
+    "parameters": [
+     {
+      "name": "caseRef",
+      "required": true,
+      "in": "query",
+      "schema": {
+       "type": "string"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "caseRef",
+          "revision",
+          "views"
+         ],
+         "properties": {
+          "caseRef": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "revision": {
+           "type": "integer"
+          },
+          "views": {
+           "type": "array",
+           "items": {
+            "type": "string"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    }
+   },
+   "post": {
+    "operationId": "post_reviews",
+    "tags": [
+     "I07"
+    ],
+    "summary": "M13 / متولی نتیجه",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "201": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "reviewId"
+         ],
+         "properties": {
+          "reviewId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "artifactId",
+         "reason",
+         "state"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "artifactId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "state": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/auth/challenge": {
+   "post": {
+    "operationId": "post_auth_challenge",
+    "tags": [
+     "I08"
+    ],
+    "summary": "M10 / مدعو",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "challengeId",
+          "expiresAt"
+         ],
+         "properties": {
+          "challengeId": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "expiresAt": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096,
+           "format": "date-time"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "security": [],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "invitationRef",
+         "channel"
+        ],
+        "properties": {
+         "invitationRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "channel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/auth/verify": {
+   "post": {
+    "operationId": "post_auth_verify",
+    "tags": [
+     "I08"
+    ],
+    "summary": "M10 / مدعو",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "sessionRef"
+         ],
+         "properties": {
+          "sessionRef": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "security": [],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "challengeId",
+         "proof",
+         "channel"
+        ],
+        "properties": {
+         "challengeId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "proof": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "channel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/appeals": {
+   "post": {
+    "operationId": "post_appeals",
+    "tags": [
+     "I11"
+    ],
+    "summary": "M12 / خدمت محدود",
+    "parameters": [
+     {
+      "in": "header",
+      "name": "Idempotency-Key",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     {
+      "in": "header",
+      "name": "If-Match",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    ],
+    "responses": {
+     "202": {
+      "description": "receipt",
+      "content": {
+       "application/json": {
+        "schema": {
+         "type": "object",
+         "additionalProperties": false,
+         "required": [
+          "caseRef",
+          "revision"
+         ],
+         "properties": {
+          "caseRef": {
+           "type": "string",
+           "minLength": 1,
+           "maxLength": 4096
+          },
+          "revision": {
+           "type": "integer"
+          }
+         }
+        }
+       }
+      }
+     },
+     "400": {
+      "description": "INVALID",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "401": {
+      "description": "SESSION",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "403": {
+      "description": "DENIED",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "409": {
+      "description": "CONFLICT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "422": {
+      "description": "DOMAIN",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "429": {
+      "description": "LIMIT",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     },
+     "503": {
+      "description": "TEMPORARY",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/Failure"
+        }
+       }
+      }
+     }
+    },
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "caseRef",
+         "evidenceId",
+         "basis",
+         "changedAt"
+        ],
+        "properties": {
+         "caseRef": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "evidenceId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "basis": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+         },
+         "changedAt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096,
+          "format": "date-time"
+         }
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "securitySchemes": {
+   "session": {
+    "type": "apiKey",
+    "in": "cookie",
+    "name": "ep_session"
+   }
+  },
+  "schemas": {
+   "Failure": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "code",
+     "operationId",
+     "reason"
+    ],
+    "properties": {
+     "code": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4096
+     },
+     "operationId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4096
+     },
+     "reason": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 4096
+     }
+    }
+   }
+  }
+ },
+ "security": [
+  {
+   "session": []
+  }
+ ]
+}

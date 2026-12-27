@@ -1,0 +1,515 @@
+﻿فایل,سطر,نماد,نوع,ورودی یا نوع,آزمون مستقیم متنی
+db/index.ts,7,db,VariableDeclaration,,
+db/schema.ts,5,cities,VariableDeclaration,,
+db/schema.ts,13,districts,VariableDeclaration,,
+db/schema.ts,20,nexusSources,VariableDeclaration,,
+db/schema.ts,42,nexusObservations,VariableDeclaration,,
+db/schema.ts,72,nexusBottlenecks,VariableDeclaration,,
+db/schema.ts,92,nexusInterventions,VariableDeclaration,,
+db/schema.ts,131,nexusLearningMemory,VariableDeclaration,,
+db/schema.ts,151,nexusRuns,VariableDeclaration,,
+db/schema.ts,164,nexusSurveys,VariableDeclaration,,
+scripts/ara_build.mjs,6,base,VariableDeclaration,,
+scripts/ara_build.mjs,7,outDir,VariableDeclaration,,
+scripts/ara_build.mjs,10,read,VariableDeclaration,,
+scripts/ara_build.mjs,11,write,VariableDeclaration,,
+scripts/ara_build.mjs,16,normalize,VariableDeclaration,,
+scripts/ara_build.mjs,28,layers,VariableDeclaration,,
+scripts/ara_build.mjs,29,geojson,VariableDeclaration,,
+scripts/ara_build.mjs,30,reference,VariableDeclaration,,
+scripts/ara_build.mjs,32,ids,VariableDeclaration,,
+scripts/ara_build.mjs,33,pick,VariableDeclaration,,
+scripts/ara_build.mjs,40,population,VariableDeclaration,,
+scripts/ara_build.mjs,41,popCsv,VariableDeclaration,,
+scripts/ara_build.mjs,42,line,VariableDeclaration,,
+scripts/ara_build.mjs,51,geometry,VariableDeclaration,,
+scripts/ara_build.mjs,52,feature,VariableDeclaration,,
+scripts/ara_build.mjs,71,aliases,VariableDeclaration,,
+scripts/ara_build.mjs,72,addAlias,VariableDeclaration,,
+scripts/ara_build.mjs,77,feature,VariableDeclaration,,
+scripts/ara_build.mjs,83,layer,VariableDeclaration,,
+scripts/ara_build.mjs,88,matchCsv,VariableDeclaration,,
+scripts/ara_build.mjs,89,line,VariableDeclaration,,
+scripts/ara_build.mjs,95,neighborhoods,VariableDeclaration,,
+scripts/ara_build.mjs,96,id,VariableDeclaration,,
+scripts/ara_build.mjs,148,referenceIndicators,VariableDeclaration,,
+scripts/ara_build.mjs,149,"[code, item]",VariableDeclaration,,
+scripts/ara_build.mjs,158,layerMeta,VariableDeclaration,,
+scripts/ara_build.mjs,159,key,VariableDeclaration,,
+scripts/ara_build.mjs,171,catalog,VariableDeclaration,,
+scripts/ara_build.mjs,172,rowGeo,VariableDeclaration,,
+scripts/ara_build.mjs,173,coreRegistry,VariableDeclaration,,
+scripts/ara_build.mjs,201,cityFiles,VariableDeclaration,,
+scripts/ara_build.mjs,205,araCities,VariableDeclaration,,
+scripts/ara_build.mjs,206,"[city, file]",VariableDeclaration,,
+scripts/ara_build.mjs,232,hospital,VariableDeclaration,,
+scripts/ara_build.mjs,233,provinceHealth,VariableDeclaration,,
+scripts/ara_build.mjs,234,"[nameEn, item]",VariableDeclaration,,
+scripts/ara_build.mjs,246,populationEstimates,VariableDeclaration,,
+scripts/ara_build.mjs,247,provincePopulation,VariableDeclaration,,
+scripts/ara_build.mjs,248,item,VariableDeclaration,,
+scripts/dev-local.mjs,8,root,VariableDeclaration,,
+scripts/dev-local.mjs,9,local,VariableDeclaration,,
+scripts/dev-local.mjs,10,pgDir,VariableDeclaration,,
+scripts/dev-local.mjs,11,dataDir,VariableDeclaration,,
+scripts/dev-local.mjs,12,runDir,VariableDeclaration,,
+scripts/dev-local.mjs,13,pgLog,VariableDeclaration,,
+scripts/dev-local.mjs,14,port,VariableDeclaration,,
+scripts/dev-local.mjs,15,url,VariableDeclaration,,
+scripts/dev-local.mjs,17,run,FunctionDeclaration,"command, args, options = {}",
+scripts/dev-local.mjs,27,binDir,VariableDeclaration,,
+scripts/dev-local.mjs,28,pgModule,VariableDeclaration,,
+scripts/dev-local.mjs,40,pgCtl,VariableDeclaration,,
+scripts/dev-local.mjs,41,initdb,VariableDeclaration,,
+scripts/dev-local.mjs,42,pg,VariableDeclaration,,
+scripts/dev-local.mjs,43,Client,VariableDeclaration,,
+scripts/dev-local.mjs,57,admin,VariableDeclaration,,
+scripts/dev-local.mjs,58,attempt,VariableDeclaration,,
+scripts/dev-local.mjs,64,exists,VariableDeclaration,,
+scripts/dev-local.mjs,69,db,VariableDeclaration,,
+scripts/dev-local.mjs,71,loaded,VariableDeclaration,,
+scripts/dev-local.mjs,105,server,VariableDeclaration,,
+scripts/dev-local.mjs,110,signal,VariableDeclaration,,
+src/components/AraPanel.tsx,7,Cell,FunctionDeclaration,"{ label, value, unit }: { label: string; value: string; unit?: string }",
+src/components/AraPanel.tsx,17,show,VariableDeclaration,,
+src/components/AraPanel.tsx,20,LayerBlock,FunctionDeclaration,"{ title, metaKey, children }: { title: string; metaKey: string; children: React.ReactNode }",
+src/components/AraPanel.tsx,43,NeighborhoodDetails,FunctionDeclaration,"{ neighborhood, area }: { neighborhood: AraNeighborhood; area: Area }",
+src/components/AraPanel.tsx,107,AraPanel,FunctionDeclaration,"{ area, rows, compact = false }: { area: Area; rows: Row[]; compact?: boolean }",
+src/components/AtlasMap.tsx,9,palette,VariableDeclaration,"Record<Category,string>",
+src/components/AtlasMap.tsx,15,latLng,VariableDeclaration,,
+src/components/AtlasMap.tsx,16,text,VariableDeclaration,,
+src/components/AtlasMap.tsx,18,AtlasMap,FunctionDeclaration,"{area,highlight}:{area:Area;highlight:Category|null}",
+src/components/AtlasMap.tsx,115,escape,FunctionDeclaration,event:KeyboardEvent,
+src/components/CausalInterventionPanel.tsx,7,HYPOTHESIS_LABEL,VariableDeclaration,"Record<HypothesisVerdict, string>",
+src/components/CausalInterventionPanel.tsx,14,STATUS_LABEL,VariableDeclaration,"Record<InterventionStatus, string>",
+src/components/CausalInterventionPanel.tsx,22,VERDICT_LABEL,VariableDeclaration,"Record<DecisionVerdict, string>",
+src/components/CausalInterventionPanel.tsx,31,verdictClass,VariableDeclaration,,
+src/components/CausalInterventionPanel.tsx,40,CausalInterventionPanel,FunctionDeclaration,"{ area, result }: { area: Area; result: NexusResult }",
+src/components/Dashboard.tsx,14,tabs,VariableDeclaration,,
+src/components/Dashboard.tsx,15,scrollToSection,VariableDeclaration,,
+src/components/Dashboard.tsx,17,Guide,FunctionDeclaration,{close}:{close:()=>void},
+src/components/Dashboard.tsx,34,Population,FunctionDeclaration,{area}:{area:Area},
+src/components/Dashboard.tsx,46,GeographyDetails,FunctionDeclaration,"{area,rows}:{area:Area;rows:Row[]}",
+src/components/Dashboard.tsx,60,Dashboard,FunctionDeclaration,,
+src/components/Dashboard.tsx,78,showIndicators,FunctionDeclaration,value=-1,
+src/components/Dashboard.tsx,81,select,FunctionDeclaration,next:Area,
+src/components/Dashboard.tsx,85,search,FunctionDeclaration,,
+src/components/MemoryPanel.tsx,8,MemoryPanel,FunctionDeclaration,"{
+  area,
+  result,
+  runs,
+  lessons,
+}: {
+  area: Area
+  result: NexusResult
+  runs: MemoryRun[]
+  lessons: LearningRecord[]
+}",
+src/components/NetworkPanel.tsx,5,Cell,FunctionDeclaration,"{ label, value, unit }: { label: string; value: string; unit?: string }",
+src/components/NetworkPanel.tsx,15,NetworkPanel,FunctionDeclaration,"{ area, analysis }: { area: Area; analysis: NetworkAnalysis }",
+src/components/NexusCard.tsx,10,bandClass,FunctionDeclaration,value: number | null,
+src/components/NexusCard.tsx,19,qualityFa,FunctionDeclaration,quality: string,
+src/components/NexusCard.tsx,26,calibrationFa,FunctionDeclaration,value: string,
+src/components/NexusCard.tsx,34,NexusCard,FunctionDeclaration,"{ area, rows, result: provided }: { area: Area; rows: Row[]; result?: NexusResult }",
+src/components/NexusPage.tsx,24,tabs,VariableDeclaration,,
+src/components/NexusPage.tsx,35,NexusPage,FunctionDeclaration,,
+src/components/Overview.tsx,4,Overview,FunctionDeclaration,"{area,rows,filter,guide}:{area:Area;rows:Row[];filter:(status:number)=>void;guide:()=>void}",
+src/components/ProcessTimeline.tsx,18,Step,InterfaceDeclaration,,
+src/components/ProcessTimeline.tsx,30,STEP_ICON,VariableDeclaration,"Record<string, typeof Activity>",
+src/components/ProcessTimeline.tsx,43,stateLabel,VariableDeclaration,"Record<CycleStepStatus, string>",
+src/components/ProcessTimeline.tsx,49,ProcessTimeline,FunctionDeclaration,"{ area, cycle }: { area: Area; cycle: CycleResult }",
+src/components/ProcessTimeline.tsx,56,generateNarrative,FunctionDeclaration,,
+src/components/SearchPanel.tsx,7,Option,TypeAliasDeclaration,{ id:string; name:string; hint?:string },
+src/components/SearchPanel.tsx,9,Picker,FunctionDeclaration,"{icon:Icon,label,options,value,onChange,disabled,busy}: {
+  icon:LucideIcon; label:string; options:Option[]; value:Option; onChange:(id:string)=>void; disabled?:boolean; busy?:boolean
+}",
+src/components/SearchPanel.tsx,22,choose,FunctionDeclaration,option:Option,
+src/components/SearchPanel.tsx,27,keys,FunctionDeclaration,event:KeyboardEvent<HTMLInputElement>,
+src/components/SearchPanel.tsx,60,capital,VariableDeclaration,City,
+src/components/SearchPanel.tsx,61,defaultEntry,VariableDeclaration,Entry,
+src/components/SearchPanel.tsx,62,byName,VariableDeclaration,,
+src/components/SearchPanel.tsx,64,SearchPanel,FunctionDeclaration,"{area,select}:{area:Area; select:(area:Area)=>void}",
+src/components/SearchPanel.tsx,99,changeCity,FunctionDeclaration,id:string,
+src/components/SearchPanel.tsx,102,submit,FunctionDeclaration,,
+src/components/SurveyPanel.tsx,6,LAYERS,VariableDeclaration,{ key: keyof SurveyScores; label: string }[],
+src/components/SurveyPanel.tsx,14,SCALE,VariableDeclaration,{ value: number; label: string }[],
+src/components/SurveyPanel.tsx,22,SurveyPanel,FunctionDeclaration,"{
+  answers,
+  scores,
+  onChange,
+  onSave,
+  saving,
+  message,
+  hasArea,
+}: {
+  answers: Record<string, number>
+  scores: SurveyScores | null
+  onChange: (code: string, value: number) => void
+  onSave: () => void
+  saving: boolean
+  message: string
+  hasArea: boolean
+}",
+src/lib/ara.test.ts,7,vanak,VariableDeclaration,Area,
+src/lib/ara.test.ts,65,arabicAlias,FunctionDeclaration,name: string,src/lib/ara.test.ts:21
+src/lib/ara.ts,8,AraLayerMeta,InterfaceDeclaration,,
+src/lib/ara.ts,17,AraNeighborhood,InterfaceDeclaration,,
+src/lib/ara.ts,68,AraReference,InterfaceDeclaration,,
+src/lib/ara.ts,75,AraData,InterfaceDeclaration,,
+src/lib/ara.ts,94,AraCoreRecord,InterfaceDeclaration,,
+src/lib/ara.ts,112,AraCityNeighborhood,InterfaceDeclaration,,
+src/lib/ara.ts,126,AraCityBlock,InterfaceDeclaration,,
+src/lib/ara.ts,133,AraCitiesData,InterfaceDeclaration,,
+src/lib/ara.ts,141,ARA,VariableDeclaration,,
+src/lib/ara.ts,142,ARA_CITIES,VariableDeclaration,,
+src/lib/ara.ts,143,ARA_CORE,VariableDeclaration,AraCoreRecord[],
+src/lib/ara.ts,144,ARA_CORE_BY_CODE,VariableDeclaration,"Record<string, AraCoreRecord>",
+src/lib/ara.ts,148,normalizeAraName,FunctionDeclaration,text: string,src/lib/ara.test.ts:66
+src/lib/ara.ts,161,araFor,FunctionDeclaration,"area: Pick<Area, 'city' | 'name'>",src/lib/ara.test.ts:19، src/lib/ara.test.ts:42
+src/lib/ara.ts,167,araPercentile,FunctionDeclaration,"code: string, value: number",src/lib/ara.test.ts:35، src/lib/ara.test.ts:52
+src/lib/ara.ts,182,AraIndicatorValue,InterfaceDeclaration,,
+src/lib/ara.ts,191,araIndicator,FunctionDeclaration,"code: string, neighborhood: AraNeighborhood | null",
+src/lib/ara.ts,223,ARA_INDICATOR_CODES,VariableDeclaration,,
+src/lib/ara.ts,225,PROVINCE_EN,VariableDeclaration,"Record<string, string>",
+src/lib/ara.ts,238,araCityFor,FunctionDeclaration,"area: Pick<Area, 'city' | 'name'>",
+src/lib/ara.ts,245,araProvinceHealth,FunctionDeclaration,province: string | undefined,
+src/lib/ara.ts,251,araProvincePopulation,FunctionDeclaration,province: string | undefined,
+src/lib/atlas.functions.ts,6,cityKey,FunctionDeclaration,value:string,
+src/lib/atlas.functions.ts,11,parent,VariableDeclaration,,
+src/lib/atlas.functions.ts,13,listCities,VariableDeclaration,,
+src/lib/atlas.functions.ts,21,listDistricts,VariableDeclaration,,
+src/lib/atlas.functions.ts,31,getCity,VariableDeclaration,,
+src/lib/atlas.functions.ts,38,getDistrict,VariableDeclaration,,
+src/lib/checklist.ts,1,checklist,VariableDeclaration,,
+src/lib/indicators.ts,4,Point,TypeAliasDeclaration,"[number, number]",
+src/lib/indicators.ts,5,categories,VariableDeclaration,,
+src/lib/indicators.ts,12,Category,TypeAliasDeclaration,keyof typeof categories,
+src/lib/indicators.ts,13,Place,TypeAliasDeclaration,"[Category, string, number, number]",
+src/lib/indicators.ts,14,Neighbor,TypeAliasDeclaration,{ id: number; name: string; point: Point; outline: Point[][]; holes?: Point[][][] },
+src/lib/indicators.ts,15,City,TypeAliasDeclaration,{ id: string; name: string; province: string; county: string; count?: number },
+src/lib/indicators.ts,16,Entry,TypeAliasDeclaration,{ id: number; name: string; polygon: boolean; estate: boolean; point: Point; region: number | null },
+src/lib/indicators.ts,17,demographicFields,VariableDeclaration,,
+src/lib/indicators.ts,18,Geography,TypeAliasDeclaration,"{
+  urban?: Record<string,number>
+  census?: Record<string,number>
+  zones?: [string,string][]
+  alias?: string
+  reference?: string
+  point: Point
+  outline: Point[][]
+  holes?: Point[][][]
+  cityId?: string
+  estate?: string
+  nearestCity?: boolean
+  matched?: boolean
+  demographics?: Partial<Record<keyof typeof demographicFields, number>>
+  places: Place[]
+  source: 'OSM' | 'IGD' | 'GeoNames' | 'Wikipedia'
+  region?: number
+  population: number | null
+  area: number | null
+  metrics: Record<string, Point>
+}",
+src/lib/indicators.ts,39,District,TypeAliasDeclaration,{ id: number; city: string; name: string; geography: Geography },
+src/lib/indicators.ts,40,Area,TypeAliasDeclaration,"Omit<District, 'geography'> & { geography: Geography | null; context?: City }",
+src/lib/indicators.ts,41,boundaryLabel,FunctionDeclaration,area:Area,
+src/lib/indicators.ts,47,Indicator,TypeAliasDeclaration,(typeof checklist)[number],
+src/lib/indicators.ts,48,Finding,TypeAliasDeclaration,"{
+  code: string
+  year: string
+  url: string
+  title: string
+  evidence: string
+  inputs: number[]
+  value: number
+  confirmed: boolean
+}",
+src/lib/indicators.ts,58,Findings,TypeAliasDeclaration,"Record<string, Finding>",
+src/lib/indicators.ts,59,number,VariableDeclaration,,
+src/lib/indicators.ts,61,normalize,VariableDeclaration,,
+src/lib/indicators.ts,62,groups,VariableDeclaration,,
+src/lib/indicators.ts,63,sources,VariableDeclaration,,
+src/lib/indicators.ts,72,locationMethods,VariableDeclaration,"Record<string,string>",
+src/lib/indicators.ts,82,surveyCodes,VariableDeclaration,,
+src/lib/indicators.ts,83,labels,VariableDeclaration,,
+src/lib/indicators.ts,84,units,VariableDeclaration,"Record<string,string>",
+src/lib/indicators.ts,85,formatted,FunctionDeclaration,"code: string, value: number",
+src/lib/indicators.ts,89,calculate,FunctionDeclaration,"code: string, inputs: number[]",
+src/lib/indicators.ts,103,reportFor,FunctionDeclaration,"area: Area, findings: Findings",src/lib/ara.test.ts:25، src/lib/ara.test.ts:46، src/lib/ara.test.ts:58، src/lib/ara.test.ts:59، src/lib/nexus/pipeline.test.ts:112، src/lib/nexus/pipeline.test.ts:134، src/lib/nexus/pipeline.test.ts:147، src/lib/nexus/pipeline.test.ts:161، src/lib/nexus/pipeline.test.ts:17، src/lib/nexus/pipeline.test.ts:173، src/lib/nexus/pipeline.test.ts:31، src/lib/nexus/pipeline.test.ts:52، src/lib/nexus/pipeline.test.ts:69، src/lib/nexus/pipeline.test.ts:79
+src/lib/indicators.ts,116,Row,TypeAliasDeclaration,ReturnType<typeof reportFor>[number],
+src/lib/indicators.ts,117,sourceFor,FunctionDeclaration,row: Row,src/lib/ara.test.ts:30
+src/lib/indicators.ts,123,coverage,FunctionDeclaration,"rows: Row[], code: string",
+src/lib/indicators.ts,126,download,FunctionDeclaration,"area: Area, rows: Row[]",
+src/lib/indicators.ts,140,geoDownload,FunctionDeclaration,area: Area,
+src/lib/initial.ts,3,initial,VariableDeclaration,District,
+src/lib/initial.ts,4,surroundings,VariableDeclaration,Neighbor[],
+src/lib/initial.ts,5,totals,VariableDeclaration,,
+src/lib/nexus.functions.ts,16,BottleneckInput,InterfaceDeclaration,,
+src/lib/nexus.functions.ts,33,LessonInput,InterfaceDeclaration,,
+src/lib/nexus.functions.ts,52,SaveInput,InterfaceDeclaration,,
+src/lib/nexus.functions.ts,63,GEO_RE,VariableDeclaration,,
+src/lib/nexus.functions.ts,64,CITY_RE,VariableDeclaration,,
+src/lib/nexus.functions.ts,65,str,VariableDeclaration,,
+src/lib/nexus.functions.ts,66,numOrNull,VariableDeclaration,,
+src/lib/nexus.functions.ts,67,strArray,VariableDeclaration,,
+src/lib/nexus.functions.ts,69,validate,FunctionDeclaration,input: unknown,
+src/lib/nexus.functions.ts,130,saveNexusRun,VariableDeclaration,,
+src/lib/nexus.functions.ts,247,MemoryQuery,InterfaceDeclaration,,
+src/lib/nexus.functions.ts,251,validateMemory,FunctionDeclaration,input: unknown,
+src/lib/nexus.functions.ts,258,loadNexusMemory,VariableDeclaration,,
+src/lib/nexus.functions.ts,292,SurveyInput,InterfaceDeclaration,,
+src/lib/nexus.functions.ts,297,validateSurvey,FunctionDeclaration,input: unknown,
+src/lib/nexus.functions.ts,314,saveNexusSurvey,VariableDeclaration,,
+src/lib/nexus.functions.ts,329,loadNexusSurvey,VariableDeclaration,,
+src/lib/nexus.functions.ts,344,referenceCache,VariableDeclaration,,
+src/lib/nexus.functions.ts,345,parent,VariableDeclaration,,
+src/lib/nexus.functions.ts,347,validateCityId,FunctionDeclaration,input: unknown,
+src/lib/nexus.functions.ts,352,loadCityReference,VariableDeclaration,,
+src/lib/nexus.functions.ts,374,NarrativeInput,InterfaceDeclaration,,
+src/lib/nexus.functions.ts,380,validateNarrative,FunctionDeclaration,input: unknown,
+src/lib/nexus.functions.ts,390,enrichNexusNarrative,VariableDeclaration,,
+src/lib/nexus/agents.ts,8,CycleStepStatus,TypeAliasDeclaration,'done' | 'warn' | 'active',
+src/lib/nexus/agents.ts,10,CycleStep,InterfaceDeclaration,,
+src/lib/nexus/agents.ts,22,CycleResult,InterfaceDeclaration,,
+src/lib/nexus/agents.ts,29,nowMs,FunctionDeclaration,number,
+src/lib/nexus/agents.ts,37,runNexusCycle,FunctionDeclaration,"area: Area, rows: Row[], options: NexusOptions = {}",src/lib/nexus/pipeline.test.ts:161، src/lib/nexus/pipeline.test.ts:173
+src/lib/nexus/bridge.ts,34,MIN_REFERENCE_INDICATORS,VariableDeclaration,,
+src/lib/nexus/bridge.ts,36,NexusOptions,InterfaceDeclaration,,
+src/lib/nexus/bridge.ts,43,NexusResult,InterfaceDeclaration,,
+src/lib/nexus/bridge.ts,66,STAGE_BY_ROLE_PREFIX,VariableDeclaration,"Record<string, 'C' | 'A' | 'U' | 'E' | 'O'>",
+src/lib/nexus/bridge.ts,74,stageOf,FunctionDeclaration,role: string,
+src/lib/nexus/bridge.ts,79,completeSurvey,FunctionDeclaration,survey: SurveyScores | null | undefined,
+src/lib/nexus/bridge.ts,86,computeNexus,FunctionDeclaration,"area: Area, rows: Row[], options: NexusOptions = {}",src/lib/ara.test.ts:47، src/lib/ara.test.ts:58، src/lib/ara.test.ts:61، src/lib/nexus/pipeline.test.ts:113، src/lib/nexus/pipeline.test.ts:116، src/lib/nexus/pipeline.test.ts:134، src/lib/nexus/pipeline.test.ts:147، src/lib/nexus/pipeline.test.ts:18، src/lib/nexus/pipeline.test.ts:32، src/lib/nexus/pipeline.test.ts:52، src/lib/nexus/pipeline.test.ts:69، src/lib/nexus/pipeline.test.ts:79
+src/lib/nexus/calibration.ts,7,ReferenceDistribution,InterfaceDeclaration,,
+src/lib/nexus/calibration.ts,15,ReferenceMap,TypeAliasDeclaration,"Record<string, ReferenceDistribution>",
+src/lib/nexus/calibration.ts,17,MIN_CITY_REFERENCE_SAMPLES,VariableDeclaration,,
+src/lib/nexus/calibration.ts,19,percentileFromValues,FunctionDeclaration,"values: number[], value: number, lowerIsBetter: boolean",src/lib/nexus/pipeline.test.ts:137، src/lib/nexus/pipeline.test.ts:138
+src/lib/nexus/calibration.ts,32,medianOf,FunctionDeclaration,values: number[],
+src/lib/nexus/calibration.ts,39,quantileOf,FunctionDeclaration,"sorted: number[], q: number",
+src/lib/nexus/calibration.ts,48,CityMetricSample,InterfaceDeclaration,,
+src/lib/nexus/calibration.ts,57,cityReferenceFromMetrics,FunctionDeclaration,"samples: CityMetricSample[], source = 'توزیع شهری اطلس', minSamples = MIN_CITY_REFERENCE_SAMPLES",src/lib/nexus/pipeline.test.ts:125
+src/lib/nexus/calibration.ts,92,samplesFromAreas,FunctionDeclaration,"areas: Pick<Area, 'geography'>[]",
+src/lib/nexus/causal.ts,7,STAGE_LABEL_FA,VariableDeclaration,"Record<Stage, string>",
+src/lib/nexus/causal.ts,15,CausalNode,InterfaceDeclaration,,
+src/lib/nexus/causal.ts,22,CausalEdge,InterfaceDeclaration,,
+src/lib/nexus/causal.ts,30,CausalGraph,InterfaceDeclaration,,
+src/lib/nexus/causal.ts,36,stageLabel,FunctionDeclaration,stage: Stage,
+src/lib/nexus/causal.ts,40,capitalLabelFa,FunctionDeclaration,capital: CapitalId,
+src/lib/nexus/causal.ts,44,rowsForStage,FunctionDeclaration,"rows: Row[], stage: Stage",
+src/lib/nexus/causal.ts,48,buildCausalGraph,FunctionDeclaration,"chain: ChainProfile, bottlenecks: Bottleneck[], hypotheses: Hypothesis[] = []",src/lib/nexus/pipeline.test.ts:45
+src/lib/nexus/causal.ts,106,HypothesisInput,InterfaceDeclaration,,
+src/lib/nexus/causal.ts,118,evidenceSourcesFor,FunctionDeclaration,rows: Row[],
+src/lib/nexus/causal.ts,133,buildHypotheses,FunctionDeclaration,input: HypothesisInput,src/lib/nexus/pipeline.test.ts:35
+src/lib/nexus/causal.ts,265,causalEvidenceLevel,FunctionDeclaration,verdict: HypothesisVerdict,
+src/lib/nexus/causal.ts,271,indicatorName,FunctionDeclaration,code: string,
+src/lib/nexus/config.ts,5,CAPITALS,VariableDeclaration,{ id: CapitalId; nameFa: string; nameEn: string }[],
+src/lib/nexus/config.ts,16,CAPITAL_BY_CODE,VariableDeclaration,"Record<string, CapitalId>",
+src/lib/nexus/config.ts,21,STATUS_BANDS,VariableDeclaration,,
+src/lib/nexus/config.ts,29,NEGATIVE_INDICATORS,VariableDeclaration,,
+src/lib/nexus/config.ts,31,AXIS_BY_ROLE,VariableDeclaration,"Record<string, AxisId | null>",
+src/lib/nexus/config.ts,33,axisFromRole,FunctionDeclaration,role: string,
+src/lib/nexus/config.ts,41,buildIndicatorDef,FunctionDeclaration,item: (typeof checklist)[number],
+src/lib/nexus/config.ts,85,INDICATORS,VariableDeclaration,IndicatorDef[],
+src/lib/nexus/config.ts,87,INDICATOR_BY_CODE,VariableDeclaration,"Record<string, IndicatorDef>",
+src/lib/nexus/config.ts,90,INDICATORS_BY_CAPITAL,VariableDeclaration,"Record<CapitalId, string[]>",
+src/lib/nexus/config.ts,98,AXIS_INDICATORS,VariableDeclaration,"Record<AxisId, string[]>",
+src/lib/nexus/config.ts,108,SURVEY_ITEMS,VariableDeclaration,{ code: string; layer: 'capacity' | 'access' | 'use' | 'experience' | 'outcome'; reverse: boolean; text: string }[],
+src/lib/nexus/config.ts,126,SURVEY_TRIGGERS,VariableDeclaration,,
+src/lib/nexus/config.ts,130,PROTECTION_INDICATORS,VariableDeclaration,,
+src/lib/nexus/config.ts,132,LEARNING_COMPONENTS,VariableDeclaration,,
+src/lib/nexus/config.ts,134,ERROR_CATEGORIES,VariableDeclaration,string[],
+src/lib/nexus/config.ts,140,DEFAULT_WEIGHTS,VariableDeclaration,"Record<string, number>",
+src/lib/nexus/config.ts,142,CALIBRATION_DEFAULT,VariableDeclaration,CalibrationStatus,
+src/lib/nexus/intervention.ts,10,InterventionEvaluation,InterfaceDeclaration,,
+src/lib/nexus/intervention.ts,22,Template,InterfaceDeclaration,,
+src/lib/nexus/intervention.ts,43,NEUTRAL_EFFECTS,VariableDeclaration,"Record<CapitalId, 'positive' | 'negative' | 'neutral' | 'unknown'>",
+src/lib/nexus/intervention.ts,54,TEMPLATES,VariableDeclaration,"Record<CapitalId, Template>",
+src/lib/nexus/intervention.ts,217,STAGE_NUM,VariableDeclaration,"Record<string, string>",
+src/lib/nexus/intervention.ts,221,DesignInput,InterfaceDeclaration,,
+src/lib/nexus/intervention.ts,231,indicatorCodesForStage,FunctionDeclaration,"rows: Row[], stage: string",
+src/lib/nexus/intervention.ts,238,designInterventions,FunctionDeclaration,input: DesignInput,
+src/lib/nexus/intervention.ts,305,buildPortfolio,FunctionDeclaration,"interventions: Intervention[], bottlenecks: Bottleneck[], chain: ChainProfile, coverage: number",src/lib/nexus/pipeline.test.ts:80
+src/lib/nexus/intervention.ts,338,PriorRunSnapshot,InterfaceDeclaration,,
+src/lib/nexus/intervention.ts,344,averageAxes,FunctionDeclaration,"axes: Record<string, number | null> | null | undefined",
+src/lib/nexus/intervention.ts,354,evaluateInterventions,FunctionDeclaration,"interventions: Intervention[], currentAxes: Record<string, number | null>, priorRun?: PriorRunSnapshot | null, currentChain?: ChainProfile",src/lib/nexus/pipeline.test.ts:71، src/lib/nexus/pipeline.test.ts:74
+src/lib/nexus/intervention.ts,409,evaluationPlanText,FunctionDeclaration,"evaluations: InterventionEvaluation[], chain: ChainProfile",
+src/lib/nexus/intervention.ts,415,templateFor,FunctionDeclaration,indicatorCode: string,
+src/lib/nexus/intervention.ts,419,indicatorNameSafe,FunctionDeclaration,code: string,
+src/lib/nexus/intervention.ts,424,capitalOptions,FunctionDeclaration,{ id: CapitalId; nameFa: string }[],
+src/lib/nexus/intervention.ts,428,stageLabelFa,FunctionDeclaration,stage: string,
+src/lib/nexus/llmGateway.ts,3,loadLLMConfig,FunctionDeclaration,"env: Record<string, string | undefined> = (typeof process !== 'undefined' ? process.env : {})",
+src/lib/nexus/llmGateway.ts,16,hasLLM,FunctionDeclaration,"config: LLMConfig, env: Record<string, string | undefined> = (typeof process !== 'undefined' ? process.env : {})",
+src/lib/nexus/llmGateway.ts,20,callLLM,FunctionDeclaration,"config: LLMConfig, env: Record<string, string | undefined>, messages: { role: string; content: string }[]",
+src/lib/nexus/memory.ts,4,LearningRecord,InterfaceDeclaration,,
+src/lib/nexus/memory.ts,24,LessonInput,TypeAliasDeclaration,"Omit<LearningRecord, 'id'>",
+src/lib/nexus/memory.ts,26,MemoryMatch,InterfaceDeclaration,,
+src/lib/nexus/memory.ts,31,VECTOR_SIZE,VariableDeclaration,,
+src/lib/nexus/memory.ts,33,tokens,FunctionDeclaration,text: string,
+src/lib/nexus/memory.ts,43,hash,FunctionDeclaration,token: string,
+src/lib/nexus/memory.ts,53,embedText,FunctionDeclaration,text: string,src/lib/nexus/pipeline.test.ts:88، src/lib/nexus/pipeline.test.ts:89
+src/lib/nexus/memory.ts,71,cosineSimilarity,FunctionDeclaration,"a: number[], b: number[]",src/lib/nexus/pipeline.test.ts:90
+src/lib/nexus/memory.ts,85,lessonText,FunctionDeclaration,record: LearningRecord,
+src/lib/nexus/memory.ts,98,rankLessons,FunctionDeclaration,"query: string, records: LearningRecord[], limit = 5",src/lib/nexus/pipeline.test.ts:105، src/lib/nexus/pipeline.test.ts:108
+src/lib/nexus/memory.ts,108,memoryQueryText,FunctionDeclaration,"parts: {
+  city?: string
+  name?: string
+  capital?: string
+  transition?: string
+  statement?: string
+  triggers?: string[]
+}",
+src/lib/nexus/memory.ts,121,LessonBuildInput,InterfaceDeclaration,,
+src/lib/nexus/memory.ts,135,CAPITAL_FA,VariableDeclaration,"Record<string, string>",
+src/lib/nexus/memory.ts,140,buildLesson,FunctionDeclaration,input: LessonBuildInput,src/lib/nexus/pipeline.test.ts:91
+src/lib/nexus/memory.ts,182,fmt,FunctionDeclaration,value: number | null,
+src/lib/nexus/metacognition.ts,3,createState,FunctionDeclaration,"missionId: string, objective: string",
+src/lib/nexus/metacognition.ts,30,understandMission,FunctionDeclaration,"state: MetacognitiveState, sub: string[], constraints: string[], success: string[], unknowns: string[]",
+src/lib/nexus/metacognition.ts,34,plan,FunctionDeclaration,"state: MetacognitiveState, tasks: string[], deps: Record<string, string[]>",
+src/lib/nexus/metacognition.ts,38,monitor,FunctionDeclaration,"state: MetacognitiveState, patch: Partial<Pick<MetacognitiveState, 'progress' | 'quality' | 'evidenceSufficiency' | 'deviation' | 'resourceUse'>>",
+src/lib/nexus/metacognition.ts,42,evaluate,FunctionDeclaration,"state: MetacognitiveState, acceptance: { progress: number; quality: number; evidence: number }",
+src/lib/nexus/metacognition.ts,50,critique,FunctionDeclaration,state: MetacognitiveState,
+src/lib/nexus/metacognition.ts,59,logError,FunctionDeclaration,"state: MetacognitiveState, category: ErrorCategory, message: string",
+src/lib/nexus/metacognition.ts,66,correct,FunctionDeclaration,"state: MetacognitiveState, correction: string, newBestId?: string",
+src/lib/nexus/metacognition.ts,75,boundedCheck,FunctionDeclaration,state: MetacognitiveState,
+src/lib/nexus/metacognition.ts,82,adaptStrategy,FunctionDeclaration,failedApproach: string,
+src/lib/nexus/network.ts,4,EARTH_RADIUS_M,VariableDeclaration,,
+src/lib/nexus/network.ts,6,NeighborPoint,InterfaceDeclaration,,
+src/lib/nexus/network.ts,12,NetworkAnalysis,InterfaceDeclaration,,
+src/lib/nexus/network.ts,33,toRad,VariableDeclaration,,
+src/lib/nexus/network.ts,35,haversineM,FunctionDeclaration,"a: Point, b: Point",
+src/lib/nexus/network.ts,46,ringAreaM2,FunctionDeclaration,ring: Point[],
+src/lib/nexus/network.ts,60,ringPerimeterM,FunctionDeclaration,ring: Point[],
+src/lib/nexus/network.ts,69,polygonMetrics,FunctionDeclaration,"outline: Point[][], holes?: Point[][][]",
+src/lib/nexus/network.ts,84,median,FunctionDeclaration,values: number[],
+src/lib/nexus/network.ts,91,findRoot,FunctionDeclaration,"parent: number[], x: number",
+src/lib/nexus/network.ts,99,emptyAnalysis,FunctionDeclaration,notes: string[],
+src/lib/nexus/network.ts,122,analyzeNetwork,FunctionDeclaration,"area: Area, neighbors: NeighborPoint[] = []",
+src/lib/nexus/orchestrator.ts,3,AGENTS,VariableDeclaration,AgentSpec[],
+src/lib/nexus/orchestrator.ts,26,agentByCode,FunctionDeclaration,code: string,
+src/lib/nexus/orchestrator.ts,30,agentsByDomain,FunctionDeclaration,domain: AgentSpec['domain'],
+src/lib/nexus/orchestrator.ts,34,activateAgents,FunctionDeclaration,needed: string[],
+src/lib/nexus/pipeline.test.ts,13,vanak,VariableDeclaration,Area,
+src/lib/nexus/scientific.ts,9,clip,FunctionDeclaration,"value: number, lo: number, hi: number",
+src/lib/nexus/scientific.ts,13,normalizePositive,FunctionDeclaration,"x: number, L: number, U: number",src/lib/nexus/nexus.test.ts:12، src/lib/nexus/nexus.test.ts:18
+src/lib/nexus/scientific.ts,19,normalizeNegative,FunctionDeclaration,"x: number, L: number, U: number",src/lib/nexus/nexus.test.ts:15، src/lib/nexus/nexus.test.ts:19
+src/lib/nexus/scientific.ts,25,normalizeIndicator,FunctionDeclaration,"code: string, x: number, L: number | null, U: number | null",src/lib/nexus/nexus.test.ts:22
+src/lib/nexus/scientific.ts,35,reverseLikert,FunctionDeclaration,raw: number,src/lib/nexus/nexus.test.ts:25
+src/lib/nexus/scientific.ts,39,likertTo100,FunctionDeclaration,adjusted: number,src/lib/nexus/nexus.test.ts:26
+src/lib/nexus/scientific.ts,43,statusBand,FunctionDeclaration,score: number | null,src/lib/nexus/nexus.test.ts:101، src/lib/nexus/nexus.test.ts:102
+src/lib/nexus/scientific.ts,55,capitalScore,FunctionDeclaration,"values: Record<string, number | null>, capital: CapitalId, weights?: Record<string, number>",src/lib/nexus/nexus.test.ts:89
+src/lib/nexus/scientific.ts,91,axisScores,FunctionDeclaration,"normalizedValues: Record<string, number | null>",src/lib/nexus/nexus.test.ts:97
+src/lib/nexus/scientific.ts,115,chainProfile,FunctionDeclaration,"C: number | null, A: number | null, U: number | null, E: number | null, O: number | null",src/lib/nexus/nexus.test.ts:29، src/lib/nexus/nexus.test.ts:84
+src/lib/nexus/scientific.ts,144,equityGap,FunctionDeclaration,"indicator: string, groups: Record<string, number>, dimension: string",src/lib/nexus/nexus.test.ts:37، src/lib/nexus/nexus.test.ts:42
+src/lib/nexus/scientific.ts,162,bottleneckAddress,FunctionDeclaration,b: Partial<BottleneckAddress>,
+src/lib/nexus/scientific.ts,172,detectBottlenecks,FunctionDeclaration,"chain: ChainProfile, capital: CapitalId, address: Partial<BottleneckAddress>, opts: { affectedPopulation?: number | null; dataQuality?: string; independentSources?: number; uncertainty?: number } = {}",src/lib/nexus/nexus.test.ts:85
+src/lib/nexus/scientific.ts,228,priorityScore,FunctionDeclaration,"p: Omit<PriorityScore, 'priority' | 'sensitivity' | 'provisional'> & { weights?: Record<string, number> }",src/lib/nexus/nexus.test.ts:51
+src/lib/nexus/scientific.ts,251,safeguardStatus,FunctionDeclaration,intervention: Intervention,src/lib/nexus/nexus.test.ts:66
+src/lib/nexus/scientific.ts,261,surveyScore,FunctionDeclaration,"answers: Record<string, number>",src/lib/nexus/nexus.test.ts:46، src/lib/nexus/pipeline.test.ts:143، src/lib/nexus/pipeline.test.ts:154
+src/lib/nexus/scientific.ts,308,dataGapReport,FunctionDeclaration,"indicator: string, reason: string, opts: Partial<DataGapReport> = {}",src/lib/nexus/nexus.test.ts:69
+src/lib/nexus/scientific.ts,331,uncertaintyReport,FunctionDeclaration,values: Partial<UncertaintyReport>,
+src/lib/nexus/scientific.ts,349,learningGate,FunctionDeclaration,components: LearningComponent[],src/lib/nexus/nexus.test.ts:75
+src/lib/nexus/scientific.ts,364,learningStatus,FunctionDeclaration,"components: LearningComponent[], rates: { generation: number | null; resolution: number | null }",src/lib/nexus/nexus.test.ts:79
+src/lib/nexus/scientific.ts,382,generateDecisionCard,FunctionDeclaration,"input: {
+  axes: AxisScores
+  capitals: Record<CapitalId, number | null>
+  chain: ChainProfile
+  equity: EquityGap[]
+  bottlenecks: Bottleneck[]
+  hypotheses: Hypothesis[]
+  interventions: Intervention[]
+  priorities: PriorityScore[]
+  indicatorCoverage: number
+  dataQuality: string
+  sources: string[]
+  uncertainty: string
+  contradictions: string[]
+  missingData: string[]
+  calibration: string
+  protection: { SI: number | null; GI: number | null; IRI: number | null }
+  limitations: string[]
+  managementSummary: string
+  residentSummary: string
+}",
+src/lib/nexus/tools.ts,3,TOOLS,VariableDeclaration,ToolSpec[],
+src/lib/nexus/tools.ts,10,toolById,FunctionDeclaration,id: string,
+src/lib/nexus/tools.ts,14,availableTools,FunctionDeclaration,ToolSpec[],
+src/lib/nexus/types.ts,3,CapitalId,TypeAliasDeclaration,"| 'human' | 'social' | 'economic' | 'physical'
+  | 'natural' | 'cultural' | 'governance' | 'connectivity'",
+src/lib/nexus/types.ts,7,AxisId,TypeAliasDeclaration,'K' | 'Q' | 'T' | 'R',
+src/lib/nexus/types.ts,9,Stage,TypeAliasDeclaration,'C' | 'A' | 'U' | 'E' | 'O',
+src/lib/nexus/types.ts,11,EvidenceStream,TypeAliasDeclaration,| 'objective' | 'spatial' | 'behavioral' | 'perceptual',
+src/lib/nexus/types.ts,14,DataStatus,TypeAliasDeclaration,"| 'OBSERVED' | 'ADMINISTRATIVE' | 'SURVEYED' | 'DERIVED'
+  | 'ESTIMATED' | 'IMPUTED' | 'PROXY' | 'SIMULATED'
+  | 'MISSING' | 'NOT_APPLICABLE' | 'INVALID' | 'WITHHELD'",
+src/lib/nexus/types.ts,19,CalibrationStatus,TypeAliasDeclaration,'DRAFT' | 'PROVISIONAL' | 'CALIBRATED' | 'VALIDATED' | 'DEPRECATED',
+src/lib/nexus/types.ts,22,EvidenceLevel,TypeAliasDeclaration,'initial_hypothesis' | 'convergent_evidence' | 'tested_hypothesis',
+src/lib/nexus/types.ts,25,HypothesisVerdict,TypeAliasDeclaration,'SUPPORTED' | 'PARTIALLY_SUPPORTED' | 'REJECTED' | 'INCONCLUSIVE',
+src/lib/nexus/types.ts,28,InterventionStatus,TypeAliasDeclaration,'ELIGIBLE' | 'CONDITIONAL' | 'NEEDS_DATA' | 'NEEDS_REDESIGN' | 'REJECTED',
+src/lib/nexus/types.ts,31,DecisionVerdict,TypeAliasDeclaration,'SCALE' | 'MODIFY' | 'CONTINUE_MONITORING' | 'REDESIGN' | 'STOP' | 'INSUFFICIENT_EVIDENCE',
+src/lib/nexus/types.ts,34,LearningGate,TypeAliasDeclaration,'OK' | 'WARNING' | 'LEARNING_LOCK' | 'CYCLE_DISRUPTION',
+src/lib/nexus/types.ts,36,ErrorCategory,TypeAliasDeclaration,"'Data' | 'Source' | 'Extraction' | 'Calculation' | 'Spatial'
+  | 'Statistical' | 'Interpretation' | 'Causal' | 'Model'
+  | 'Tool' | 'Permission' | 'Configuration' | 'Methodological'",
+src/lib/nexus/types.ts,41,IndicatorDef,InterfaceDeclaration,,
+src/lib/nexus/types.ts,73,Observation,InterfaceDeclaration,,
+src/lib/nexus/types.ts,103,SourceRecord,InterfaceDeclaration,,
+src/lib/nexus/types.ts,125,CapitalScore,InterfaceDeclaration,,
+src/lib/nexus/types.ts,136,AxisScores,InterfaceDeclaration,,
+src/lib/nexus/types.ts,145,ChainProfile,InterfaceDeclaration,,
+src/lib/nexus/types.ts,157,EquityGap,InterfaceDeclaration,,
+src/lib/nexus/types.ts,167,BottleneckAddress,InterfaceDeclaration,,
+src/lib/nexus/types.ts,175,Bottleneck,InterfaceDeclaration,,
+src/lib/nexus/types.ts,193,Hypothesis,InterfaceDeclaration,,
+src/lib/nexus/types.ts,211,Intervention,InterfaceDeclaration,,
+src/lib/nexus/types.ts,250,PriorityScore,InterfaceDeclaration,,
+src/lib/nexus/types.ts,262,DecisionCard,InterfaceDeclaration,,
+src/lib/nexus/types.ts,289,SurveyItem,InterfaceDeclaration,,
+src/lib/nexus/types.ts,296,SurveyResponse,InterfaceDeclaration,,
+src/lib/nexus/types.ts,302,SurveyScores,InterfaceDeclaration,,
+src/lib/nexus/types.ts,311,DataGapReport,InterfaceDeclaration,,
+src/lib/nexus/types.ts,328,UncertaintyReport,InterfaceDeclaration,,
+src/lib/nexus/types.ts,341,LearningComponent,InterfaceDeclaration,,
+src/lib/nexus/types.ts,350,LearningStatus,InterfaceDeclaration,,
+src/lib/nexus/types.ts,361,MetacognitiveState,InterfaceDeclaration,,
+src/lib/nexus/types.ts,386,AgentSpec,InterfaceDeclaration,,
+src/lib/nexus/types.ts,401,ToolSpec,InterfaceDeclaration,,
+src/lib/nexus/types.ts,418,LLMConfig,InterfaceDeclaration,,
+src/lib/nexus/types.ts,429,ObservationQuery,InterfaceDeclaration,,
+src/lib/nexus/useNexusData.ts,9,MemoryRun,InterfaceDeclaration,,
+src/lib/nexus/useNexusData.ts,19,useCityReference,FunctionDeclaration,cityId?: string | null,
+src/lib/nexus/useNexusData.ts,47,useNexusMemory,FunctionDeclaration,geographyId?: string | null,
+src/lib/nexus/useNexusData.ts,82,useNexusSurvey,FunctionDeclaration,geographyId?: string | null,
+src/lib/nexus/useNexusSave.ts,6,useNexusSave,FunctionDeclaration,"area: Area, rows: Row[], findings: Findings, options: NexusOptions = {}",
+src/lib/research.functions.ts,5,Query,TypeAliasDeclaration,{ city: string; name: string; codes: string[] },
+src/lib/research.functions.ts,6,Candidate,TypeAliasDeclaration,{ url: string; title: string; trusted: boolean },
+src/lib/research.functions.ts,7,SourceResult,TypeAliasDeclaration,{ title?: string; url?: string; content?: string; raw_content?: string; markdown?: string; description?: string },
+src/lib/research.functions.ts,8,Extracted,TypeAliasDeclaration,{ records?: { code?: string; year?: string; operands?: number[]; evidence?: string }[] },
+src/lib/research.functions.ts,10,trustedHost,VariableDeclaration,,
+src/lib/research.functions.ts,11,yearPattern,VariableDeclaration,,
+src/lib/research.functions.ts,13,publicUrl,FunctionDeclaration,raw: string | undefined,
+src/lib/research.functions.ts,21,collect,FunctionDeclaration,"results: SourceResult[], out: Candidate[]",
+src/lib/research.functions.ts,30,tavilySearch,FunctionDeclaration,"key: string, query: string",
+src/lib/research.functions.ts,42,firecrawlSearch,FunctionDeclaration,"key: string, query: string",
+src/lib/research.functions.ts,55,extractionPrompt,FunctionDeclaration,"city: string, name: string, subset: Indicator[]",
+src/lib/research.functions.ts,63,extractionSchema,VariableDeclaration,,
+src/lib/research.functions.ts,85,firecrawlExtract,FunctionDeclaration,"key: string, candidate: Candidate, city: string, name: string, subset: Indicator[]",
+src/lib/research.functions.ts,108,research,VariableDeclaration,,
+src/routeTree.gen.ts,15,IndexRoute,VariableDeclaration,,
+src/routeTree.gen.ts,20,NexusRoute,VariableDeclaration,,
+src/routeTree.gen.ts,26,FileRoutesByFullPath,InterfaceDeclaration,,
+src/routeTree.gen.ts,30,FileRoutesByTo,InterfaceDeclaration,,
+src/routeTree.gen.ts,34,FileRoutesById,InterfaceDeclaration,,
+src/routeTree.gen.ts,39,FileRouteTypes,InterfaceDeclaration,,
+src/routeTree.gen.ts,47,RootRouteChildren,InterfaceDeclaration,,
+src/routeTree.gen.ts,53,FileRoutesByPath,InterfaceDeclaration,,
+src/routeTree.gen.ts,71,rootRouteChildren,VariableDeclaration,RootRouteChildren,
+src/routeTree.gen.ts,75,routeTree,VariableDeclaration,,
+src/routeTree.gen.ts,82,Register,InterfaceDeclaration,,
+src/router.tsx,7,getRouter,VariableDeclaration,,
+src/routes/__root.tsx,5,siteName,VariableDeclaration,,
+src/routes/__root.tsx,6,siteDescription,VariableDeclaration,,
+src/routes/__root.tsx,9,Route,VariableDeclaration,,
+src/routes/__root.tsx,54,RootDocument,FunctionDeclaration,{ children }: { children: React.ReactNode },
+src/routes/index.tsx,4,Route,VariableDeclaration,,
+src/routes/nexus.tsx,4,Route,VariableDeclaration,,
+vite.config.ts,7,config,VariableDeclaration,,

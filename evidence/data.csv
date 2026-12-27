@@ -1,0 +1,70 @@
+﻿فایل,بایت,تعداد,ساختار,ورود
+data/narmak_checklist.xlsx,15479,سند جدولی,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+netlify/database/migrations/20261218170532_create_districts/snapshot.json,2116,6,"{'version': 'str', 'dialect': 'str', 'id': 'str', 'prevIds': 1, 'ddl': 7, 'renames': 0}",خارج گراف دو صفحه
+netlify/database/migrations/20261218205107_add_city_catalog/snapshot.json,3847,6,"{'version': 'str', 'dialect': 'str', 'id': 'str', 'prevIds': 1, 'ddl': 14, 'renames': 0}",خارج گراف دو صفحه
+package.json,1551,8,"{'name': 'str', 'private': 'bool', 'packageManager': 'str', 'type': 'str', 'scripts': 10, 'dependencies': 13, 'devDependencies': 16, 'engines': 1}",خارج گراف دو صفحه
+public/ara-data/catalogs/data_gov_direct_priority_indicator_map.json,8639389,7,"{'meta': 12, 'summary': 7, 'theme_to_codes': 14, 'core_indicator_coverage': 40, 'code_to_files': 40, 'files': 4114, 'provenance_contract_version': 'str'}",خارج گراف دو صفحه
+public/ara-data/catalogs/data_gov_geo_coverage_gap_fa.txt,8469,100,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/catalogs/data_gov_row_level_geo.json,12651737,3,"{'meta': 10, 'summary': 17, 'files': 4114}",خارج گراف دو صفحه
+public/ara-data/catalogs/data_gov_usable_files_fa.txt,1756783,5254,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/geography/cities/khomein-admin.json,550,6,"{'cityFa': 'str', 'provinceFa': 'str', 'aliases': 3, 'officialDomains': 3, 'sources': 0, 'notes': 'str'}",خارج گراف دو صفحه
+public/ara-data/geography/cities/khomein.json,550,6,"{'cityFa': 'str', 'provinceFa': 'str', 'aliases': 3, 'officialDomains': 3, 'sources': 0, 'notes': 'str'}",خارج گراف دو صفحه
+public/ara-data/geography/spatial/health-facilities.json,73232,11,"{'generatedAtUtc': 'str', 'source': 'str', 'totalFeatures': 'int', 'pointFeatures': 'int', 'polygonFeatures': 'int', 'assignedToProvince': 'int', 'unassigned': 'int', 'categories': 12, 'byProvince': 31, 'byProvinceCategory': 31, 'samplePoints': 566}",خارج گراف دو صفحه
+public/ara-data/geography/spatial/hospital-access.json,9583,4,"{'generatedAtUtc': 'str', 'source': 'str', 'nameToCode': 30, 'provinces': 31}",خارج گراف دو صفحه
+public/ara-data/geography/spatial/infographic-province.json,131751,4,"{'generatedAtUtc': 'str', 'source': 'str', 'byProvince': 31, 'rankings': 16}",خارج گراف دو صفحه
+public/ara-data/geography/spatial/province-geo-stats.json,21350,5,"{'generatedAtUtc': 'str', 'source': 'str', 'provinces': 31, 'buildingsTotal': 'int', 'buildingsAssigned': 'int'}",خارج گراف دو صفحه
+public/ara-data/geography/spatial/transport-points.json,150426,7,"{'generatedAtUtc': 'str', 'source': 'str', 'airports': 2, 'seaPorts': 2, 'education': 3, 'financial': 3, 'populatedPlaces': 2}",خارج گراف دو صفحه
+public/ara-data/official/raw/cbi_houseprice_tehran.csv,32617,1473,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/cpi_tehran_province_urban.csv,4762,195,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/layers/tehran_education_sae_v2.xlsx,113238,سند جدولی,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/layers/tehran_housing_affordability_1405-07.xlsx,228837,سند جدولی,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/layers/tehran_street_lighting_v3.csv,141080,392,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/layers/tehran_street_lighting_v3_dark_streets.csv,514051,2339,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/layers/tehran_street_lighting_v3_validation.csv,2368,39,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/layers/tehran_sustainable_employment_sae.xlsx,129185,سند جدولی,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/publications_extract.json,7228,4,"{'note': 'str', 'items': 16, 'tehranCityHousingAnnual': 4, 'cbiDistrictMordad1403': 5}",خارج گراف دو صفحه
+public/ara-data/official/raw/tehran-district-population.xls,46592,سند جدولی,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/raw/tehran-mahalat-population.xlsx,28919,سند جدولی,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/reference/reference_distribution_tehran.json,20907,6,"{'version': 'str', 'citySlug': 'str', 'cityFa': 'str', 'builtAt': 'str', 'neighborhoods': 'int', 'indicators': 12}",خارج گراف دو صفحه
+public/ara-data/official/tehran/district_reference.json,202339,8,"{'version': 'str', 'builtFrom': 5, 'periodsNote': 'str', 'districts': 22, 'city': 3, 'cpiTehranUrban': 3, 'macro': 16, 'sources': 3}",خارج گراف دو صفحه
+public/ara-data/official/tehran/layers_match_report.csv,54257,1048,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/tehran/match_report.csv,21708,350,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/official/tehran/neighborhood_layers_v1.json,1680928,5,"{'version': 'str', 'builtFrom': 6, 'officialPolygons': 'int', 'layers': 4, 'sharedCovariate': 'str'}",خارج گراف دو صفحه
+public/ara-data/official/tehran/pop_neighborhood_1395.csv,50040,297,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/ara-data/portals/agriculture/livestock-surveys.json,1693900,135,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/classifications/HS2017-_CPC2-_2.1.json,4466,2,"{'file': 'str', 'sheets': 5}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ICATUS1398.json,2368,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCED4_83_95_1997_2011.json,1178,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCED4_95_2011.json,771,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCED4_95_83.json,858,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCED83_95.json,841,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCO.json,754,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCO5.json,1497,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCO6.json,768,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCO7.json,1072,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISCO__1_.json,758,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISIC-j_1.json,835,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/classifications/ISIC-j_2.json,1197,2,"{'file': 'str', 'sheets': 1}",خارج گراف دو صفحه
+public/ara-data/portals/development/icpd-indicators.json,45833,178,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/development/mdg-2014.json,3615773,26075,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/development/plan6-indicators.json,476358,1958,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/divisions/divisions-summary.json,3729,31,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/divisions/gazetteer.json,650523,7168,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/geo/blocks-per-province.json,2060,31,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/macro/blocks-per-subdistrict.json,823848,4349,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/macro/census-blocks95.json,1689,31,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/population/estimates-1375-1395.json,2,0,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/population/estimates-1385-1395.json,6916,31,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/population/estimates-1390-1395.json,3209,31,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/population/households-1385-1395.json,6374,31,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/population/national-1375-1395.json,2796,17,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/population/projections-1396-1415.json,144075,620,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/statistical/amarrasmi-registry.json,585631,1629,آرایه,خارج گراف دو صفحه
+public/ara-data/portals/statistical/product-calendar.json,364657,957,آرایه,خارج گراف دو صفحه
+public/ara-data/registries/core_40.json,40683,5,"{'layer': 'str', 'code_field': 'str', 'headers': 15, 'count': 'int', 'records': 40}",خارج گراف دو صفحه
+public/boundaries-license.txt,1077,21,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+public/cities-license.txt,35167,674,تعداد خطوط فیزیکی برای متن,ورودی یا آرشیو
+src/data/ara-cities.json,82862,5,"{'version': 'str', 'builtAt': 'str', 'cities': 2, 'provinceHealth': 31, 'provincePopulation': 31}",خانه هوش
+src/data/ara-core40.json,35326,2,"{'headers': 15, 'records': 40}",خانه هوش
+src/data/ara-tehran.json,423063,9,"{'version': 'str', 'city': 'str', 'builtAt': 'str', 'counts': 3, 'neighborhoods': 391, 'aliases': 491, 'reference': 12, 'layerMeta': 4, 'catalog': 6}",خانه هوش
+tsconfig.json,663,بررسی دستی,,

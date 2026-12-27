@@ -1,0 +1,100 @@
+{
+ "I01": [
+  "GET /v1/scopes + POST /v1/cases",
+  "M01 / عضو مجاز",
+  "scopeId, goal, purpose",
+  "caseRef, revision",
+  "200 / 201"
+ ],
+ "I02": [
+  "POST /v1/evidence",
+  "M11 / تسهیلگر",
+  "caseRef, claimId, sourceId, locator, scale, observedAt",
+  "evidenceId, verdict",
+  "202"
+ ],
+ "I03": [
+  "invoke /api/{social,spatial,me,ssti}/invoke",
+  "M05 / تحلیلگر داخلی",
+  "method, snapshotId, version",
+  "profileId, missing",
+  "200"
+ ],
+ "I04": [
+  "POST /v1/runs",
+  "M08 / تحلیلگر",
+  "snapshotId, optionId, assumptions, seed",
+  "scenarioId, state",
+  "202"
+ ],
+ "I05": [
+  "POST /v1/offers",
+  "M07 / طرفین",
+  "caseRef, kind, slot, consentId",
+  "intentId, receipt",
+  "201"
+ ],
+ "I06": [
+  "POST /v1/decisions",
+  "M09 / صاحب اختیار",
+  "caseRef, optionId, authority, reason, dissent, reviewId",
+  "decisionId, state",
+  "201"
+ ],
+ "I07": [
+  "POST /v1/outcomes + GET /v1/reviews",
+  "M13 / متولی نتیجه",
+  "actionId, memberRef, kind, state, proofId",
+  "outcomeId, totals",
+  "201 / 200"
+ ],
+ "I08": [
+  "POST /v1/auth/challenge + POST /v1/auth/verify",
+  "M10 / مدعو",
+  "challengeId, proof, channel",
+  "sessionRef",
+  "200"
+ ],
+ "I09": [
+  "SQL transaction + outbox",
+  "M12 / متولی نسخه",
+  "manifest, digest, version",
+  "ack, mismatches",
+  "commit / abort"
+ ],
+ "I10": [
+  "research.requested",
+  "M11 / دبیر رصد",
+  "query, sourceIds, window",
+  "leadId",
+  "ack"
+ ],
+ "I11": [
+  "task.requested + POST /internal/infer",
+  "M12 / خدمت محدود",
+  "taskId, schema, budget",
+  "resultRef, spent",
+  "ack / 422"
+ ],
+ "I12": [
+  "import v1 JSON / CSV",
+  "M15 / متولی داده",
+  "sourceId, period, unit",
+  "accepted, quarantined",
+  "manifest"
+ ],
+ "I13": [
+  "GET /works/{doi}",
+  "M11 / پژوهشگر",
+  "doi",
+  "studyId, metadata",
+  "200"
+ ],
+ "I14": [
+  "GET /repos/{owner}/{repo}/contents/{path}",
+  "M11 / متولی انتشار",
+  "path, ref",
+  "commit, digest",
+  "200"
+ ]
+}

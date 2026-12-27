@@ -1,0 +1,45 @@
+[
+  {
+    id: 860,
+    city: 'تهران',
+    name: 'ونک',
+    src: 'OSM',
+    rings: 1,
+    metrics: 'C1,N1,N2,P2,P4,P5,R1,R3'
+  },
+  {
+    id: 2292,
+    city: 'اهواز',
+    name: 'الصافی',
+    src: 'OSM',
+    rings: 1,
+    metrics: 'N1,P2,P4,P5,R1,R3'
+  },
+  {
+    id: 2380,
+    city: 'اهواز',
+    name: 'چهارصد دستگاه',
+    src: 'OSM',
+    rings: 1,
+    metrics: 'N1,P2,P4,P5,R1,R3'
+  },
+  {
+    id: 9914,
+    city: 'خمین',
+    name: 'عباس آباد',
+    src: 'OSM',
+    rings: 0,
+    metrics: 'N1,N2,P2,P4,R1,R3'
+  }
+]
+[
+  { province: 'تعیین نشده', count: '1' },
+  { province: 'قم', count: '7' },
+  { province: 'کهگیلویه و بویراحمد', count: '20' },
+  { province: 'البرز', count: '20' }
+]
+[ { count: '0', completed: '0' } ]
+[ { b: '0' } ]
+[ { m: '0' } ]
+[ { i: '0' } ]
+[ { s: '0' } ]

@@ -1,0 +1,9 @@
+
+ RUN  v5.0.5 ./test
+
+
+ Test Files  3 passed (3)
+      Tests  37 passed (37)
+   Start at  03:26:25
+   Duration  3.65s (environment 83%, import 6%, tests 6%, transform 4%, worker 1%)
+

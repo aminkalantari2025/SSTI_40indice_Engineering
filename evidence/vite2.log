@@ -1,0 +1,48 @@
+vite v8.3.5 building client environment for production...
+transforming...
+✓ 2115 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/client/assets/vazirmatn-latin-ext-wght-normal-tDTa1Fj6.woff2   21.86 kB
+dist/client/assets/vazirmatn-latin-wght-normal-BFexNX-K.woff2       34.52 kB
+dist/client/assets/vazirmatn-arabic-wght-normal-Cafbb7Zc.woff2      46.30 kB
+dist/client/assets/routes-vh-t_kPv.css                              15.09 kB │ gzip:   6.36 kB
+dist/client/assets/index-BT-9uSd_.css                               32.93 kB │ gzip:   8.49 kB
+dist/client/assets/rolldown-runtime-WkwZ5CU-.js                      0.59 kB │ gzip:   0.36 kB
+dist/client/assets/routes-C0QAtJug.js                               29.48 kB │ gzip:  10.74 kB
+dist/client/assets/nexus-tlSGot54.js                                50.48 kB │ gzip:  14.63 kB
+dist/client/assets/leaflet-src-Cwq2at8A.js                         148.61 kB │ gzip:  43.33 kB
+dist/client/assets/index-B8KVhIwb.js                               349.49 kB │ gzip: 112.96 kB
+dist/client/assets/useNexusSave-C1w5Cre9.js                        787.54 kB │ gzip: 148.00 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 2.39s
+vite v8.3.5 building ssr environment for production...
+transforming...
+✓ 169 modules transformed.
+rendering chunks...
+3:26:13 AM [vite] ⬥ Netlify ✓ Wrote SSR entry point to .netlify/v1/functions/netlify-vite-plugin.mjs
+
+computing gzip size...
+dist/server/assets/empty-plugin-adapters-BiGySXWX.js         0.26 kB │ gzip:  0.17 kB
+dist/server/assets/start-BUJhhJ7p.js                         0.26 kB │ gzip:  0.20 kB
+dist/server/assets/db-DJBS1LLi.js                            0.27 kB │ gzip:  0.19 kB
+dist/server/assets/createServerRpc-F6SI7pt8.js               0.42 kB │ gzip:  0.27 kB
+dist/server/assets/_tanstack-start-manifest_v-CFL7ZYSp.js    0.87 kB │ gzip:  0.40 kB
+dist/server/assets/router-CbDnm6HI.js                        2.44 kB │ gzip:  1.07 kB
+dist/server/assets/atlas.functions-CAz9zS1X.js               3.56 kB │ gzip:  1.21 kB
+dist/server/assets/schema-b8mE86_k.js                        6.30 kB │ gzip:  1.65 kB
+dist/server/assets/research.functions-GYPsmeBg.js            9.17 kB │ gzip:  3.52 kB
+dist/server/assets/nexus.functions-BSVsr7lT.js              16.64 kB │ gzip:  5.13 kB
+dist/server/assets/calibration-Dg3LrgG7.js                  17.19 kB │ gzip:  5.71 kB
+dist/server/assets/routes-DkmvWjNW.js                       40.78 kB │ gzip: 11.75 kB
+dist/server/assets/nexus-BO_HrpBi.js                        72.70 kB │ gzip: 17.33 kB
+dist/server/assets/useNexusSave-EacYRFQm.js                282.14 kB │ gzip: 64.86 kB
+dist/server/server.js                                      301.65 kB │ gzip: 74.38 kB
+dist/server/assets/indicators-4pgYrO8f.js                  637.41 kB │ gzip: 87.40 kB
+
+✓ built in 502ms

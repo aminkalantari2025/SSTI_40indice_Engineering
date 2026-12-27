@@ -1,0 +1,9 @@
+flowchart LR
+ Browser --> App[Netlify web and server functions]
+ App --> DB[(Private PostgreSQL)]
+ App --> Store[Private files]
+ DB --> Worker[Scheduled job]
+ Worker --> Source[Allowlisted providers]
+ Worker --> DB
+ DB --> Backup[Isolated backup]
+ Backup --> Restore[Restore drill]

@@ -1,0 +1,332 @@
+﻿فایل,فعلی,عملیات,دلیل,تغییر,وابستگی,آزمون
+.gitignore,مستند یا تنظیم پروژه,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+AGENTS.md,مستند یا تنظیم پروژه,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+PROJECT_STATUS.md,مستند یا تنظیم پروژه,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+README.md,مستند یا تنظیم پروژه,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+data/narmak_checklist.xlsx,چک‌لیست ورودی,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+db/index.ts,db,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,db/schema.ts,ساخت و آزمون بازگشت
+db/schema.ts,cities / districts / nexusSources / nexusObservations / nexusBottlenecks / nexusInterventions / nexusLearningMemory,MODIFY,R30 • R28,در چهار pgTable، ۵۷ نام صریح از columns.csv را به سازنده ستون بده. برای جدول‌های تازه از db/ep.ts خروجی مجدد بده,src/lib/indicators.ts، src/lib/nexus/types.ts,بازگردانی و مقایسه دوطرفه • آزمون ۵۰ نشست و تطبیق شناسه
+drizzle.config.ts,واسط یا پیکربندی,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+netlify.toml,مستند یا تنظیم پروژه,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+netlify/database/migrations/20261218170532_create_districts/migration.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218170532_create_districts/snapshot.json,تصویر ساختار تاریخی,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218171000_import_atlas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205107_add_city_catalog/migration.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205107_add_city_catalog/snapshot.json,تصویر ساختار تاریخی,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205300_catalog.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205301_catalog.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205302_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205303_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205304_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205305_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205306_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205307_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205308_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205309_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205310_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205311_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205312_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205313_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205314_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218205315_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213500_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213501_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213502_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213503_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213504_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213505_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213506_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213507_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213508_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213509_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213510_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213511_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213512_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213513_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213514_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213515_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213516_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213517_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218213520_enrich.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220000_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220001_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220002_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220003_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220004_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220005_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220006_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220010_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220011_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220012_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220013_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220014_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220015_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220016_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220017_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220018_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220019_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220020_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220021_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220022_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220023_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220024_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220025_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220026_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220027_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220028_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220040_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220041_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220042_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220043_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220044_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220045_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220046_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220047_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220048_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/20261218220049_spatial.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/202612210100_complete_00_cities.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/202612210200_complete_00_areas.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/202612210300_nexus_schema.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+netlify/database/migrations/202612210400_nexus_surveys.sql,مهاجرت مرتب‌شده,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+package.json,مستند یا تنظیم پروژه,EXTEND,R30 • R28,فرمان تست قرارداد و یکپارچگی پایگاه موقت و smoke را با ابزار فعلی تعریف کن,A • R17,بازگردانی و مقایسه دوطرفه • آزمون ۵۰ نشست و تطبیق شناسه
+playwright.config.ts,واسط یا پیکربندی,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+pnpm-lock.yaml,مستند یا تنظیم پروژه,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/ara-data/README.md,بسته مرجع استاتیک آرا,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/ara-data/catalogs/data_gov_direct_priority_indicator_map.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/catalogs/data_gov_geo_coverage_gap_fa.txt,بسته مرجع استاتیک آرا,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/ara-data/catalogs/data_gov_row_level_geo.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/catalogs/data_gov_usable_files_fa.txt,بسته مرجع استاتیک آرا,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/ara-data/geography/cities/khomein-admin.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/cities/khomein.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/cities/محلات شهر خمین.geojson,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/cities/محلات شهر کرج.geojson,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/iran-map.svg,بسته مرجع استاتیک آرا,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/ara-data/geography/spatial/health-facilities.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/spatial/hospital-access.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/spatial/infographic-province.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/spatial/province-geo-stats.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/spatial/transport-points.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/geography/tehran/محلات رسمی شهرداری تهران (۳۹۱ محله).geojson,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/cities/README.md,بسته مرجع استاتیک آرا,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/ara-data/official/raw/cbi_houseprice_tehran.csv,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/cpi_tehran_province_urban.csv,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/layers/tehran_education_sae_v2.xlsx,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/layers/tehran_housing_affordability_1405-07.xlsx,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/layers/tehran_street_lighting_v3.csv,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/layers/tehran_street_lighting_v3_dark_streets.csv,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/layers/tehran_street_lighting_v3_validation.csv,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/layers/tehran_sustainable_employment_sae.xlsx,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/publications_extract.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/raw/tehran-district-population.xls,بسته مرجع استاتیک آرا,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/ara-data/official/raw/tehran-mahalat-population.xlsx,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/reference/README.md,بسته مرجع استاتیک آرا,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/ara-data/official/reference/reference_distribution_tehran.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/tehran/district_reference.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/tehran/layers_match_report.csv,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/tehran/match_report.csv,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/tehran/neighborhood_layers_v1.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/official/tehran/pop_neighborhood_1395.csv,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/agriculture/livestock-surveys.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/HS2017-_CPC2-_2.1.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ICATUS1398.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCED4_83_95_1997_2011.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCED4_95_2011.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCED4_95_83.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCED83_95.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCO.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCO5.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCO6.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCO7.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISCO__1_.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISIC-j_1.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/classifications/ISIC-j_2.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/development/icpd-indicators.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/development/mdg-2014.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/development/plan6-indicators.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/divisions/divisions-summary.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/divisions/gazetteer.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/geo/blocks-per-province.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/macro/blocks-per-subdistrict.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/macro/census-blocks95.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/population/estimates-1375-1395.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/population/estimates-1385-1395.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/population/estimates-1390-1395.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/population/households-1385-1395.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/population/national-1375-1395.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/population/projections-1396-1415.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/statistical/amarrasmi-registry.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/portals/statistical/product-calendar.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/ara-data/registries/core_40.json,بسته مرجع استاتیک آرا,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+public/boundaries-license.txt,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/cities-license.txt,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/favicon.ico,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/favicon.svg,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/img/narmak.webp,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/img/skyline.svg,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/img/skyline.webp,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/img/tehran.webp,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/img/vanak.webp,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+public/tanstack-circle-logo.png,دارایی وب,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/ara_build.mjs,base / outDir / read / write / normalize / layers / geojson,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/atlas.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/cartography.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/catalog.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/checklist.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/complete.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/coverage.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/dev-local.mjs,root / local / pgDir / dataDir / runDir / pgLog / port,MODIFY,R30,به جای تشخیص با تعداد شهر، فهرست مهاجرت و صحت اثر را کنترل و در وضعیت نامعلوم توقف کن,A,بازگردانی و مقایسه دوطرفه
+scripts/enrich.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/expand.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/extract.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/snapshot.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/streets.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/urban.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+scripts/urban_features.py,گردآوری یا تبدیل آفلاین,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+src/components/AraPanel.tsx,Cell / show / LayerBlock / NeighborhoodDetails / AraPanel,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/lib/ara.ts، src/lib/indicators.ts,ساخت و آزمون بازگشت
+src/components/AtlasMap.tsx,palette / latLng / text / AtlasMap / escape,MODIFY,R06 • R01,در فقدان حلقه فقط نقطه و متن عدم قطعیت، لایه مانع با تاریخ و گروه,src/lib/atlas.functions.ts، src/lib/indicators.ts، src/lib/initial.ts,مقایسه با پیمایش محلی • آزمون مرز و خروج از بازه
+src/components/CausalInterventionPanel.tsx,HYPOTHESIS_LABEL / STATUS_LABEL / VERDICT_LABEL / verdictClass / CausalInterventionPanel,MODIFY,R20 • R12,فرضیه دوم، آزمون رد، مقایسه مبنا و پرچم سناریو,src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/causal.ts، src/lib/nexus/types.ts,داوری کور نسبت به نویسنده • تلاش نوشتن از نقش آزمایشگاه
+src/components/Dashboard.tsx,tabs / scrollToSection / Guide / Population / GeographyDetails / Dashboard / showIndicators,EXTEND,R29 • R02,select را به scopeId و پرونده وصل کن، سرنخ وب با انتخاب کاربر به بررسی برود، دکمه ثبت صریح,src/components/AraPanel.tsx، src/components/AtlasMap.tsx، src/components/NexusCard.tsx، src/components/Overview.tsx، src/components/SearchPanel.tsx، src/lib/indicators.ts، src/lib/initial.ts، src/lib/nexus/useNexusSave.ts، src/lib/research.functions.ts,موبایل ۳۶۰ پیکسل و چاپ • بازپخش قبل و بعد از اصلاح
+src/components/MemoryPanel.tsx,MemoryPanel,MODIFY,R14 • R34,نمایش پیش‌نویس مجزا از درس تأییدشده و تاریخ مرور,src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/memory.ts، src/lib/nexus/useNexusData.ts,مقایسه دو دفتر • تکرار با ثبت میزان حمایت
+src/components/NetworkPanel.tsx,Cell / NetworkPanel,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/lib/indicators.ts، src/lib/nexus/network.ts,ساخت و آزمون بازگشت
+src/components/NexusCard.tsx,bandClass / qualityFa / calibrationFa / NexusCard,MODIFY,R13 • R07,برچسب مشورتی، لینک منابع، هشدار داده غایب و دکمه ارجاع، حذف توصیه گسترش خودکار,src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/config.ts، src/lib/nexus/scientific.ts,بازبینی مصوبه ناقص • آزمون پنج حلقه با خانه خالی
+src/components/NexusPage.tsx,tabs / NexusPage,EXTEND,R29 • R07,ورودی را از نسخه پرونده بخوان، هشدار کمبود و وضعیت ثبت سرور مستقل از پایان محاسبه,src/components/AraPanel.tsx، src/components/CausalInterventionPanel.tsx، src/components/MemoryPanel.tsx، src/components/NetworkPanel.tsx، src/components/NexusCard.tsx، src/components/ProcessTimeline.tsx، src/components/SearchPanel.tsx، src/components/SurveyPanel.tsx، src/lib/atlas.functions.ts، src/lib/indicators.ts، src/lib/initial.ts، src/lib/nexus/agents.ts، src/lib/nexus/bridge.ts، src/lib/nexus/config.ts، src/lib/nexus/network.ts، src/lib/nexus/useNexusData.ts، src/lib/nexus/useNexusSave.ts,موبایل ۳۶۰ پیکسل و چاپ • آزمون پنج حلقه با خانه خالی
+src/components/Overview.tsx,Overview,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/lib/indicators.ts,ساخت و آزمون بازگشت
+src/components/ProcessTimeline.tsx,Step / STEP_ICON / stateLabel / ProcessTimeline / generateNarrative,MODIFY,R19 • R33,نشان دادن کار واقعی، سقف و دلیل توقف، روایت مدل خاموش مگر مجوز,src/lib/indicators.ts، src/lib/nexus.functions.ts، src/lib/nexus/agents.ts,بازپخش چرخه ناقص • سقف صفر با ادامه مسیر دستی
+src/components/SearchPanel.tsx,Option / Picker / choose / keys / capital / defaultEntry / byName,EXTEND,R01,انتخاب بر اساس شهر و شناسه محدوده، نمایش تعارض نام و تاریخ,src/lib/atlas.functions.ts، src/lib/indicators.ts، src/lib/initial.ts,آزمون مرز و خروج از بازه
+src/components/SurveyPanel.tsx,LAYERS / SCALE / SurveyPanel,EXTEND,R17 • R07,رضایت و تعداد پاسخ هر لایه، تفکیک پیش‌نویس از ثبت تأییدشده,src/lib/indicators.ts، src/lib/nexus/config.ts، src/lib/nexus/types.ts,تعویض شناسه و نقش در محیط آزمون • آزمون پنج حلقه با خانه خالی
+src/data/ara-cities.json,داده همراه یا سبک,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+src/data/ara-core40.json,داده همراه یا سبک,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+src/data/ara-tehran.json,داده همراه یا سبک,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+src/lib/ara.test.ts,vanak / arabicAlias,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/lib/ara.ts، src/lib/indicators.ts، src/lib/initial.ts، src/lib/nexus/bridge.ts,ساخت و آزمون بازگشت
+src/lib/ara.ts,AraLayerMeta / AraNeighborhood / AraReference / AraData / AraCoreRecord / AraCityNeighborhood / AraCityBlock,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/data/ara-cities.json، src/data/ara-core40.json، src/data/ara-tehran.json، src/lib/indicators.ts,ساخت و آزمون بازگشت
+src/lib/atlas.functions.ts,cityKey / parent / listCities / listDistricts / getCity / getDistrict,EXTEND,R01 • R23,حفظ خواندن عمومی، نگاشت کلید شهر و محله به قلمرو نسخه‌دار و تحویل پوشش,db/index.ts، db/schema.ts، src/lib/indicators.ts,آزمون مرز و خروج از بازه • حذف مخرج آزمون
+src/lib/checklist.ts,checklist,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R01 R17,ساخت و آزمون بازگشت
+src/lib/indicators.ts,Point / categories / Category / Place / Neighbor / City / Entry,MODIFY,R08 • R04,calculate و reportFor مقدار خام و جهت را جدا کنند و سال و واحد ادعا را حفظ کنند,src/lib/ara.ts، src/lib/checklist.ts,آزمون عدد مرجع و داده معیوب • ورود نمونه هم‌کد و بازگردانی
+src/lib/initial.ts,initial / surroundings / totals,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/lib/indicators.ts,ساخت و آزمون بازگشت
+src/lib/nexus.functions.ts,BottleneckInput / LessonInput / SaveInput / GEO_RE / CITY_RE / str / numOrNull,REFACTOR,R28 • R03 • R14,saveNexusRun را به تابع تراکنشی بسپار، وضعیت completed آخرین نوشتن باشد. loadNexusMemory فقط درس داوری‌شده در قلمرو، خطا به کاربر. پیمایش به نشست و هدف گره بخورد,db/index.ts، db/schema.ts، src/lib/nexus/calibration.ts، src/lib/nexus/llmGateway.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,آزمون ۵۰ نشست و تطبیق شناسه • حذف یک مأخذ و بررسی منع تأیید • مقایسه دو دفتر
+src/lib/nexus/agents.ts,CycleStepStatus / CycleStep / CycleResult / nowMs / runNexusCycle,REFACTOR,R19 • R33,runNexusCycle با دروازه پیش و پس از هر قدم، وضعیت blocked و حذف بازاجرای پنهان,src/lib/indicators.ts، src/lib/nexus/bridge.ts، src/lib/nexus/metacognition.ts، src/lib/nexus/orchestrator.ts، src/lib/nexus/types.ts,بازپخش چرخه ناقص • سقف صفر با ادامه مسیر دستی
+src/lib/nexus/bridge.ts,MIN_REFERENCE_INDICATORS / NexusOptions / NexusResult / STAGE_BY_ROLE_PREFIX / stageOf / completeSurvey / computeNexus,SPLIT,R07 • R08 • R20,computeNexus خالص، clock و نسخه صریح، تخصیص زنجیره تفکیکی و حذف lesson قطعی از پیش‌نمایش,src/lib/ara.ts، src/lib/indicators.ts، src/lib/nexus/calibration.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/intervention.ts، src/lib/nexus/memory.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,آزمون پنج حلقه با خانه خالی • آزمون عدد مرجع و داده معیوب • داوری کور نسبت به نویسنده
+src/lib/nexus/calibration.ts,ReferenceDistribution / ReferenceMap / MIN_CITY_REFERENCE_SAMPLES / percentileFromValues / medianOf / quantileOf / CityMetricSample,MODIFY,R08,بررسی یکنواختی، واحد، هم‌دوره بودن و قاعده تساوی پیش از صدک,src/lib/indicators.ts، src/lib/nexus/config.ts,آزمون عدد مرجع و داده معیوب
+src/lib/nexus/causal.ts,STAGE_LABEL_FA / CausalNode / CausalEdge / CausalGraph / stageLabel / capitalLabelFa / rowsForStage,EXTEND,R20,buildHypotheses شاهد مستقل از خانواده ریشه، متن حافظه فقط سابقه، فرضیه بدیل با آزمون,src/lib/indicators.ts، src/lib/nexus/config.ts، src/lib/nexus/memory.ts، src/lib/nexus/types.ts,داوری کور نسبت به نویسنده
+src/lib/nexus/config.ts,CAPITALS / CAPITAL_BY_CODE / STATUS_BANDS / NEGATIVE_INDICATORS / AXIS_BY_ROLE / axisFromRole / buildIndicatorDef,MODIFY,R04 • R08,جهت را روی معنای خروجی calculate تثبیت و شناسه گویه را از شاخص جدا کن,src/lib/ara.ts، src/lib/checklist.ts، src/lib/nexus/types.ts,ورود نمونه هم‌کد و بازگردانی • آزمون عدد مرجع و داده معیوب
+src/lib/nexus/index.ts,واسط یا پیکربندی,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/lib/nexus/agents.ts، src/lib/nexus/calibration.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/intervention.ts، src/lib/nexus/llmGateway.ts، src/lib/nexus/memory.ts، src/lib/nexus/metacognition.ts، src/lib/nexus/network.ts، src/lib/nexus/orchestrator.ts، src/lib/nexus/scientific.ts، src/lib/nexus/tools.ts، src/lib/nexus/types.ts,ساخت و آزمون بازگشت
+src/lib/nexus/intervention.ts,InterventionEvaluation / Template / NEUTRAL_EFFECTS / TEMPLATES / STAGE_NUM / DesignInput / indicatorCodesForStage,MODIFY,R09 • R14,evaluateInterventions تغییر توصیفی برگرداند، SCALE منوط به شاهد نتیجه و رأی، ساعت تزریق شود,src/lib/indicators.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,ورود بدیل شهروند بدون SSTI • مقایسه دو دفتر
+src/lib/nexus/llmGateway.ts,loadLLMConfig / hasLLM / callLLM,MODIFY,R33,اعتبار پیکربندی یکسان، مهلت با AbortController، صورتحساب و رد متن فاقد ساختار,src/lib/nexus/types.ts,سقف صفر با ادامه مسیر دستی
+src/lib/nexus/memory.ts,LearningRecord / LessonInput / MemoryMatch / VECTOR_SIZE / tokens / hash / embedText,MODIFY,R02 • R34,buildLesson وضعیت draft، rankLessons پس از کنترل مجوز و داوری، ثبت منشأ و مرور,R01 • R14 R15,بازپخش قبل و بعد از اصلاح • تکرار با ثبت میزان حمایت
+src/lib/nexus/metacognition.ts,createState / understandMission / plan / monitor / evaluate / critique / logError,EXTEND,R19 • R37,boundedCheck با هزینه رزرو و زمان پیش از کار، ثبت خطا و بازبینی مستقل,src/lib/nexus/types.ts,بازپخش چرخه ناقص • آزمون جدایی وظایف
+src/lib/nexus/network.ts,EARTH_RADIUS_M / NeighborPoint / NetworkAnalysis / toRad / haversineM / ringAreaM2 / ringPerimeterM,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/lib/indicators.ts,ساخت و آزمون بازگشت
+src/lib/nexus/nexus.test.ts,واسط یا پیکربندی,EXTEND,R08,آزمون صعودی و نزولی P1 روی مسیر calculate تا bridge، وزن و نبود داده,src/lib/nexus/config.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,آزمون عدد مرجع و داده معیوب
+src/lib/nexus/orchestrator.ts,AGENTS / agentByCode / agentsByDomain / activateAgents,EXTEND,R19,حفظ AGENTS و نگاشت نسخه‌دار معماری، منع نقش ناشناخته با دلیل,src/lib/nexus/types.ts,بازپخش چرخه ناقص
+src/lib/nexus/pipeline.test.ts,vanak,MODIFY,R14 • R20,انتظار SCALE بدون شاهد را به insufficient تغییر بده، حافظه pending رأی را تغییر ندهد,src/lib/indicators.ts، src/lib/initial.ts، src/lib/nexus/agents.ts، src/lib/nexus/bridge.ts، src/lib/nexus/calibration.ts، src/lib/nexus/causal.ts، src/lib/nexus/config.ts، src/lib/nexus/intervention.ts، src/lib/nexus/memory.ts، src/lib/nexus/scientific.ts,مقایسه دو دفتر • داوری کور نسبت به نویسنده
+src/lib/nexus/scientific.ts,clip / normalizePositive / normalizeNegative / normalizeIndicator / reverseLikert / likertTo100 / statusBand,MODIFY,R08 • R07,capitalScore با مخرج فرهنگ و شمارش معتبر، uncertaintyReport با unknown، learningGate بی‌داده را متوقف کند,src/lib/nexus/config.ts، src/lib/nexus/types.ts,آزمون عدد مرجع و داده معیوب • آزمون پنج حلقه با خانه خالی
+src/lib/nexus/tools.ts,TOOLS / toolById / availableTools,EXTEND,R19,طرح ورودی و خروجی و سلامت مشاهده‌شده، فهرست مجاز هر وظیفه,src/lib/nexus/types.ts,بازپخش چرخه ناقص
+src/lib/nexus/types.ts,CapitalId / AxisId / Stage / EvidenceStream / DataStatus / CalibrationStatus / EvidenceLevel,EXTEND,R07 • R19,افزودن وضعیت unknown و blocked و regime جدا از calibration,R03 R08 • R17,آزمون پنج حلقه با خانه خالی • بازپخش چرخه ناقص
+src/lib/nexus/useNexusData.ts,MemoryRun / useCityReference / useNexusMemory / useNexusSurvey,MODIFY,R14 • R29,خطای بازیابی از فهرست خالی جدا، priorRun صرفاً توصیفی، reset با تغییر شناسه و نسخه,src/lib/nexus.functions.ts، src/lib/nexus/calibration.ts، src/lib/nexus/intervention.ts، src/lib/nexus/memory.ts، src/lib/nexus/scientific.ts، src/lib/nexus/types.ts,مقایسه دو دفتر • موبایل ۳۶۰ پیکسل و چاپ
+src/lib/nexus/useNexusSave.ts,useNexusSave,REFACTOR,R28 • R31,نوشتن ضمن مشاهده را بردار، ذخیره صریح با کلید پایدار، رسید پس از موفقیت و امکان تلاش دوباره. سال ثابت را حذف کن,src/lib/indicators.ts، src/lib/nexus.functions.ts، src/lib/nexus/bridge.ts,آزمون ۵۰ نشست و تطبیق شناسه • قطع ارتباط پس از پذیرش
+src/lib/research.functions.ts,Query / Candidate / SourceResult / Extracted / trustedHost / yearPattern / publicUrl,MODIFY,R18 • R03,تبدیل research به استخراج سرنخ، ثبت مأخذ و خطا و هزینه، حفظ confirmed=false تا داوری,src/lib/checklist.ts، src/lib/indicators.ts,بازبینی نمونه ثابت توسط دو نفر • حذف یک مأخذ و بررسی منع تأیید
+src/routeTree.gen.ts,IndexRoute / NexusRoute / FileRoutesByFullPath / FileRoutesByTo / FileRoutesById / FileRouteTypes / RootRouteChildren,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/router.tsx، src/routes/__root.tsx، src/routes/index.tsx، src/routes/nexus.tsx,ساخت و آزمون بازگشت
+src/router.tsx,getRouter,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/routeTree.gen.ts,ساخت و آزمون بازگشت
+src/routes/__root.tsx,siteName / siteDescription / Route / RootDocument,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/styles.css,ساخت و آزمون بازگشت
+src/routes/index.tsx,Route,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/components/Dashboard.tsx,ساخت و آزمون بازگشت
+src/routes/nexus.tsx,Route,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,src/components/NexusPage.tsx,ساخت و آزمون بازگشت
+src/styles.css,داده همراه یا سبک,KEEP,R29,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R01 R17,ساخت و آزمون بازگشت
+tsconfig.json,مستند یا تنظیم پروژه,KEEP,R30,نگهداری بدون ویرایش، تطبیق اثر بذر و شمارش,A,بازپخش بذر و تطبیق
+vite.config.ts,config,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+vitest.config.ts,واسط یا پیکربندی,KEEP,R38,حفظ در خط مبنا و آزمون بازگشت، نیازی به حذف اثبات نشد,R32,ساخت و آزمون بازگشت
+db/ep.ts,پیشنهادی,CREATE,R28 • R30,تعریف Drizzle با نام صریح snake_case برای جداول الحاقی طبق نسخه و تست تطابق,R17 • A,آزمون ۵۰ نشست و تطبیق شناسه • بازگردانی و مقایسه دوطرفه
+src/lib/case.functions.ts,پیشنهادی,CREATE,R29 • R17 • R28,واسط TanStack برای فرمان‌های پرونده، احراز، اعتبارسنجی، کنترل نسخه و فراخوانی سرویس بدون اعتماد به نقش بدنه,R01 R17 • R16 • R17,موبایل ۳۶۰ پیکسل و چاپ • تعویض شناسه و نقش در محیط آزمون • آزمون ۵۰ نشست و تطبیق شناسه
+src/lib/contracts.ts,پیشنهادی,CREATE,R03 • R14 • R19,قرارداد فرمان و رخداد نسخه یک، نگاشت خطا و اعتبارسنج زمان اجرا در مرز,R02 • R11 • R17,حذف یک مأخذ و بررسی منع تأیید • مقایسه دو دفتر • بازپخش چرخه ناقص
+src/routes/cases.tsx,پیشنهادی,CREATE,R29 • R01 • R16,صفحه پرونده، ورود، انتخاب دامنه، بازیابی رسید و نمایش وضعیت,R01 R17 • R16 • A,موبایل ۳۶۰ پیکسل و چاپ • آزمون مرز و خروج از بازه • آزمون نشست، قطع پیامک و ابطال
+src/components/EvidenceDesk.tsx,پیشنهادی,CREATE,R02 • R03 • R37,دو ستون ادعا و شاهد، منبع، مقیاس و اختلاف، ارجاع به داور,R01 • R02 • R17 R03,بازپخش قبل و بعد از اصلاح • حذف یک مأخذ و بررسی منع تأیید • آزمون جدایی وظایف
+src/components/DecisionDesk.tsx,پیشنهادی,CREATE,R09 • R12 • R13,گزینه و سناریو و مخالفت، کنترل اختیار، رأی و ثبت دلیل,R20 • R09 • R12 R17,ورود بدیل شهروند بدون SSTI • تلاش نوشتن از نقش آزمایشگاه • بازبینی مصوبه ناقص
+src/components/FieldLedger.tsx,پیشنهادی,CREATE,R10 • R11 • R14 • R15,عرضه و رزرو و رویداد اجرا، دو دفتر مستقل، ارجاع فوری و رضایت,R17 R01 • R10 R13 • R11 • R13,پیمایش روی گوشی و با کمک تسهیلگر • دو درخواست هم‌زمان • مقایسه دو دفتر • بررسی نظر مخالف و اجرای تغییر
+src/modules/m12/caseFlow.ts,پیشنهادی,CREATE,R29 • R21 • R28,ماشین حالت بیست گام و ثبت انتقال در یک تراکنش، توقف و بازگشایی,R01 R17 • R03 R28 • R17,موبایل ۳۶۰ پیکسل و چاپ • ابطال مأخذ و کنترل همسایه • آزمون ۵۰ نشست و تطبیق شناسه
+src/modules/m12/worker.ts,پیشنهادی,CREATE,R19 • R31 • R33,مصرف صف با اجاره محدود، بازبینی پیش از فراخوان و صف خطا,R17 • R28 • R19,بازپخش چرخه ناقص • قطع ارتباط پس از پذیرش • سقف صفر با ادامه مسیر دستی
+src/modules/m07/actions.ts,پیشنهادی,CREATE,R11 • R14,ثبت اقدام واقعی پس از تعهد و کنترل توقف ایمنی,R10 R13 • R11,دو درخواست هم‌زمان • مقایسه دو دفتر
+src/modules/m11/lessons.ts,پیشنهادی,CREATE,R14 • R34 • R37,تبدیل نتیجه به درس فقط پس از تأیید مستقل با تاریخ بازنگری,R11 • R14 R15 • R17 R03,مقایسه دو دفتر • تکرار با ثبت میزان حمایت • آزمون جدایی وظایف
+src/lib/nexus/roleMap.ts,پیشنهادی,CREATE,R19 • R37,نگهداری دو فضای شناسه، نسخه و صفات نقش مستقل,R17 • R17 R03,بازپخش چرخه ناقص • آزمون جدایی وظایف
+tests/field.spec.ts,پیشنهادی,CREATE,R14 • R29 • R17,آزمون Playwright دو نقش از ورود تا دو نتیجه و بازخوانی بعد از قطع,R11 • R01 R17 • R16,مقایسه دو دفتر • موبایل ۳۶۰ پیکسل و چاپ • تعویض شناسه و نقش در محیط آزمون
+src/lib/ledger.integration.test.ts,پیشنهادی,CREATE,R30 • R28 • R31,آزمون با DB موقت، شکست وسط نوشتن و دو ارسال هم‌زمان,A • R17 • R28,بازگردانی و مقایسه دوطرفه • آزمون ۵۰ نشست و تطبیق شناسه • قطع ارتباط پس از پذیرش
+.github/workflows/verify.yml,پیشنهادی,CREATE,R30 • R38,کنترل نسخه Node و pnpm قفل‌شده، تست و ساخت بدون داده تولید,A • R32,بازگردانی و مقایسه دوطرفه • مرور درخواست ادغام
+scripts/reconcile.mjs,پیشنهادی,CREATE,R30 • R31,گزارش شمار، ستون و جمع کنترلی پیش و پس از بازیابی روی مقصد جدا,A • R28,بازگردانی و مقایسه دوطرفه • قطع ارتباط پس از پذیرش
+netlify/database/migrations/202612271000_ep_01_access.sql,پیشنهادی,CREATE,R16 • R17 • R01 • R04 • R32,مهاجرت افزایشی 01_access روی مقصد آزمایشی پس از نسخه قبلی,A • R16 • R04 R30,آزمون نشست، قطع پیامک و ابطال • تعویض شناسه و نقش در محیط آزمون • آزمون مرز و خروج از بازه • ورود نمونه هم‌کد و بازگردانی • رد تغییر فاقد داور
+src/modules/m10/identity.ts,پیشنهادی,CREATE,R16,verifyChallenge — احراز دعوت با انقضای کوتاه و مصرف اتمی، صدور نشست و جایگزین حضوری,A,آزمون نشست، قطع پیامک و ابطال
+src/modules/m10/identity.test.ts,پیشنهادی,CREATE,R16,آزمون verifyChallenge — آزمون نشست، قطع پیامک و ابطال، رمز منقضی یا تکراری رد شود,A,آزمون نشست، قطع پیامک و ابطال
+src/modules/m10/policy.ts,پیشنهادی,CREATE,R17,authorize — تطبیق نقش و دامنه و هدف با رضایت جاری، رد پیش‌فرض و ثبت دلیل,R16,تعویض شناسه و نقش در محیط آزمون
+src/modules/m10/policy.test.ts,پیشنهادی,CREATE,R17,آزمون authorize — تعویض شناسه و نقش در محیط آزمون، دسترسی متقاطع غیرمجاز صفر,R16,تعویض شناسه و نقش در محیط آزمون
+src/modules/m01/scope.ts,پیشنهادی,CREATE,R01,resolveMembership — ثبت دو عضویت مستقل روی کلید پایدار و جست‌وجوی asOf، نشان‌دادن نقطه در فقدان مرز,R16,آزمون مرز و خروج از بازه
+src/modules/m01/scope.test.ts,پیشنهادی,CREATE,R01,آزمون resolveMembership — آزمون مرز و خروج از بازه، برای یک روستا دو عضویت اداری و حوضه‌ای با تاریخ بماند,R16,آزمون مرز و خروج از بازه
+src/modules/m11/dictionary.ts,پیشنهادی,CREATE,R04,bindDefinition — کلید مرکب و جدول تبدیل واحد، تفکیک مقدار خام و مطلوبیت,A,ورود نمونه هم‌کد و بازگردانی
+src/modules/m11/dictionary.test.ts,پیشنهادی,CREATE,R04,آزمون bindDefinition — ورود نمونه هم‌کد و بازگردانی، دو SO-001 در دو دامنه مجزا بمانند,A,ورود نمونه هم‌کد و بازگردانی
+src/modules/m11/versions.ts,پیشنهادی,CREATE,R32,publishRevision — ثبت تغییر و تأیید مستقل همراه نسخه پیشین و امکان بازگشت,R04 R30,رد تغییر فاقد داور
+src/modules/m11/versions.test.ts,پیشنهادی,CREATE,R32,آزمون publishRevision — رد تغییر فاقد داور، هیچ تغییر بی‌نسخه به مرجع نرسد,R04 R30,رد تغییر فاقد داور
+netlify/database/migrations/202612271001_ep_02_case.sql,پیشنهادی,CREATE,R29 • R02 • R03 • R28 • R30 • R31 • R19 • R33 • R21 • R37,مهاجرت افزایشی 02_case روی مقصد آزمایشی پس از نسخه قبلی,R01 R17 • R01 • R02 • R17 • A • R28 • R19 • R03 R28 • R17 R03,موبایل ۳۶۰ پیکسل و چاپ • بازپخش قبل و بعد از اصلاح • حذف یک مأخذ و بررسی منع تأیید • آزمون ۵۰ نشست و تطبیق شناسه • بازگردانی و مقایسه دوطرفه • قطع ارتباط پس از پذیرش • بازپخش چرخه ناقص • سقف صفر با ادامه مسیر دستی • ابطال مأخذ و کنترل همسایه • آزمون جدایی وظایف
+src/modules/m13/caseView.ts,پیشنهادی,CREATE,R29,readCase — بارگیری یک تصویر ثبت‌شده برای نقشه، شبکه، داشبورد و چاپ,R01 R17,موبایل ۳۶۰ پیکسل و چاپ
+src/modules/m13/caseView.test.ts,پیشنهادی,CREATE,R29,آزمون readCase — موبایل ۳۶۰ پیکسل و چاپ، مقادیر یک پرونده در چهار نما منطبق بماند,R01 R17,موبایل ۳۶۰ پیکسل و چاپ
+src/modules/m11/claims.ts,پیشنهادی,CREATE,R02,appendClaim — افزودن روایت خام تغییرناپذیر، تفسیر جدا و پیوند موافق یا مخالف با ریشه,R01,بازپخش قبل و بعد از اصلاح
+src/modules/m11/claims.test.ts,پیشنهادی,CREATE,R02,آزمون appendClaim — بازپخش قبل و بعد از اصلاح، هر دو روایت با تفاوت تاریخ مشاهده و ورود بازیابی شوند,R01,بازپخش قبل و بعد از اصلاح
+src/modules/m11/provenance.ts,پیشنهادی,CREATE,R03,verifyEvidence — کنترل دامنه و تاریخ و منبع، قرنطینهٔ تعارض و ثبت داوری مستقل,R02,حذف یک مأخذ و بررسی منع تأیید
+src/modules/m11/provenance.test.ts,پیشنهادی,CREATE,R03,آزمون verifyEvidence — حذف یک مأخذ و بررسی منع تأیید، هیچ ادعای تأییدشده بدون مأخذ نماند,R02,حذف یک مأخذ و بررسی منع تأیید
+src/modules/m12/transactions.ts,پیشنهادی,CREATE,R28,commitOnce — قفل پرونده، بازگرداندن رسید همسان و رد همان کلید با بدنه متفاوت,R17,آزمون ۵۰ نشست و تطبیق شناسه
+src/modules/m12/transactions.test.ts,پیشنهادی,CREATE,R28,آزمون commitOnce — آزمون ۵۰ نشست و تطبیق شناسه، هیچ نوشتن تأییدشده گم نشود,R17,آزمون ۵۰ نشست و تطبیق شناسه
+src/modules/m12/migration.ts,پیشنهادی,CREATE,R30,reconcileSchema — بازیابی در محیط خالی و تطبیق ردیف و کلید و ستون پیش از سوییچ,A,بازگردانی و مقایسه دوطرفه
+src/modules/m12/migration.test.ts,پیشنهادی,CREATE,R30,آزمون reconcileSchema — بازگردانی و مقایسه دوطرفه، هیچ مغایرت توضیح‌نداده باقی نماند,A,بازگردانی و مقایسه دوطرفه
+src/modules/m12/recovery.ts,پیشنهادی,CREATE,R31,replayEvent — صف تحویل ماندگار، تکرار محدود، رسید مصرف‌کننده و آزمون بازیابی,R28,قطع ارتباط پس از پذیرش
+src/modules/m12/recovery.test.ts,پیشنهادی,CREATE,R31,آزمون replayEvent — قطع ارتباط پس از پذیرش، ارسال تکراری فقط یک اثر بگذارد,R28,قطع ارتباط پس از پذیرش
+src/modules/m12/limits.ts,پیشنهادی,CREATE,R19,permitTask — کنترل فهرست ابزار، هفت چرخه تأییدشده و مجوز جدا برای عامل تازه,R17,بازپخش چرخه ناقص
+src/modules/m12/limits.test.ts,پیشنهادی,CREATE,R19,آزمون permitTask — بازپخش چرخه ناقص، مجوز عامل تازه با شش چرخه صادر نشود,R17,بازپخش چرخه ناقص
+src/modules/m12/budget.ts,پیشنهادی,CREATE,R33,reserveBudget — رزرو اتمی پیش از تماس، محدودیت زمان، تسویه و لغو در سقف,R19,سقف صفر با ادامه مسیر دستی
+src/modules/m12/budget.test.ts,پیشنهادی,CREATE,R33,آزمون reserveBudget — سقف صفر با ادامه مسیر دستی، بودجه صفر فراخوان پولی نسازد,R19,سقف صفر با ادامه مسیر دستی
+src/modules/m12/appeals.ts,پیشنهادی,CREATE,R21,reopenAffected — پیمایش وابستگی معکوس، بازگشایی نسخه جدید و نگهداری رأی قبلی,R03 R28,ابطال مأخذ و کنترل همسایه
+src/modules/m12/appeals.test.ts,پیشنهادی,CREATE,R21,آزمون reopenAffected — ابطال مأخذ و کنترل همسایه، بازگشایی فقط پرونده وابسته,R03 R28,ابطال مأخذ و کنترل همسایه
+src/modules/m12/review.ts,پیشنهادی,CREATE,R37,approveReview — رد داور هم‌هویت یا هم‌نقش، نگهداری نظر اقلیت و تصمیم ناظر,R17 R03,آزمون جدایی وظایف
+src/modules/m12/review.test.ts,پیشنهادی,CREATE,R37,آزمون approveReview — آزمون جدایی وظایف، تأیید هم‌نقش رد شود,R17 R03,آزمون جدایی وظایف
+netlify/database/migrations/202612271002_ep_03_analysis.sql,پیشنهادی,CREATE,R05 • R06 • R07 • R08 • R09 • R12 • R20,مهاجرت افزایشی 03_analysis روی مقصد آزمایشی پس از نسخه قبلی,R03 • R01 • R03 R08 • R04 • R20 • R09 • R07,بررسی ۱۵ شناسنامه با شاهد • مقایسه با پیمایش محلی • آزمون پنج حلقه با خانه خالی • آزمون عدد مرجع و داده معیوب • ورود بدیل شهروند بدون SSTI • تلاش نوشتن از نقش آزمایشگاه • داوری کور نسبت به نویسنده
+src/modules/m02/organizations.ts,پیشنهادی,CREATE,R05,verifyGroup — تعیین سطح تشکل، هسته فعال، اعضا و رابطه با شاهد همان مقیاس,R03,بررسی ۱۵ شناسنامه با شاهد
+src/modules/m02/organizations.test.ts,پیشنهادی,CREATE,R05,آزمون verifyGroup — بررسی ۱۵ شناسنامه با شاهد، گزارش شهر به هسته فعال محله ارتقا نیابد,R03,بررسی ۱۵ شناسنامه با شاهد
+src/modules/m03/barriers.ts,پیشنهادی,CREATE,R06,recordBarrier — بررسی مسیر و نشان‌گذاری انسداد و جایگزین با تأیید میدان,R01,مقایسه با پیمایش محلی
+src/modules/m03/barriers.test.ts,پیشنهادی,CREATE,R06,آزمون recordBarrier — مقایسه با پیمایش محلی، مسیر بسته با وجود نزدیکی ثبت شود,R01,مقایسه با پیمایش محلی
+src/modules/m05/diagnosis.ts,پیشنهادی,CREATE,R07,profileByGroup — تفکیک پنج حلقه برای گروه و سرمایه، توقف ادعای موفقیت در نبود پیامد,R03 R08,آزمون پنج حلقه با خانه خالی
+src/modules/m05/diagnosis.test.ts,پیشنهادی,CREATE,R07,آزمون profileByGroup — آزمون پنج حلقه با خانه خالی، خدمت موجود با تجربه نامعلوم موفق اعلام نشود,R03 R08,آزمون پنج حلقه با خانه خالی
+src/modules/m04/compute.ts,پیشنهادی,CREATE,R08,scoreSnapshot — تثبیت ورودی و توزیع مرجع، رد واحد ناهمخوان، امتیاز جهت‌دار یک‌باره و پوشش بدون وزن,R04,آزمون عدد مرجع و داده معیوب
+src/modules/m04/compute.test.ts,پیشنهادی,CREATE,R08,آزمون scoreSnapshot — آزمون عدد مرجع و داده معیوب، واحد ناسازگار رد و محاسبه معتبر بازتولید شود,R04,آزمون عدد مرجع و داده معیوب
+src/modules/m06/options.ts,پیشنهادی,CREATE,R09,proposeOption — ثبت وضع موجود، ابتکار محلی و گزینه جایگزین، توضیح رد یا انتخاب,R20,ورود بدیل شهروند بدون SSTI
+src/modules/m06/options.test.ts,پیشنهادی,CREATE,R09,آزمون proposeOption — ورود بدیل شهروند بدون SSTI، یک گزینه نو با دلیل رد یا آزمایش بماند,R20,ورود بدیل شهروند بدون SSTI
+src/modules/m08/scenario.ts,پیشنهادی,CREATE,R12,simulate — شبیه‌سازی ظرفیت و مسدودی، ذخیره در قلمرو آزمایش و منع اثر بیرونی,R09,تلاش نوشتن از نقش آزمایشگاه
+src/modules/m08/scenario.test.ts,پیشنهادی,CREATE,R12,آزمون simulate — تلاش نوشتن از نقش آزمایشگاه، هیچ اجرای فرضی رکورد عملیاتی نسازد,R09,تلاش نوشتن از نقش آزمایشگاه
+src/modules/m05/rivals.ts,پیشنهادی,CREATE,R20,challengeHypothesis — الزام پیش‌بینی متمایز و شاهد ناقض و درجه ابهام,R07,داوری کور نسبت به نویسنده
+src/modules/m05/rivals.test.ts,پیشنهادی,CREATE,R20,آزمون challengeHypothesis — داوری کور نسبت به نویسنده، توضیح دوم قابل رد باشد,R07,داوری کور نسبت به نویسنده
+netlify/database/migrations/202612271003_ep_04_field.sql,پیشنهادی,CREATE,R10 • R11 • R13 • R14 • R15 • R34,مهاجرت افزایشی 04_field روی مقصد آزمایشی پس از نسخه قبلی,R17 R01 • R10 R13 • R12 R17 • R11 • R13 • R14 R15,پیمایش روی گوشی و با کمک تسهیلگر • دو درخواست هم‌زمان • بازبینی مصوبه ناقص • مقایسه دو دفتر • بررسی نظر مخالف و اجرای تغییر • تکرار با ثبت میزان حمایت
+src/modules/m07/participate.ts,پیشنهادی,CREATE,R10,submitIntent — چهار نوع need، offer، idea، join و ابطال با رسید,R17 R01,پیمایش روی گوشی و با کمک تسهیلگر
+src/modules/m07/participate.test.ts,پیشنهادی,CREATE,R10,آزمون submitIntent — پیمایش روی گوشی و با کمک تسهیلگر، هر چهار مسیر رسید و حق انصراف داشته باشند,R17 R01,پیمایش روی گوشی و با کمک تسهیلگر
+src/modules/m07/commit.ts,پیشنهادی,CREATE,R11,reserveSlot — کنترل تصویب و رضایت هر دو طرف، قفل سهم و ثبت یکتا، آزادسازی با رخداد,R10 R13,دو درخواست هم‌زمان
+src/modules/m07/commit.test.ts,پیشنهادی,CREATE,R11,آزمون reserveSlot — دو درخواست هم‌زمان، آخرین سهم فقط یک تعهد قطعی بگیرد,R10 R13,دو درخواست هم‌زمان
+src/modules/m09/decide.ts,پیشنهادی,CREATE,R13,recordDecision — استعلام اختیار فعال و نظر مخالف، ارجاع و امضا روی نسخه قفل‌شده,R12 R17,بازبینی مصوبه ناقص
+src/modules/m09/decide.test.ts,پیشنهادی,CREATE,R13,آزمون recordDecision — بازبینی مصوبه ناقص، تصمیم بدون اختیار معتبر رد شود,R12 R17,بازبینی مصوبه ناقص
+src/modules/m13/outcomes.ts,پیشنهادی,CREATE,R14,recordOutcome — ثبت yes/no/unknown در دو دفتر مستقل توسط متولی همان نتیجه,R11,مقایسه دو دفتر
+src/modules/m13/outcomes.test.ts,پیشنهادی,CREATE,R14,آزمون recordOutcome — مقایسه دو دفتر، همراهی موفق بدون خدمت قابل ثبت باشد,R11,مقایسه دو دفتر
+src/modules/m18/voice.ts,پیشنهادی,CREATE,R15,recordInfluence — ثبت تغییر مشخص در تصمیم به گواه دو نماینده,R13,بررسی نظر مخالف و اجرای تغییر
+src/modules/m18/voice.test.ts,پیشنهادی,CREATE,R15,آزمون recordInfluence — بررسی نظر مخالف و اجرای تغییر، رضایت بالا به‌تنهایی تغییر اختیار نشود,R13,بررسی نظر مخالف و اجرای تغییر
+src/modules/m18/agency.ts,پیشنهادی,CREATE,R34,assessTransfer — ثبت توان اجرای مستقل و بررسی عدم اتکا به افزایش حمایت,R14 R15,تکرار با ثبت میزان حمایت
+src/modules/m18/agency.test.ts,پیشنهادی,CREATE,R34,آزمون assessTransfer — تکرار با ثبت میزان حمایت، تغییر توان با شاهد مستقل یا نامعلوم گزارش شود,R14 R15,تکرار با ثبت میزان حمایت
+netlify/database/migrations/202612271004_ep_05_later.sql,پیشنهادی,CREATE,R18 • R22 • R23 • R24 • R25 • R26 • R27 • R35 • R36 • R38,مهاجرت افزایشی 05_later روی مقصد آزمایشی پس از نسخه قبلی,R03 R19 • R01 • R08 • R23 • R03 • R06 • R26 • R05 • R32,بازبینی نمونه ثابت توسط دو نفر • عبور از انتهای فصل • حذف مخرج آزمون • تطبیق داده تجمیعی با ممیزی • آزمون ماتریس مفقود • بازپخش گزارش دارای زمان • مقایسه دو سناریوی مقید • پیوند E04b به E04 • مصاحبه با صاحب ظرفیت • مرور درخواست ادغام
+src/modules/m11/research.ts,پیشنهادی,CREATE,R18,collectLeads — کشف متن مجاز، جداسازی خبر از تفسیر و ذخیره خطای دسترسی,R03 R19,بازبینی نمونه ثابت توسط دو نفر
+src/modules/m11/research.test.ts,پیشنهادی,CREATE,R18,آزمون collectLeads — بازبینی نمونه ثابت توسط دو نفر، گزارش بدون سند فقط سرنخ بماند,R03 R19,بازبینی نمونه ثابت توسط دو نفر
+src/modules/m14/village.ts,پیشنهادی,CREATE,R22,resolveSeason — رد عرضه منقضی و نمایش تقویم تولید,R01,عبور از انتهای فصل
+src/modules/m14/village.test.ts,پیشنهادی,CREATE,R22,آزمون resolveSeason — عبور از انتهای فصل، فصل منقضی پیشنهاد فعال نسازد,R01,عبور از انتهای فصل
+src/modules/m15/city.ts,پیشنهادی,CREATE,R23,aggregateCoverage — حذف هم‌پوشانی گروه، نرخ نامعلوم برای مخرج نامعتبر,R08,حذف مخرج آزمون
+src/modules/m15/city.test.ts,پیشنهادی,CREATE,R23,آزمون aggregateCoverage — حذف مخرج آزمون، فقدان مخرج به نرخ صفر تبدیل نشود,R08,حذف مخرج آزمون
+src/modules/m15/jobs.ts,پیشنهادی,CREATE,R24,linkEmployment — جدایی واریز، شروع و تداوم کار و جلوگیری از شمارش تکراری,R23,تطبیق داده تجمیعی با ممیزی
+src/modules/m15/jobs.test.ts,پیشنهادی,CREATE,R24,آزمون linkEmployment — تطبیق داده تجمیعی با ممیزی، واریز به تعداد شاغل تبدیل نشود,R23,تطبیق داده تجمیعی با ممیزی
+src/modules/m16/flows.ts,پیشنهادی,CREATE,R25,balanceFlows — تطبیق تراز و حفظ مسیر نامشهود به‌صورت مجهول,R03,آزمون ماتریس مفقود
+src/modules/m16/flows.test.ts,پیشنهادی,CREATE,R25,آزمون balanceFlows — آزمون ماتریس مفقود، از جمع سطری و ستونی مسیر قطعی ساخته نشود,R03,آزمون ماتریس مفقود
+src/modules/m17/dependencies.ts,پیشنهادی,CREATE,R26,checkMargin — حاشیه ظرفیت منهای تقاضا و ارجاع صفر یا اختلال به مسئول,R06,بازپخش گزارش دارای زمان
+src/modules/m17/dependencies.test.ts,پیشنهادی,CREATE,R26,آزمون checkMargin — بازپخش گزارش دارای زمان، حاشیه صفر به بازبینی ارجاع شود,R06,بازپخش گزارش دارای زمان
+src/modules/m17/resilience.ts,پیشنهادی,CREATE,R27,compareRecovery — مقایسه در سطح کمک ثابت و گزارش توان تازه با شاهد,R26,مقایسه دو سناریوی مقید
+src/modules/m17/resilience.test.ts,پیشنهادی,CREATE,R27,آزمون compareRecovery — مقایسه دو سناریوی مقید، بهبود ناشی از کمک بیشتر جدا شود,R26,مقایسه دو سناریوی مقید
+src/modules/m11/synthesis.ts,پیشنهادی,CREATE,R35,dedupeStudy — اتصال گزارش‌های مشترک به یک مطالعه و ثبت تفاوت روش,R03,پیوند E04b به E04
+src/modules/m11/synthesis.test.ts,پیشنهادی,CREATE,R35,آزمون dedupeStudy — پیوند E04b به E04، یک نمونه دوبار شمارش نشود,R03,پیوند E04b به E04
+src/modules/m02/capacity.ts,پیشنهادی,CREATE,R36,classifyIdle — ثبت اختیار، مانع و ظرفیت در دسترس بدون استنتاج نیت,R05,مصاحبه با صاحب ظرفیت
+src/modules/m02/capacity.test.ts,پیشنهادی,CREATE,R36,آزمون classifyIdle — مصاحبه با صاحب ظرفیت، امتناع به کمبود انگیزه برچسب نخورد,R05,مصاحبه با صاحب ظرفیت
+src/modules/m11/release.ts,پیشنهادی,CREATE,R38,registerBuild — اتصال انتشار به نسخه، آزمون قرارداد و تصویب تغییر,R32,مرور درخواست ادغام
+src/modules/m11/release.test.ts,پیشنهادی,CREATE,R38,آزمون registerBuild — مرور درخواست ادغام، نسخه بدون سابقه تغییر منتشر نشود,R32,مرور درخواست ادغام

@@ -1,0 +1,14 @@
+flowchart LR
+ D[Dashboard] --> F[reportFor]
+ N[NexusPage] --> F
+ F --> B[computeNexus]
+ N --> A[runNexusCycle]
+ A --> B
+ D --> R[research]
+ D --> H[useNexusSave]
+ N --> H
+ H --> B
+ H --> U[saveNexusRun]
+ U --> Q[(PostgreSQL)]
+ N --> V[useNexusData]
+ V --> Q

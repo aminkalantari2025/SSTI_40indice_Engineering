@@ -1,0 +1,18 @@
+sequenceDiagram
+ participant U as Facilitator
+ participant S as Case service
+ participant D as PostgreSQL
+ participant H as Human authority
+ participant C as Service steward
+ U->>S: scoped case and evidence
+ S->>D: validate, lock, append
+ S->>H: options, limits, dissent
+ alt approved
+ H->>S: signed decision
+ S->>D: check consents and reserve slot
+ U->>S: action and assistance
+ C->>S: independent receipt
+ S->>D: append outcomes and review event
+ else declined
+ S->>D: keep reason without commitment
+ end

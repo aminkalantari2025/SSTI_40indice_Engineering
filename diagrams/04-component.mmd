@@ -1,0 +1,12 @@
+flowchart TD
+ U[React UI] --> B[TanStack boundary]
+ B --> G[Access + purpose]
+ G --> C[Case service]
+ C --> E[Evidence store]
+ C --> N[Pure NEXUS]
+ C --> H[Human review]
+ H --> L[Action and results]
+ L --> P[(PostgreSQL)]
+ E --> P
+ C --> P
+ P --> W[Outbox worker]
